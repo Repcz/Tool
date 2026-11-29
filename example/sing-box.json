@@ -15,7 +15,7 @@
             {"tag": "tx-udp", "type": "udp", "server": "119.29.29.29"},
             {"tag": "ali-doh", "type": "https", "server": "dns.alidns.com", "domain_resolver": "hosts_fix"},
             {"tag": "tx-doh", "type": "https", "server": "doh.pub", "domain_resolver": "hosts_fix"},
-            {"tag": "cf-doh", "type": "https", "server": "cloudflare-dns.com", "domain_resolver": "hosts_fix", "detour": "Proxy"},
+            {"tag": "cf-doh", "type": "https", "server": "cloudflare-dns.com", "domain_resolver": "hosts_fix", "detour": "𝗣𝗿𝗼𝘅𝘆"},
             {"tag": "fakeip", "type": "fakeip", "inet4_range": "198.18.0.0/15", "inet6_range": "fc00::/18"},
             {"tag": "local", "type": "local", "neighbor_domain": [".local", ".lan"]}
         ],
@@ -47,11 +47,11 @@
         }
     },
     "outbounds": [
-        {"tag": "Direct", "type": "direct"},
-        {"tag": "Proxy", "type": "selector", "outbounds": ["Direct"], "default": "Direct", "interrupt_exist_connections": true},
-        {"tag": "AI", "type": "selector", "outbounds": ["Proxy"], "default": "Proxy", "interrupt_exist_connections": true},
-        {"tag": "Telegram", "type": "selector", "outbounds": ["Proxy"], "default": "Proxy", "interrupt_exist_connections": true},
-        {"tag": "Final", "type": "selector", "outbounds": ["Proxy", "Direct"], "default": "Proxy", "interrupt_exist_connections": true}
+        {"tag": "𝗗𝗶𝗿𝗲𝗰𝘁", "type": "direct"},
+        {"tag": "𝗣𝗿𝗼𝘅𝘆", "type": "selector", "outbounds": ["𝗗𝗶𝗿𝗲𝗰𝘁"], "default": "𝗗𝗶𝗿𝗲𝗰𝘁", "interrupt_exist_connections": true},
+        {"tag": "𝗔𝗜", "type": "selector", "outbounds": ["𝗣𝗿𝗼𝘅𝘆"], "default": "𝗣𝗿𝗼𝘅𝘆", "interrupt_exist_connections": true},
+        {"tag": "𝗧𝗲𝗹𝗲𝗴𝗿𝗮𝗺", "type": "selector", "outbounds": ["𝗣𝗿𝗼𝘅𝘆"], "default": "𝗣𝗿𝗼𝘅𝘆", "interrupt_exist_connections": true},
+        {"tag": "𝗙𝗶𝗻𝗮𝗹", "type": "selector", "outbounds": ["𝗣𝗿𝗼𝘅𝘆", "𝗗𝗶𝗿𝗲𝗰𝘁"], "default": "𝗣𝗿𝗼𝘅𝘆", "interrupt_exist_connections": true}
     ],
     "route": {
         "rule_set": [
@@ -66,26 +66,26 @@
         "rules": [
             {"action": "sniff","sniffer": ["http","tls","quic","dns"]},
             {"type": "logical","mode": "or","rules": [{"port": 53},{"protocol": "dns"}],"action": "hijack-dns"},
-            {"ip_is_private": true, "action": "route", "outbound": "Direct"},
-            {"clash_mode": "Direct", "action": "route", "outbound": "Direct"},
-            {"clash_mode": "Global", "action": "route", "outbound": "Proxy"},
+            {"ip_is_private": true, "action": "route", "outbound": "𝗗𝗶𝗿𝗲𝗰𝘁"},
+            {"clash_mode": "Direct", "action": "route", "outbound": "𝗗𝗶𝗿𝗲𝗰𝘁"},
+            {"clash_mode": "Global", "action": "route", "outbound": "𝗣𝗿𝗼𝘅𝘆"},
             {"rule_set": ["Reject"], "action": "reject"},
-            {"rule_set": ["AI"], "action": "route", "outbound": "AI"},
-            {"rule_set": ["Telegram"], "action": "route", "outbound": "Telegram"},
-            {"rule_set": ["Twitter", "Google", "Microsoft", "Github", "Proxy"], "action": "route", "outbound": "Proxy"},
+            {"rule_set": ["AI"], "action": "route", "outbound": "𝗔𝗜"},
+            {"rule_set": ["Telegram"], "action": "route", "outbound": "𝗧𝗲𝗹𝗲𝗴𝗿𝗮𝗺"},
+            {"rule_set": ["Twitter", "Google", "Microsoft", "Github", "Proxy"], "action": "route", "outbound": "𝗣𝗿𝗼𝘅𝘆"},
             {"action": "resolve"},
-            {"rule_set": ["ChinaDomain", "ChinaIP"], "action": "route", "outbound": "Direct"}
+            {"rule_set": ["ChinaDomain", "ChinaIP"], "action": "route", "outbound": "𝗗𝗶𝗿𝗲𝗰𝘁"}
         ],
         "auto_detect_interface": true,
         "default_http_client": "default",
         "default_domain_resolver": "ali-udp",
-        "final": "Final"
+        "final": "𝗙𝗶𝗻𝗮𝗹"
     },
     "http_clients": [
         {
             "tag": "default",
             "version": 2,
-            "detour": "Proxy"
+            "detour": "𝗣𝗿𝗼𝘅𝘆"
         }
     ],
     "services": [
