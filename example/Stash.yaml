@@ -1,0 +1,148 @@
+mode: rule
+log-level: info
+
+dns:
+  default-nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  nameserver:
+    - https://doh.pub/dns-query
+    - https://dns.alidns.com/dns-query
+  fake-ip-filter:
+    - '+.lan'
+    - '*'
+    - '+.local'
+    - '+.cmpassport.com'
+    - id6.me
+    - open.e.189.cn
+    - mdn.open.wo.cn
+    - opencloud.wostore.cn
+    - auth.wosms.cn
+    - '+.10099.com.cn'
+    - '+.msftconnecttest.com'
+    - '+.msftncsi.com'
+    - lancache.steamcontent.com
+
+proxy-providers:
+  Subscribe:
+    url: http://your-service-provider
+    interval: 86400
+    benchmark-url: http://1.1.1.1/generate_204
+    benchmark-timeout: 5
+
+proxy-groups:
+  - name: '𝗣𝗿𝗼𝘅𝘆'
+    type: select
+    use:
+      - Subscribe
+    icon: https://github.com/shindgewongxj/WHATSINStash/raw/main/icon/%24tash.png
+  - name: '𝗧𝗲𝗹𝗲𝗴𝗿𝗮𝗺'
+    type: smart
+    use:
+      - Subscribe
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png
+  - name: '𝗔𝗜'
+    type: fallback
+    use:
+      - Subscribe
+    icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/OpenAI.png
+  - name: '𝗙𝗮𝗹𝗹𝗕𝗮𝗰𝗸'
+    type: fallback
+    use:
+      - Subscribe
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Available_1.png
+  - name: '𝗙𝗶𝗻𝗮𝗹'
+    type: fallback
+    proxies:
+      - 𝗣𝗿𝗼𝘅𝘆
+      - 𝗙𝗮𝗹𝗹𝗕𝗮𝗰𝗸
+      - DIRECT
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Final.png
+
+rule-providers:
+  Direct:
+    behavior: classical
+    format: text
+    interval: 86400
+    url: https://github.com/Repcz/Tool/raw/X/Stash/Rules/Direct.list
+
+  Reject:
+    behavior: classical
+    format: text
+    interval: 86400
+    url: https://github.com/Repcz/Tool/raw/X/Stash/Rules/Reject.list
+
+  Google:
+    behavior: classical
+    format: text
+    interval: 86400
+    url: https://github.com/Repcz/Tool/raw/X/Stash/Rules/Google.list
+
+  Github:
+    behavior: classical
+    format: text
+    interval: 86400
+    url: https://github.com/Repcz/Tool/raw/X/Stash/Rules/Github.list
+
+  Microsoft:
+    behavior: classical
+    format: text
+    interval: 86400
+    url: https://github.com/Repcz/Tool/raw/X/Stash/Rules/Microsoft.list
+
+  AI:
+    behavior: classical
+    format: text
+    interval: 86400
+    url: https://github.com/Repcz/Tool/raw/X/Stash/Rules/AI.list
+
+  Telegram:
+    behavior: classical
+    format: text
+    interval: 86400
+    url: https://github.com/Repcz/Tool/raw/X/Stash/Rules/Telegram.list
+
+  Twitter:
+    behavior: classical
+    format: text
+    interval: 86400
+    url: https://github.com/Repcz/Tool/raw/X/Stash/Rules/Twitter.list
+
+  Proxy:
+    behavior: classical
+    format: text
+    interval: 86400
+    url: https://github.com/Repcz/Tool/raw/X/Stash/Rules/Proxy.list
+
+  AppleServers:
+    behavior: classical
+    format: text
+    interval: 86400
+    url: https://github.com/Repcz/Tool/raw/X/Stash/Rules/AppleServers.list
+
+  Lan:
+    behavior: classical
+    format: text
+    interval: 86400
+    url: https://github.com/Repcz/Tool/raw/X/Stash/Rules/Lan.list
+
+rules:
+  - RULE-SET,Direct,DIRECT
+  - RULE-SET,Reject,REJECT,pre-matching
+  - SCRIPT,quic,REJECT
+  - RULE-SET,Google,𝗙𝗮𝗹𝗹𝗕𝗮𝗰𝗸
+  - RULE-SET,Github,𝗙𝗮𝗹𝗹𝗕𝗮𝗰𝗸
+  - RULE-SET,Microsoft,𝗙𝗮𝗹𝗹𝗕𝗮𝗰𝗸
+  - RULE-SET,AI,𝗔𝗜
+  - RULE-SET,Telegram,𝗧𝗲𝗹𝗲𝗴𝗿𝗮𝗺
+  - RULE-SET,Twitter,𝗙𝗮𝗹𝗹𝗕𝗮𝗰𝗸
+  - RULE-SET,Proxy,𝗣𝗿𝗼𝘅𝘆
+  - RULE-SET,Lan,DIRECT
+  - GEOIP,CN,DIRECT
+  - MATCH,𝗙𝗶𝗻𝗮𝗹
+
+mtproto:
+  port: 2887
+  secret: dd26d1e7523936deb5c47ad16b31fb0719
+  ipv6: true
+  dc-config-url: https://github.com/Repcz/Tool/raw/X/Surge/mtproto-dc-config.json
