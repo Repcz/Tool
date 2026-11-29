@@ -1,25 +1,43 @@
-name: '瑞幸咖啡去广告'
-description: |-
-  移除开屏广告、弹窗和各类横幅推广。
-  @Sliverkiss
-url_rewrites:
-  - match: '(?i)^https://capi\.lkcoffee\.com/resource/m/growUp/calendarList'
-    location: 'http://reject/'
-  - match: '(?i)^https://capi\.lkcoffee\.com/resource/m/promotion/giftCard/topPage'
-    location: 'http://reject/'
-  - match: '(?i)^https://capi\.lkcoffee\.com/resource/m/sys/base/myLittleLuck'
-    location: 'http://reject/'
-  - match: '(?i)^https://capi\.lkcoffee\.com/resource/core/v2/menu/ordinaryUserLayeredArea'
-    location: 'http://reject/'
-  - match: '(?i)^https://capi\.lkcoffee\.com/resource/m/sys/common/modules'
-    location: 'http://reject/'
-  - match: '(?i)^https://capi\.lkcoffee\.com/resource/core/v2/homepage/homePageCoffeeList'
-    location: 'http://reject/'
-  - match: '(?i)^https://capi\.lkcoffee\.com/resource/m/eorder/product/popAppTagProductList'
-    location: 'http://reject/'
-  - match: '(?i)^https://capi\.lkcoffee\.com/resource/m/sys/app/adposNew'
-    location: 'http://reject/'
+name: 瑞幸咖啡去广告
+description: 移除开屏广告、弹窗和各类横幅推广。
+open_url: https://apps.apple.com/app/id1296749505
+author: Sliverkiss[https://github.com/Sliverkiss]
+homepage: https://hub.kelee.one
+icon: https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/LuckinCoffee.png
+rewrites:
+- match: (?i)^https://capi\.lkcoffee\.com/resource/m/growUp/calendarList
+  actions:
+  - respond:
+      status: 404
+- match: (?i)^https://capi\.lkcoffee\.com/resource/m/promotion/giftCard/topPage
+  actions:
+  - respond:
+      status: 404
+- match: (?i)^https://capi\.lkcoffee\.com/resource/m/sys/base/myLittleLuck
+  actions:
+  - respond:
+      status: 404
+- match: (?i)^https://capi\.lkcoffee\.com/resource/core/v2/menu/ordinaryUserLayeredArea
+  actions:
+  - respond:
+      status: 404
+- match: (?i)^https://capi\.lkcoffee\.com/resource/m/sys/common/modules
+  actions:
+  - respond:
+      status: 404
+- match: (?i)^https://capi\.lkcoffee\.com/resource/core/v2/homepage/homePageCoffeeList
+  actions:
+  - respond:
+      status: 404
+- match: (?i)^https://capi\.lkcoffee\.com/resource/m/eorder/product/popAppTagProductList
+  actions:
+  - respond:
+      status: 404
+- match: (?i)^https://capi\.lkcoffee\.com/resource/m/sys/app/adposNew
+  actions:
+  - respond:
+      status: 404
 mitm:
   hostnames:
     includes:
-      - 'capi.lkcoffee.com'
+    - capi.lkcoffee.com

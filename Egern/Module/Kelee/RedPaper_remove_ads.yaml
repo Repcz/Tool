@@ -1,90 +1,120 @@
-name: '小红书去广告'
-description: |-
-  过滤信息流推广，移除图片及视频水印，如有异常，请先清除缓存再尝试。
-  @RuCu6, @fmz200
+name: 小红书去广告
+description: 过滤信息流推广，移除图片及视频水印，如有异常，请先清除缓存再尝试。
+open_url: https://apps.apple.com/app/id741292507
+author: RuCu6[https://github.com/RuCu6], fmz200[https://github.com/fmz200]
+homepage: https://hub.kelee.one
+icon: https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/RedPaper.png
 rules:
-  - and:
-      match:
-        - protocol:
-            match: 'QUIC'
-      policy: 'REJECT'
-url_rewrites:
-  - match: '(?i)^https://ci\.xiaohongshu\.com/system_config/watermark'
-    location: 'http://reject-img/'
-  - match: '(?i)^https://edith\.xiaohongshu\.com/api/sns/v1/surprisebox/(?:get_style|open|submit_action)'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://www\.xiaohongshu\.com/api/marketing/box/trigger\?'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://edith\.xiaohongshu\.com/api/sns/(?:v2/guide/user_banner|v3/note/guide)'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://www\.xiaohongshu\.com/api/sns/(?:v1/ads/resource|v2/hey/\w+/hey_gallery)'
-    location: 'http://reject-dict/'
+- and:
+    match:
+    - protocol:
+        match: QUIC
+    - domain_suffix:
+        match: xiaohongshu.com
+    policy: REJECT
+rewrites:
+- match: (?i)^https://ci\.xiaohongshu\.com/system_config/watermark
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: image/gif
+      body:
+        base64: R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==
+- match: (?i)^https://edith\.xiaohongshu\.com/api/sns/v1/surprisebox/(?:get_style|open|submit_action)
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://www\.xiaohongshu\.com/api/marketing/box/trigger\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://edith\.xiaohongshu\.com/api/sns/(?:v2/guide/user_banner|v3/note/guide)
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://www\.xiaohongshu\.com/api/sns/(?:v1/ads/resource|v2/hey/\w+/hey_gallery)
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
 scriptings:
-  - http_response:
-      match: '(?i)^https://edith\.xiaohongshu\.com/api/sns/v1/note/(?:imagefeed|live_photo/save)'
-      name: '移除图片和实况照片水印'
-      script_url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/RedPaper/RedPaper_remove_ads.js'
-      body_required: true
-  - http_response:
-      match: '(?i)^https://edith\.xiaohongshu\.com/api/sns/v1/system/service/ui/config\?'
-      name: '移除整体配置_ui'
-      script_url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/RedPaper/RedPaper_remove_ads.js'
-      body_required: true
-  - http_response:
-      match: '(?i)^https://edith\.xiaohongshu\.com/api/sns/v1/system_service/config\?'
-      name: '移除开屏广告_config'
-      script_url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/RedPaper/RedPaper_remove_ads.js'
-      body_required: true
-  - http_response:
-      match: '(?i)^https://edith\.xiaohongshu\.com/api/sns/v2/system_service/splash_config'
-      name: '移除开屏广告_splash_config'
-      script_url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/RedPaper/RedPaper_remove_ads.js'
-      body_required: true
-  - http_response:
-      match: '(?i)^https://edith\.xiaohongshu\.com/api/sns/v2/(?:note/widgets|user/followings/followfeed)'
-      name: '移除详情页小部件_关注页感兴趣的人'
-      script_url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/RedPaper/RedPaper_remove_ads.js'
-      body_required: true
-  - http_response:
-      match: '(?i)^https://edith\.xiaohongshu\.com/api/sns/v4/followfeed\?'
-      name: '移除信息流广告'
-      script_url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/RedPaper/RedPaper_remove_ads.js'
-      body_required: true
-  - http_response:
-      match: '(?i)^https://edith\.xiaohongshu\.com/api/sns/v5/recommend/user/follow_recommend\?'
-      name: '移除详情页感兴趣的人'
-      script_url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/RedPaper/RedPaper_remove_ads.js'
-      body_required: true
-  - http_response:
-      match: '(?i)^https://edith\.xiaohongshu\.com/api/sns/(?:v1/interaction/comment/video/download|v5/note/comment/list)'
-      name: '移除评论区实况照片水印'
-      script_url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/RedPaper/RedPaper_remove_ads.js'
-      body_required: true
-  - http_response:
-      match: '(?i)^https://edith\.xiaohongshu\.com/api/sns/(?:v2/note/feed|v3/note/videofeed)'
-      name: '移除图片和视频水印'
-      script_url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/RedPaper/RedPaper_remove_ads.js'
-      body_required: true
-  - http_response:
-      match: '(?i)^https://(?:edith|rec)\.xiaohongshu\.com/api/sns/v6/homefeed\?'
-      name: '移除信息流广告_2'
-      script_url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/RedPaper/RedPaper_remove_ads.js'
-      body_required: true
-  - http_response:
-      match: '(?i)^https://(?:edith|so)\.xiaohongshu\.com/api/sns/v10/search/notes\?'
-      name: '移除搜索页广告'
-      script_url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/RedPaper/RedPaper_remove_ads.js'
-      body_required: true
-  - http_response:
-      match: '(?i)^https://(?:edith|rec|www)\.xiaohongshu\.com/api/sns/(?:v4/note/videofeed|v10/note/video/save)'
-      name: '移除视频水印'
-      script_url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/RedPaper/RedPaper_remove_ads.js'
-      body_required: true
+- http_response:
+    name: 移除图片和实况照片水印
+    match: (?i)^https://edith\.xiaohongshu\.com/api/sns/v1/note/(?:imagefeed|live_photo/save)
+    script_url: https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/RedPaper/RedPaper_remove_ads.js
+    body_required: true
+- http_response:
+    name: 移除整体配置_ui
+    match: (?i)^https://edith\.xiaohongshu\.com/api/sns/v1/system/service/ui/config\?
+    script_url: https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/RedPaper/RedPaper_remove_ads.js
+    body_required: true
+- http_response:
+    name: 移除开屏广告_config
+    match: (?i)^https://edith\.xiaohongshu\.com/api/sns/v1/system_service/config\?
+    script_url: https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/RedPaper/RedPaper_remove_ads.js
+    body_required: true
+- http_response:
+    name: 移除开屏广告_splash_config
+    match: (?i)^https://edith\.xiaohongshu\.com/api/sns/v2/system_service/splash_config
+    script_url: https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/RedPaper/RedPaper_remove_ads.js
+    body_required: true
+- http_response:
+    name: 移除详情页小部件_关注页感兴趣的人
+    match: (?i)^https://edith\.xiaohongshu\.com/api/sns/v2/(?:note/widgets|user/followings/followfeed)
+    script_url: https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/RedPaper/RedPaper_remove_ads.js
+    body_required: true
+- http_response:
+    name: 移除信息流广告
+    match: (?i)^https://edith\.xiaohongshu\.com/api/sns/v4/followfeed\?
+    script_url: https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/RedPaper/RedPaper_remove_ads.js
+    body_required: true
+- http_response:
+    name: 移除详情页感兴趣的人
+    match: (?i)^https://edith\.xiaohongshu\.com/api/sns/v5/recommend/user/follow_recommend\?
+    script_url: https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/RedPaper/RedPaper_remove_ads.js
+    body_required: true
+- http_response:
+    name: 移除评论区实况照片水印
+    match: (?i)^https://edith\.xiaohongshu\.com/api/sns/(?:v1/interaction/comment/video/download|v5/note/comment/list)
+    script_url: https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/RedPaper/RedPaper_remove_ads.js
+    body_required: true
+- http_response:
+    name: 移除图片和视频水印
+    match: (?i)^https://edith\.xiaohongshu\.com/api/sns/(?:v2/note/feed|v3/note/videofeed)
+    script_url: https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/RedPaper/RedPaper_remove_ads.js
+    body_required: true
+- http_response:
+    name: 移除信息流广告_2
+    match: (?i)^https://(?:edith|rec)\.xiaohongshu\.com/api/sns/v6/homefeed\?
+    script_url: https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/RedPaper/RedPaper_remove_ads.js
+    body_required: true
+- http_response:
+    name: 移除搜索页广告
+    match: (?i)^https://(?:edith|so)\.xiaohongshu\.com/api/sns/v10/search/notes\?
+    script_url: https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/RedPaper/RedPaper_remove_ads.js
+    body_required: true
+- http_response:
+    name: 移除视频水印
+    match: (?i)^https://(?:edith|rec|www)\.xiaohongshu\.com/api/sns/(?:v4/note/videofeed|v10/note/video/save)
+    script_url: https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/RedPaper/RedPaper_remove_ads.js
+    body_required: true
 mitm:
   hostnames:
     includes:
-      - 'ci.xiaohongshu.com'
-      - 'edith.xiaohongshu.com'
-      - 'rec.xiaohongshu.com'
-      - 'so.xiaohongshu.com'
-      - 'www.xiaohongshu.com'
+    - ci.xiaohongshu.com
+    - edith.xiaohongshu.com
+    - rec.xiaohongshu.com
+    - so.xiaohongshu.com
+    - www.xiaohongshu.com

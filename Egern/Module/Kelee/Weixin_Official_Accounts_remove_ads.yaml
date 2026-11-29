@@ -1,13 +1,29 @@
-name: '微信公众号去广告'
-description: |-
-  过滤微信公众号广告
-  @RuCu6
-url_rewrites:
-  - match: '(?i)^https://mp\.weixin\.qq\.com/mp/(cps_product_info|getappmsgad|jsmonitor|masonryfeed|relatedarticle)\?'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://mp\.weixin\.qq\.com/mp/relatedsearchword'
-    location: 'http://reject-dict/'
+name: 微信公众号去广告
+description: 过滤微信公众号广告
+open_url: https://apps.apple.com/app/id414478124
+author: RuCu6[https://github.com/RuCu6]
+homepage: https://hub.kelee.one
+icon: https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Weixin.png
+rules:
+- domain_suffix:
+    match: wxs.qq.com
+    policy: REJECT
+rewrites:
+- match: (?i)^https://mp\.weixin\.qq\.com/mp/(cps_product_info|getappmsgad|jsmonitor|masonryfeed|relatedarticle)\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://mp\.weixin\.qq\.com/mp/relatedsearchword
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
 mitm:
   hostnames:
     includes:
-      - 'mp.weixin.qq.com'
+    - mp.weixin.qq.com

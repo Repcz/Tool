@@ -1,45 +1,121 @@
-name: '淘宝去广告'
-description: |-
-  过滤淘宝开屏广告
-  @RuCu6
-url_rewrites:
-  - match: '(?i)^https://acs\.m\.taobao\.com/gw/mtop\.fliggy\.crm\.screen\.(allresource|predict)'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://acs\.m\.taobao\.com/gw/mtop\.alibaba\.advertisementservice\.getadv'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://acs\.m\.taobao\.com/gw/mtop\.alimama\.etao\.config\.query/.+?etao_advertise'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://acs\.m\.taobao\.com/gw/mtop\.alimusic\.common\.mobileservice\.startinit'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://acs\.m\.taobao\.com/gw/mtop\.etao\.noah\.query/.+tao_splash'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://acs\.m\.taobao\.com/gw/mtop\.film\.mtopadvertiseapi\.queryadvertise'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://acs\.m\.taobao\.com/gw/mtop\.o2o\.ad\.gateway\.get'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://acs\.m\.taobao\.com/gw/mtop\.taobao\.idle\.home\.welcome'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://acs\.m\.taobao\.com/gw/mtop\.trip\.activity\.querytmsresources'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://(?:gw|heic)\.alicdn\.com/imgextra/i\d/\d*/?[\w!]+-\d-(?:octopus|tps)-(?:1080|1125)-\d{4}\.(?:jpg|png)_(?:1\d{3}|9\d{2})x(?:\d|1\d{3}|9\d{2})q[59]0'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://guide-acs\.m\.taobao\.com/gw/mtop\.taobao\.(volvo\.secondfloor\.getconfig|wireless\.home\.newface\.awesome\.get)'
-    location: 'http://reject-dict/'
+name: 淘宝去广告
+description: 过滤淘宝开屏广告
+open_url: https://apps.apple.com/app/id387682726
+author: RuCu6[https://github.com/RuCu6]
+homepage: https://hub.kelee.one
+icon: https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Taobao.png
+rules:
+- domain:
+    match: adashx.m.taobao.com
+    policy: REJECT
+- domain:
+    match: ossgw.alicdn.com
+    policy: REJECT
+- domain:
+    match: ems.youku.com
+    policy: REJECT
+- domain:
+    match: hudong.alicdn.com
+    policy: REJECT
+- domain:
+    match: h-adashx.ut.taobao.com
+    policy: REJECT
+- domain:
+    match: ut.taobao.com
+    policy: REJECT
+rewrites:
+- match: (?i)^https://acs\.m\.taobao\.com/gw/mtop\.fliggy\.crm\.screen\.(allresource|predict)
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://acs\.m\.taobao\.com/gw/mtop\.alibaba\.advertisementservice\.getadv
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://acs\.m\.taobao\.com/gw/mtop\.alimama\.etao\.config\.query/.+?etao_advertise
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://acs\.m\.taobao\.com/gw/mtop\.alimusic\.common\.mobileservice\.startinit
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://acs\.m\.taobao\.com/gw/mtop\.etao\.noah\.query/.+tao_splash
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://acs\.m\.taobao\.com/gw/mtop\.film\.mtopadvertiseapi\.queryadvertise
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://acs\.m\.taobao\.com/gw/mtop\.o2o\.ad\.gateway\.get
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://acs\.m\.taobao\.com/gw/mtop\.taobao\.idle\.home\.welcome
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://acs\.m\.taobao\.com/gw/mtop\.trip\.activity\.querytmsresources
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://(?:gw|heic)\.alicdn\.com/imgextra/i\d/\d*/?[\w!]+-\d-(?:octopus|tps)-(?:1080|1125)-\d{4}\.(?:jpg|png)_(?:1\d{3}|9\d{2})x(?:\d|1\d{3}|9\d{2})q[59]0
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://guide-acs\.m\.taobao\.com/gw/mtop\.taobao\.(volvo\.secondfloor\.getconfig|wireless\.home\.newface\.awesome\.get)
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
 scriptings:
-  - http_response:
-      match: '(?i)^https://guide-acs\.m\.taobao\.com/gw/mtop\.taobao\.(cloudvideo\.video\.query|wireless\.home\.splash\.awesome\.get)'
-      name: '移除淘宝开屏广告'
-      script_url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/Taobao/Taobao_remove_ads.js'
-      body_required: true
-  - http_response:
-      match: '(?i)^https://poplayer\.template\.alibaba\.com/\w+\.json'
-      name: '移除淘宝开屏广告_2'
-      script_url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/Taobao/Taobao_remove_ads.js'
-      body_required: true
+- http_response:
+    name: 移除淘宝开屏广告
+    match: (?i)^https://guide-acs\.m\.taobao\.com/gw/mtop\.taobao\.(cloudvideo\.video\.query|wireless\.home\.splash\.awesome\.get)
+    script_url: https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/Taobao/Taobao_remove_ads.js
+    body_required: true
+- http_response:
+    name: 移除淘宝开屏广告_2
+    match: (?i)^https://poplayer\.template\.alibaba\.com/\w+\.json
+    script_url: https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/Taobao/Taobao_remove_ads.js
+    body_required: true
 mitm:
   hostnames:
     includes:
-      - 'acs.m.taobao.com'
-      - 'heic.alicdn.com'
-      - 'guide-acs.m.taobao.com'
-      - 'poplayer.template.alibaba.com'
+    - acs.m.taobao.com
+    - heic.alicdn.com
+    - guide-acs.m.taobao.com
+    - poplayer.template.alibaba.com

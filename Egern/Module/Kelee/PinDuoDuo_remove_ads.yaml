@@ -1,131 +1,294 @@
-name: '拼多多去广告'
-description: |-
-  移除开屏广告、底栏多多视频、会场入口、聊天页面精选推荐及推广，精简首页和个人中心。
-  @ZenmoFeiShi, @可莉🅥
+name: 拼多多去广告
+description: 移除开屏广告、底栏多多视频、会场入口、聊天页面精选推荐及推广，精简首页和个人中心。
+open_url: https://apps.apple.com/app/id1044283059
+author: ZenmoFeiShi[https://github.com/ZenmoFeiShi], 可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md]
+homepage: https://hub.kelee.one
+icon: https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/PinDuoDuo.png
 rules:
-  - and:
-      match:
-        - url_regex:
-            match: '"^http:\/\/((25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.){3}(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\/d(\d)?"'
-        - user_agent:
-            match: '"*com.xunmeng.pinduoduo*"'
-      policy: 'REJECT'
-  - and:
-      match:
-        - url_regex:
-            match: '"^http:\/\/\[[0-9a-fA-F:]+\]\/d(\d)?\?"'
-        - user_agent:
-            match: '"*com.xunmeng.pinduoduo*"'
-      policy: 'REJECT'
-  - and:
-      match:
-        - protocol:
-            match: 'QUIC'
-      policy: 'REJECT'
-url_rewrites:
-  - match: '(?i)^https://api\.pinduoduo\.com/api/aristotle/unrated_order_for_unreceived_tab\?'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://api\.pinduoduo\.com/api/aristotle/query_order_list_tabs_element\?'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://api\.pinduoduo\.com/api/aquarius/hungary/global/homepage\?'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://api\.pinduoduo\.com/api/caterham/v3/query/order_express_group\?'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://api\.pinduoduo\.com/search_hotquery\?'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://api\.pinduoduo\.com/api/zaire_biz/chat/resource/get_list_data\?'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://api\.pinduoduo\.com/api/caterham/v3/query/new_chat_group\?'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://api\.pinduoduo\.com/api/alexa/goods/back_up\?'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://api\.pinduoduo\.com/api/caterham/v3/query/personal\?'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://api\.pinduoduo\.com/api/brand-olay/goods_detail/bybt_guide\?'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://api\.pinduoduo\.com/api/engels/reviews/require/append\?'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://api\.pinduoduo\.com/api/caterham/v3/query/my_order_group\?'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://api\.pinduoduo\.com/api/caterham/v3/query/likes\?'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://api\.pinduoduo\.com/api/phantom/gbdbpdv/extra\?'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://api\.pinduoduo\.com/api/manufacturer/cross/shortcut/list\?'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://api\.pinduoduo\.com/api/dunkirk/liveactivity/push/create/url/report\?'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://api\.pinduoduo\.com/api/growth/nagato/app/index/gather\?'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://api\.pinduoduo\.com/api/engels/wait/receive/review\?'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://api\.pinduoduo\.com/api/buffon/nasus/recommend\?'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://api\.pinduoduo\.com/api/caterham/v2/query/goods_detail_with_tags\?'
-    location: 'http://reject-dict/'
-body_rewrites:
-  - response_jq:
-      match: '(?i)^https://api\.pinduoduo\.com/api/alexa/homepage/hub\?'
-      filter: 'delpaths([["result","dy_module","irregular_banner_dy"]])'
-  - response_jq:
-      match: '(?i)^https://api\.pinduoduo\.com/api/alexa/homepage/hub\?'
-      filter: 'delpaths([["result","icon_set"]])'
-  - response_jq:
-      match: '(?i)^https://api\.pinduoduo\.com/api/alexa/homepage/hub\?'
-      filter: 'delpaths([["result","search_bar_hot_query"]])'
-  - response_jq:
-      match: '(?i)^https://api\.pinduoduo\.com/api/alexa/homepage/hub\?'
-      filter: 'delpaths([["result","dy_module","irregular_banner_dy"]])'
-  - response_jq:
-      match: '(?i)^https://api\.pinduoduo\.com/api/alexa/homepage/hub\?'
-      filter: '.result.bottom_tabs? |= map(select(.link | IN("index.html", "chat_list.html", "personal.html"))) | .result.buffer_bottom_tabs? |= map(select(.link | IN("index.html", "chat_list.html", "personal.html"))) | .result.all_top_opts |= map(del(.selected_image, .image, .height, .width))'
-  - response_jq:
-      match: '(?i)^https://api\.pinduoduo\.com/search\?'
-      filter: 'delpaths([["expansion"]])'
-  - response_jq:
-      match: '(?i)^https://api\.pinduoduo\.com/api/philo/personal/hub\?'
-      filter: 'delpaths([["monthly_card_entrance"]])'
-  - response_jq:
-      match: '(?i)^https://api\.pinduoduo\.com/api/philo/personal/hub\?'
-      filter: 'delpaths([["personal_center_style_v2_vo"]])'
-  - response_jq:
-      match: '(?i)^https://api\.pinduoduo\.com/api/philo/personal/hub\?'
-      filter: 'delpaths([["icon_set","icons"]])'
-  - response_jq:
-      match: '(?i)^https://api\.pinduoduo\.com/api/philo/personal/hub\?'
-      filter: 'delpaths([["icon_set","top_personal_icons"]])'
-  - response_jq:
-      match: '(?i)^https://api\.pinduoduo\.com/api/philo/personal/hub\?'
-      filter: 'delpaths([["personal_banner"]])'
-  - response_jq:
-      match: '(?i)^https://api\.pinduoduo\.com/api/oak/integration/render\?'
-      filter: 'delpaths([["bottom_section_list"]])'
-  - response_jq:
-      match: '(?i)^https://api\.pinduoduo\.com/api/oak/integration/render\?'
-      filter: 'delpaths([["ui","bottom_section"]])'
-  - response_jq:
-      match: '(?i)^https://api\.pinduoduo\.com/api/oak/integration/render\?'
-      filter: 'delpaths([["ui","live_section","float_info"]])'
-  - response_jq:
-      match: '(?i)^https://api\.pinduoduo\.com/api/caterham/v3/query/order_detail_group\?'
-      filter: 'delpaths([["data","goods_list"]])'
-  - response_jq:
-      match: '(?i)^https://api\.pinduoduo\.com/order/'
-      filter: 'delpaths([["marketing_banner_vo"]])'
-  - response_jq:
-      match: '(?i)^https://api\.pinduoduo\.com/order/'
-      filter: 'delpaths([["shipping","banner_above_recommend"]])'
-  - response_jq:
-      match: '(?i)^https://api\.pinduoduo\.com/api/aristotle/order_list_v4\?'
-      filter: '.orders |= map(.order_buttons |= map(del(.order_growth_tip)))'
+- and:
+    match:
+    - url_regex:
+        match: ^http:\/\/((25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.){3}(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\/d(\d)?
+    - user_agent:
+        match: '*com.xunmeng.pinduoduo*'
+    policy: REJECT
+- and:
+    match:
+    - url_regex:
+        match: ^http:\/\/\[[0-9a-fA-F:]+\]\/d(\d)?\?
+    - user_agent:
+        match: '*com.xunmeng.pinduoduo*'
+    policy: REJECT
+- and:
+    match:
+    - domain:
+        match: api.pinduoduo.com
+    - protocol:
+        match: QUIC
+    policy: REJECT
+- domain:
+    match: titan.pinduoduo.com
+    policy: REJECT
+- domain:
+    match: xg.pinduoduo.com
+    policy: REJECT
+- domain:
+    match: cdl-1.pddpic.com
+    policy: REJECT
+- domain:
+    match: titan.pinduoduo.com
+    policy: REJECT
+- domain:
+    match: cdl-p2.pddpic.com
+    policy: REJECT
+- domain:
+    match: cd-1.pddpic.com
+    policy: REJECT
+- domain:
+    match: apm.pinduoduo.com
+    policy: REJECT
+- domain:
+    match: th-b.pinduoduo.com
+    policy: REJECT
+- domain:
+    match: ta.pinduoduo.com
+    policy: REJECT
+- domain:
+    match: th.pinduoduo.com
+    policy: REJECT
+- domain:
+    match: th-a.pinduoduo.com
+    policy: REJECT
+- domain:
+    match: ta-a.pinduoduo.com
+    policy: REJECT
+- domain:
+    match: meta.pinduoduo.com
+    policy: REJECT
+- domain:
+    match: apm-a.pinduoduo.com
+    policy: REJECT
+rewrites:
+- match: (?i)^https://api\.pinduoduo\.com/api/aristotle/unrated_order_for_unreceived_tab\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://api\.pinduoduo\.com/api/aristotle/query_order_list_tabs_element\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://api\.pinduoduo\.com/api/aquarius/hungary/global/homepage\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://api\.pinduoduo\.com/api/caterham/v3/query/order_express_group\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://api\.pinduoduo\.com/search_hotquery\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://api\.pinduoduo\.com/api/zaire_biz/chat/resource/get_list_data\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://api\.pinduoduo\.com/api/caterham/v3/query/new_chat_group\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://api\.pinduoduo\.com/api/alexa/goods/back_up\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://api\.pinduoduo\.com/api/caterham/v3/query/personal\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://api\.pinduoduo\.com/api/brand-olay/goods_detail/bybt_guide\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://api\.pinduoduo\.com/api/engels/reviews/require/append\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://api\.pinduoduo\.com/api/caterham/v3/query/my_order_group\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://api\.pinduoduo\.com/api/caterham/v3/query/likes\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://api\.pinduoduo\.com/api/phantom/gbdbpdv/extra\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://api\.pinduoduo\.com/api/manufacturer/cross/shortcut/list\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://api\.pinduoduo\.com/api/dunkirk/liveactivity/push/create/url/report\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://api\.pinduoduo\.com/api/growth/nagato/app/index/gather\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://api\.pinduoduo\.com/api/engels/wait/receive/review\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://api\.pinduoduo\.com/api/buffon/nasus/recommend\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://api\.pinduoduo\.com/api/caterham/v2/query/goods_detail_with_tags\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://api\.pinduoduo\.com/api/alexa/homepage/hub\?
+  actions:
+  - response_body:
+      jq: delpaths([["result","dy_module","irregular_banner_dy"]])
+- match: (?i)^https://api\.pinduoduo\.com/api/alexa/homepage/hub\?
+  actions:
+  - response_body:
+      jq: delpaths([["result","icon_set"]])
+- match: (?i)^https://api\.pinduoduo\.com/api/alexa/homepage/hub\?
+  actions:
+  - response_body:
+      jq: delpaths([["result","search_bar_hot_query"]])
+- match: (?i)^https://api\.pinduoduo\.com/api/alexa/homepage/hub\?
+  actions:
+  - response_body:
+      jq: delpaths([["result","dy_module","irregular_banner_dy"]])
+- match: (?i)^https://api\.pinduoduo\.com/api/alexa/homepage/hub\?
+  actions:
+  - response_body:
+      jq: .result.bottom_tabs? |= map(select(.link | IN("index.html", "chat_list.html", "personal.html"))) | .result.buffer_bottom_tabs? |= map(select(.link | IN("index.html", "chat_list.html", "personal.html"))) | .result.all_top_opts |= map(del(.selected_image, .image, .height, .width))
+- match: (?i)^https://api\.pinduoduo\.com/search\?
+  actions:
+  - response_body:
+      jq: delpaths([["expansion"]])
+- match: (?i)^https://api\.pinduoduo\.com/api/philo/personal/hub\?
+  actions:
+  - response_body:
+      jq: delpaths([["monthly_card_entrance"]])
+- match: (?i)^https://api\.pinduoduo\.com/api/philo/personal/hub\?
+  actions:
+  - response_body:
+      jq: delpaths([["personal_center_style_v2_vo"]])
+- match: (?i)^https://api\.pinduoduo\.com/api/philo/personal/hub\?
+  actions:
+  - response_body:
+      jq: delpaths([["icon_set","icons"]])
+- match: (?i)^https://api\.pinduoduo\.com/api/philo/personal/hub\?
+  actions:
+  - response_body:
+      jq: delpaths([["icon_set","top_personal_icons"]])
+- match: (?i)^https://api\.pinduoduo\.com/api/philo/personal/hub\?
+  actions:
+  - response_body:
+      jq: delpaths([["personal_banner"]])
+- match: (?i)^https://api\.pinduoduo\.com/api/oak/integration/render\?
+  actions:
+  - response_body:
+      jq: delpaths([["bottom_section_list"]])
+- match: (?i)^https://api\.pinduoduo\.com/api/oak/integration/render\?
+  actions:
+  - response_body:
+      jq: delpaths([["ui","bottom_section"]])
+- match: (?i)^https://api\.pinduoduo\.com/api/oak/integration/render\?
+  actions:
+  - response_body:
+      jq: delpaths([["ui","live_section","float_info"]])
+- match: (?i)^https://api\.pinduoduo\.com/api/caterham/v3/query/order_detail_group\?
+  actions:
+  - response_body:
+      jq: delpaths([["data","goods_list"]])
+- match: (?i)^https://api\.pinduoduo\.com/order/
+  actions:
+  - response_body:
+      jq: delpaths([["marketing_banner_vo"]])
+- match: (?i)^https://api\.pinduoduo\.com/order/
+  actions:
+  - response_body:
+      jq: delpaths([["shipping","banner_above_recommend"]])
+- match: (?i)^https://api\.pinduoduo\.com/api/aristotle/order_list_v4\?
+  actions:
+  - response_body:
+      jq: .orders |= map(.order_buttons |= map(del(.order_growth_tip)))
 scriptings:
-  - http_response:
-      match: '(?i)^https://m\.pinduoduo\.net/mdkd/package\?from_app_scan'
-      name: '移除扫码取件页面商品推荐及弹窗'
-      script_url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/PinDuoDuo/PinDuoDuo_remove_ads.js'
-      body_required: true
+- http_response:
+    name: 移除扫码取件页面商品推荐及弹窗
+    match: (?i)^https://m\.pinduoduo\.net/mdkd/package\?from_app_scan
+    script_url: https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Script/PinDuoDuo/PinDuoDuo_remove_ads.js
+    body_required: true
 mitm:
   hostnames:
     includes:
-      - 'api.pinduoduo.com'
-      - 'm.pinduoduo.net'
+    - api.pinduoduo.com
+    - m.pinduoduo.net

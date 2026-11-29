@@ -1,335 +1,612 @@
-name: 'HTTPDNS拦截器'
-description: |-
-  此插件是所有去广告插件的依赖，拦截常见的HTTPDNS服务，以确保这些请求都能够在Loon的DNS框架下工作。
-  @可莉🅥, @VirgilClyne
+name: HTTPDNS拦截器
+description: 此插件是所有去广告插件的依赖，拦截常见的HTTPDNS服务，以确保这些请求都能够在Loon的DNS框架下工作。
+open_url: ''
+author: 可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md], VirgilClyne[https://github.com/VirgilClyne]
+homepage: https://hub.kelee.one
+icon: https://raw.githubusercontent.com/luestr/IconResource/main/Other_icon/120px/HTTPDNS.png
 rules:
-  - user_agent:
-      match: '"httpdns*"'
-      policy: 'REJECT'
-  - user_agent:
-      match: '"httpsdns*"'
-      policy: 'REJECT'
-  - user_agent:
-      match: '"Httpdns*"'
-      policy: 'REJECT'
-  - user_agent:
-      match: '"Httpsdns*"'
-      policy: 'REJECT'
-  - and:
-      match:
-        - url_regex:
-            match: '^http:\/\/119\.29\.29\.90\/d\?'
-        - user_agent:
-            match: '%E5%98%80%E5%97%92%E5%87%BA%E8%A1%8C*'
-      policy: 'DIRECT'
-  - and:
-      match:
-        - url_regex:
-            match: '^http:\/\/119\.28\.28\.90\/d\?'
-        - user_agent:
-            match: '%E5%98%80%E5%97%92%E5%87%BA%E8%A1%8C*'
-      policy: 'DIRECT'
-  - url_regex:
-      match: '"^http:\/\/((25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.){3}(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:\/v?[0-9]+)?\/(?:sign_)?(?:(?:d|ss)[46]?|resolve)\?"'
-      policy: 'REJECT'
-  - url_regex:
-      match: '"^http:\/\/\[[0-9a-fA-F:]+\](?:\/v?[0-9]+)?\/(?:sign_)?(?:(?:d|ss)[46]?|resolve)\?"'
-      policy: 'REJECT'
-  - url_regex:
-      match: '"^http:\/\/103\.44\.58\.64\/md\?"'
-      policy: 'REJECT'
-  - url_regex:
-      match: '"^http:\/\/cdn\.wup\.huya\.com\/launch\/queryHttpDns"'
-      policy: 'REJECT'
-  - url_regex:
-      match: '"^http:\/\/xmc\.ximalaya\.com\/xmlymain-login-web\/login\/"'
-      policy: 'REJECT'
-  - ip_cidr:
-      match: '39.156.140.30/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '39.156.140.47/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '39.156.140.245/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '42.81.232.18/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '42.187.182.106/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '42.187.182.123/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '42.187.184.154/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '43.130.30.237/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '43.130.30.240/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '43.137.153.151/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '43.137.159.31/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '43.152.112.101/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '43.153.248.120/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '60.28.172.100/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '61.151.231.157/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '101.32.104.104/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '106.39.206.21/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '106.39.206.25/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '106.39.206.70/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '111.31.201.194/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '111.31.241.76/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '111.31.241.140/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '111.206.147.156/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '111.206.147.210/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '111.206.148.27/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '116.128.177.249/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '116.130.224.150/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '116.130.224.205/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '117.185.247.73/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '123.151.48.171/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '123.151.48.193/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '123.151.48.208/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '123.151.54.50/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '180.153.202.85/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '183.192.196.31/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '203.205.129.102/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '203.205.234.132/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '220.196.159.73/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '203.107.1.0/24'
-      policy: 'REJECT'
-      no_resolve: true
-  - url_regex:
-      match: '"^http:\/\/amdc\.m\.taobao\.com\/amdc\/mobileDispatch"'
-      policy: 'REJECT'
-  - url_regex:
-      match: '"^http:\/\/47\.246\.103\.9\/amdc\/mobileDispatch"'
-      policy: 'REJECT'
-  - url_regex:
-      match: '"^http:\/\/47\.246\.103\.10\/amdc\/mobileDispatch"'
-      policy: 'REJECT'
-  - url_regex:
-      match: '"^http:\/\/59\.82\.113\.10\/amdc\/mobileDispatch"'
-      policy: 'REJECT'
-  - url_regex:
-      match: '"^http:\/\/59\.82\.113\.219\/amdc\/mobileDispatch"'
-      policy: 'REJECT'
-  - ip_cidr:
-      match: '186.76.76.200/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '180.76.76.200/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '101.124.19.122/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '103.224.222.208/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '119.29.29.98/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '119.29.29.99/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - url_regex:
-      match: '"^http:\/\/103\.37\.155\.60\/fetch"'
-      policy: 'REJECT'
-  - ip_cidr:
-      match: '59.111.239.61/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '59.111.239.62/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '115.236.121.51/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '115.236.121.195/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '39.97.130.51/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '39.97.128.148/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - url_regex:
-      match: '"^http:\/\/api\.weibo\.cn\/\d+\/httpdns\/config"'
-      policy: 'REJECT'
-  - url_regex:
-      match: '"^http:\/\/api\.weibo\.cn\/httpdns\/config"'
-      policy: 'REJECT'
-  - url_regex:
-      match: '^http:\/\/((25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.){3}(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\/v\d\/resolv\?'
-      policy: 'REJECT'
-  - ip_cidr:
-      match: '103.41.167.237/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '118.89.204.198/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '182.61.194.7/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '116.85.2.41/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '116.85.3.39/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '123.207.209.142/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '139.199.240.84/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - ip_cidr:
-      match: '81.71.61.216/32'
-      policy: 'REJECT'
-      no_resolve: true
-  - url_regex:
-      match: '"^http:\/\/((25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.){3}(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?):\d+\/httpdns\/"'
-      policy: 'REJECT'
-  - url_regex:
-      match: '"^http:\/\/\[[0-9a-fA-F:]+\]:\d+\/httpdns\/"'
-      policy: 'REJECT'
-url_rewrites:
-  - match: '(?i)^https?://appconf\.mail\.163\.com/mailmaster/api/http/urlConfig\.do$'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https?://cdn\.wup\.huya\.com/monitor/monitor\.jsp'
-    location: 'http://reject/'
-  - match: '(?i)^https://msglb\.91160\.com/msg/outer/broker/get$'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://gslbali\.ximalaya\.com/linkeye-cloud/httpdns/'
-    location: 'http://reject/'
-  - match: '(?i)^https://ucdc\d?-upaas\.uc\.cn/api/v\d/dns_query\?'
-    location: 'http://reject-dict/'
-  - match: '(?i)^https://gw-cn\.jiaoliuqu\.com/taqu-im-broadcast-srv/v\d/Comet/get\?'
-    location: 'http://reject-dict/'
+- domain_keyword:
+    match: httpdns
+    policy: REJECT
+- domain_keyword:
+    match: httpsdns
+    policy: REJECT
+- user_agent:
+    match: httpdns*
+    policy: REJECT
+- user_agent:
+    match: httpsdns*
+    policy: REJECT
+- user_agent:
+    match: Httpdns*
+    policy: REJECT
+- user_agent:
+    match: Httpsdns*
+    policy: REJECT
+- and:
+    match:
+    - url_regex:
+        match: ^http:\/\/119\.29\.29\.90\/d\?
+    - user_agent:
+        match: '%E5%98%80%E5%97%92%E5%87%BA%E8%A1%8C*'
+    policy: DIRECT
+- and:
+    match:
+    - url_regex:
+        match: ^http:\/\/119\.28\.28\.90\/d\?
+    - user_agent:
+        match: '%E5%98%80%E5%97%92%E5%87%BA%E8%A1%8C*'
+    policy: DIRECT
+- url_regex:
+    match: ^http:\/\/((25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.){3}(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:\/v?[0-9]+)?\/(?:sign_)?(?:(?:d|ss)[46]?|resolve)\?
+    policy: REJECT
+- url_regex:
+    match: ^http:\/\/\[[0-9a-fA-F:]+\](?:\/v?[0-9]+)?\/(?:sign_)?(?:(?:d|ss)[46]?|resolve)\?
+    policy: REJECT
+- domain:
+    match: yyapp-httpdns.gslb.yy.com
+    policy: REJECT
+- domain:
+    match: union-httpdns.gslb.yy.com
+    policy: REJECT
+- domain:
+    match: yuyin-httpdns.gslb.yy.com
+    policy: REJECT
+- domain:
+    match: httpdns-v6.gslb.yy.com
+    policy: REJECT
+- url_regex:
+    match: ^http:\/\/103\.44\.58\.64\/md\?
+    policy: REJECT
+- url_regex:
+    match: ^http:\/\/cdn\.wup\.huya\.com\/launch\/queryHttpDns
+    policy: REJECT
+- domain:
+    match: dns2.q2cdn.com
+    policy: REJECT
+- url_regex:
+    match: ^http:\/\/xmc\.ximalaya\.com\/xmlymain-login-web\/login\/
+    policy: REJECT
+- domain:
+    match: dns.weixin.qq.com
+    policy: REJECT
+- domain:
+    match: dns.weixin.qq.com.cn
+    policy: REJECT
+- domain:
+    match: aedns.weixin.qq.com
+    policy: REJECT
+- ip_cidr:
+    match: 39.156.140.30/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 39.156.140.47/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 39.156.140.245/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 42.81.232.18/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 42.187.182.106/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 42.187.182.123/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 42.187.184.154/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 43.130.30.237/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 43.130.30.240/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 43.137.153.151/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 43.137.159.31/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 43.152.112.101/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 43.153.248.120/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 60.28.172.100/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 61.151.231.157/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 101.32.104.104/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 106.39.206.21/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 106.39.206.25/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 106.39.206.70/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 111.31.201.194/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 111.31.241.76/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 111.31.241.140/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 111.206.147.156/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 111.206.147.210/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 111.206.148.27/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 116.128.177.249/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 116.130.224.150/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 116.130.224.205/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 117.185.247.73/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 123.151.48.171/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 123.151.48.193/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 123.151.48.208/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 123.151.54.50/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 180.153.202.85/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 183.192.196.31/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 203.205.129.102/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 203.205.234.132/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 220.196.159.73/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr6:
+    match: 240e:928:1400:10::25/128
+    policy: REJECT
+    no_resolve: true
+- ip_cidr6:
+    match: 2402:4e00:8030:1::17/128
+    policy: REJECT
+    no_resolve: true
+- ip_cidr6:
+    match: 2402:4e00:1900:1700:0:9554:1ad9:c3a/128
+    policy: REJECT
+    no_resolve: true
+- ip_cidr6:
+    match: 2408:8711:10:10::20/128
+    policy: REJECT
+    no_resolve: true
+- ip_cidr6:
+    match: 2409:8702:4860:10::4d/128
+    policy: REJECT
+    no_resolve: true
+- domain:
+    match: httpdns.kg.qq.com
+    policy: REJECT
+- domain:
+    match: httpdns.bilivideo.com
+    policy: REJECT
+- domain:
+    match: httpdns.browser.miui.com
+    policy: REJECT
+- domain:
+    match: resolver.msg.xiaomi.net
+    policy: REJECT
+- domain:
+    match: httpdns.alicdn.com
+    policy: REJECT
+- domain:
+    match: httpdns-api.aliyuncs.com
+    policy: REJECT
+- domain:
+    match: httpdns-sc.aliyuncs.com
+    policy: REJECT
+- ip_cidr:
+    match: 203.107.1.0/24
+    policy: REJECT
+    no_resolve: true
+- domain:
+    match: amdc.alipay.com
+    policy: REJECT
+- domain:
+    match: ucdc.upaas.quark.cn
+    policy: REJECT
+- domain:
+    match: httpdns.danuoyi.tbcache.com
+    policy: REJECT
+- url_regex:
+    match: ^http:\/\/amdc\.m\.taobao\.com\/amdc\/mobileDispatch
+    policy: REJECT
+- url_regex:
+    match: ^http:\/\/47\.246\.103\.9\/amdc\/mobileDispatch
+    policy: REJECT
+- url_regex:
+    match: ^http:\/\/47\.246\.103\.10\/amdc\/mobileDispatch
+    policy: REJECT
+- url_regex:
+    match: ^http:\/\/59\.82\.113\.10\/amdc\/mobileDispatch
+    policy: REJECT
+- url_regex:
+    match: ^http:\/\/59\.82\.113\.219\/amdc\/mobileDispatch
+    policy: REJECT
+- domain:
+    match: xpis-xcdn.youku.com
+    policy: REJECT
+- domain:
+    match: pre-xpis-xcdn.youku.com
+    policy: REJECT
+- domain:
+    match: xpis-tel-xcdn.youku.com
+    policy: REJECT
+- domain:
+    match: xpis-mob-xcdn.youku.com
+    policy: REJECT
+- domain:
+    match: httpdns.cctv.com
+    policy: REJECT
+- domain:
+    match: httpdns-browser.platform.dbankcloud.cn
+    policy: REJECT
+- domain:
+    match: httpdns.huaweicloud.com
+    policy: REJECT
+- domain:
+    match: httpdns.c.cdnhwc2.com
+    policy: REJECT
+- domain:
+    match: httpdns.platform.dbankcloud.cn
+    policy: REJECT
+- domain:
+    match: httpdns.platform.dbankcloud.com
+    policy: REJECT
+- domain:
+    match: httpdns1.cc.cdnhwc5.com
+    policy: REJECT
+- domain:
+    match: doh.ptqy.gitv.tv
+    policy: REJECT
+- domain:
+    match: httpdns.baidu.com
+    policy: REJECT
+- domain:
+    match: httpsdns.baidu.com
+    policy: REJECT
+- domain:
+    match: httpdns.bcelive.com
+    policy: REJECT
+- domain:
+    match: httpdns.baidubce.com
+    policy: REJECT
+- domain:
+    match: dns.iqiyi.com
+    policy: REJECT
+- domain:
+    match: doh.iqiyi.com
+    policy: REJECT
+- domain:
+    match: dns.qiyipic.iqiyi.com
+    policy: REJECT
+- domain:
+    match: httpdns.n.shifen.com
+    policy: REJECT
+- ip_cidr:
+    match: 186.76.76.200/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 180.76.76.200/32
+    policy: REJECT
+    no_resolve: true
+- domain:
+    match: httpdns.ocloud.heytapmobi.com
+    policy: REJECT
+- domain:
+    match: httpdns.push.heytapmobi.com
+    policy: REJECT
+- domain:
+    match: dns.jd.com
+    policy: REJECT
+- ip_cidr:
+    match: 101.124.19.122/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr6:
+    match: 2402:db40:5100:1011::5/128
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 103.224.222.208/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 119.29.29.98/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 119.29.29.99/32
+    policy: REJECT
+    no_resolve: true
+- domain:
+    match: dotserver.douyucdn.cn
+    policy: REJECT
+- domain:
+    match: hdns.ksyun.com
+    policy: REJECT
+- domain:
+    match: httpdns.push.oppomobile.com
+    policy: REJECT
+- domain:
+    match: httpdns.ocloud.oppomobile.com
+    policy: REJECT
+- domain:
+    match: cdndns.kwd.inkuai.com
+    policy: REJECT
+- domain:
+    match: hdns.k-dyn.com
+    policy: REJECT
+- domain:
+    match: kuaishou.httpdns.pro
+    policy: REJECT
+- domain:
+    match: httpdns.kwd.inkuai.com
+    policy: REJECT
+- domain:
+    match: apidns.kwd.inkuai.com
+    policy: REJECT
+- domain:
+    match: apidns-js.kwd.inkuai.com
+    policy: REJECT
+- domain:
+    match: httpdns.meituan.com
+    policy: REJECT
+- domain:
+    match: httpdnsmultiapi.meituan.com
+    policy: REJECT
+- domain:
+    match: httpdnsmultiapivip.meituan.com
+    policy: REJECT
+- url_regex:
+    match: ^http:\/\/103\.37\.155\.60\/fetch
+    policy: REJECT
+- domain:
+    match: httpdns.music.163.com
+    policy: REJECT
+- domain:
+    match: httpdns.n.netease.com
+    policy: REJECT
+- domain:
+    match: httpdns-sdk.n.netease.com
+    policy: REJECT
+- domain:
+    match: httpdns.yunxindns.com
+    policy: REJECT
+- domain:
+    match: lofter.httpdns.c.163.com
+    policy: REJECT
+- domain:
+    match: music.httpdns.c.163.com
+    policy: REJECT
+- domain:
+    match: httpdns.yunxindns.com
+    policy: REJECT
+- ip_cidr:
+    match: 59.111.239.61/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 59.111.239.62/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 115.236.121.51/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 115.236.121.195/32
+    policy: REJECT
+    no_resolve: true
+- domain:
+    match: httpdns.zybang.com
+    policy: REJECT
+- domain:
+    match: httpdns.calorietech.com
+    policy: REJECT
+- domain:
+    match: dns.weibo.cn
+    policy: REJECT
+- ip_cidr:
+    match: 39.97.130.51/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 39.97.128.148/32
+    policy: REJECT
+    no_resolve: true
+- url_regex:
+    match: ^http:\/\/api\.weibo\.cn\/\d+\/httpdns\/config
+    policy: REJECT
+- url_regex:
+    match: ^http:\/\/api\.weibo\.cn\/httpdns\/config
+    policy: REJECT
+- url_regex:
+    match: ^http:\/\/((25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.){3}(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\/v\d\/resolv\?
+    policy: REJECT
+- ip_cidr:
+    match: 103.41.167.237/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 118.89.204.198/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 182.61.194.7/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr6:
+    match: 2402:4e00:1200:ed00:0:9089:6dac:96b6/128
+    policy: REJECT
+    no_resolve: true
+- ip_cidr6:
+    match: 240c:409f:1000::/128
+    policy: REJECT
+    no_resolve: true
+- domain:
+    match: hd.xiaojukeji.com
+    policy: REJECT
+- ip_cidr:
+    match: 116.85.2.41/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 116.85.3.39/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 123.207.209.142/32
+    policy: REJECT
+    no_resolve: true
+- ip_cidr:
+    match: 139.199.240.84/32
+    policy: REJECT
+    no_resolve: true
+- domain:
+    match: httpdns.zybang.com
+    policy: REJECT
+- domain:
+    match: serveraddr.service.kugou.com
+    policy: REJECT
+- domain:
+    match: twns.p2ptun.qq.com
+    policy: REJECT
+- domain:
+    match: tp2p.kg.qq.com
+    policy: REJECT
+- ip_cidr:
+    match: 81.71.61.216/32
+    policy: REJECT
+    no_resolve: true
+- domain:
+    match: httpdns.immomo.com
+    policy: REJECT
+- url_regex:
+    match: ^http:\/\/((25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.){3}(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?):\d+\/httpdns\/
+    policy: REJECT
+- url_regex:
+    match: ^http:\/\/\[[0-9a-fA-F:]+\]:\d+\/httpdns\/
+    policy: REJECT
+- domain:
+    match: httpdns.zybang.com
+    policy: REJECT
+rewrites:
+- match: (?i)^https?://appconf\.mail\.163\.com/mailmaster/api/http/urlConfig\.do$
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https?://cdn\.wup\.huya\.com/monitor/monitor\.jsp
+  actions:
+  - respond:
+      status: 404
+- match: (?i)^https://msglb\.91160\.com/msg/outer/broker/get$
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://gslbali\.ximalaya\.com/linkeye-cloud/httpdns/
+  actions:
+  - respond:
+      status: 404
+- match: (?i)^https://ucdc\d?-upaas\.uc\.cn/api/v\d/dns_query\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
+- match: (?i)^https://gw-cn\.jiaoliuqu\.com/taqu-im-broadcast-srv/v\d/Comet/get\?
+  actions:
+  - respond:
+      status: 200
+      headers:
+        Content-Type: application/json
+      body: '{}'
 mitm:
   hostnames:
     includes:
-      - 'appconf.mail.163.com'
-      - 'msglb.91160.com'
-      - 'ucdc2-upaas.uc.cn'
-      - 'gw-cn.jiaoliuqu.com'
+    - appconf.mail.163.com
+    - msglb.91160.com
+    - ucdc2-upaas.uc.cn
+    - gw-cn.jiaoliuqu.com
