@@ -3,86 +3,55 @@
   "rules": [
     {
       "domain": [
-        "api-glb-sea.smoot.apple.com",
-        "apple-relay.apple.com",
-        "apple-relay.fastly-edge.com",
-        "apple.comscoreresearch.com",
-        "books.itunes.apple.com",
-        "cdn.apple-cloudkit.com",
-        "cvws.icloud-content.com",
-        "developer.apple.com",
-        "devimages-cdn.apple.com",
-        "devstreaming-cdn.apple.com",
-        "docs-assets.developer.apple.com",
-        "gspe1-ssl.ls.apple.com",
-        "hls-svod.itunes.apple.com",
-        "hls.itunes.apple.com",
-        "itunes.apple.com",
-        "js-cdn.music.apple.com",
-        "lookup-api.apple.com",
-        "mask-api.fe.apple-dns.net",
-        "mask-api.icloud.com",
-        "mask-h2.icloud.com",
-        "mask-t.apple-dns.net",
-        "mask.apple-dns.net",
-        "mask.icloud.com",
-        "news-assets.apple.com",
-        "news-client.apple.com",
-        "news-edge.apple.com",
-        "news-events.apple.com",
-        "np-edge.itunes.apple.com",
-        "play-edge.itunes.apple.com",
-        "sandbox.itunes.apple.com",
-        "testflight.apple.com",
-        "tv.applemusic.com",
-        "uts-api.itunes.apple.com"
+        "apple.comscoreresearch.com"
       ]
     },
     {
       "domain_suffix": [
         "aaplimg.com",
+        "akadns.net",
         "apple-cloudkit.com",
         "apple-dns.net",
+        "apple-livephotoskit.com",
         "apple-mapkit.com",
+        "apple-support.akadns.net",
         "apple.co",
         "apple.com",
+        "apple.com.akadns.net",
+        "apple.com.cn",
         "apple.news",
-        "apps.apple.com",
         "appsto.re",
         "appstore.com",
-        "audio-ssl.itunes.apple.com",
-        "blobstore.apple.com",
         "cdn-apple.com",
-        "digicert.com",
-        "hls-amt.itunes.apple.com",
-        "hls.itunes.apple.com",
+        "crashlytics.com",
         "icloud-content.com",
         "icloud.com",
+        "icloud.com.akadns.net",
+        "icloud.com.cn",
         "itunes.com",
+        "ls-apple.com.akadns.net",
         "me.com",
-        "ocsp.apple.com",
-        "organicfruitapps.com",
-        "push-apple.com.akadns.net",
-        "safebrowsing.apple",
-        "tv.apple.com"
+        "me.com.akadns.net",
+        "mzstatic.com"
       ]
     },
     {
       "ip_cidr": [
-        "17.0.0.0/8"
+        "139.178.128.0/18",
+        "144.178.0.0/19",
+        "144.178.36.0/22",
+        "144.178.48.0/20",
+        "17.0.0.0/8",
+        "192.35.50.0/24",
+        "198.183.17.0/24",
+        "205.180.175.0/24",
+        "63.92.224.0/19",
+        "65.199.22.0/23"
       ]
     },
     {
       "process_name": [
-        "CoreLocationAgent",
-        "LookupViewService",
-        "WeatherWidget",
-        "apsd",
-        "com.apple.Maps",
-        "com.apple.geod",
-        "findmydevice-user-agent",
-        "fmfd",
-        "mapspushd"
+        "com.apple.geod"
       ]
     }
   ]

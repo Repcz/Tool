@@ -1,5 +1,5 @@
 # 规则名称: Proxy
-# 规则统计: 17464
+# 规则统计: 17465
 
 DOMAIN,api.avax.network
 DOMAIN,api.sprig.com
@@ -11777,6 +11777,7 @@ DOMAIN-SUFFIX,projectbaseline.com
 DOMAIN-SUFFIX,projectvoyeur.com
 DOMAIN-SUFFIX,prometheus.io
 DOMAIN-SUFFIX,pronstore.com
+DOMAIN-SUFFIX,propertyguru.com
 DOMAIN-SUFFIX,propertysex.com
 DOMAIN-SUFFIX,proporn.com
 DOMAIN-SUFFIX,proquest.com

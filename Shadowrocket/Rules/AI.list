@@ -1,5 +1,5 @@
 # 规则名称: AI
-# 规则统计: 60
+# 规则统计: 61
 
 DOMAIN,ai.google.dev
 DOMAIN,aicode.googleapis.com
@@ -53,6 +53,7 @@ DOMAIN-SUFFIX,notebooklm.google
 DOMAIN-SUFFIX,notebooklm.google.com
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,openart.ai
+DOMAIN-SUFFIX,opencode.ai
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com

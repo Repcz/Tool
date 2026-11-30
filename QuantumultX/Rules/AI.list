@@ -1,5 +1,5 @@
 # 规则名称: AI
-# 规则统计: 59
+# 规则统计: 60
 
 HOST,ai.google.dev,AI
 HOST,aicode.googleapis.com,AI
@@ -53,6 +53,7 @@ HOST-SUFFIX,notebooklm.google,AI
 HOST-SUFFIX,notebooklm.google.com,AI
 HOST-SUFFIX,oaistatic.com,AI
 HOST-SUFFIX,openart.ai,AI
+HOST-SUFFIX,opencode.ai,AI
 HOST-SUFFIX,perplexity.ai,AI
 HOST-SUFFIX,poe.com,AI
 HOST-SUFFIX,proactivebackend-pa.googleapis.com,AI

@@ -1,10 +1,6 @@
 # 规则名称: PayPal
-# 规则统计: 248
+# 规则统计: 247
 
-domain_set:
-  - venmo.s3.amazonaws.com
-domain_keyword_set:
-  - paypal
 domain_suffix_set:
   - account-paypal.info
   - account-paypal.net
@@ -251,5 +247,6 @@ domain_suffix_set:
   - xoom.net.cn
   - xoom.us
   - xoomcom.com
+  - '易付通.cn'
 user_agent_set:
   - 'PayPal*'

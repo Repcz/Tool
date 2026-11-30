@@ -1,5 +1,5 @@
 # 规则名称: ProxyGFW
-# 规则统计: 7956
+# 规则统计: 7957
 
 no_resolve: true
 domain_set:
@@ -5380,6 +5380,7 @@ domain_suffix_set:
   - project-syndicate.org
   - prometheus.io
   - prompthero.com
+  - propertyguru.com
   - proporn.com
   - prosciana.com
   - prosiben.de

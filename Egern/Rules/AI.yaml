@@ -1,5 +1,5 @@
 # 规则名称: AI
-# 规则统计: 60
+# 规则统计: 61
 
 domain_set:
   - ai.google.dev
@@ -58,6 +58,7 @@ domain_suffix_set:
   - notebooklm.google.com
   - oaistatic.com
   - openart.ai
+  - opencode.ai
   - perplexity.ai
   - poe.com
   - proactivebackend-pa.googleapis.com

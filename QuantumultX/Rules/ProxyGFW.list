@@ -1,5 +1,5 @@
 # 规则名称: ProxyGFW
-# 规则统计: 7956
+# 规则统计: 7957
 
 HOST,ai.google.dev,ProxyGFW
 HOST,aistudio.google.com,ProxyGFW
@@ -5344,6 +5344,7 @@ HOST-SUFFIX,producthunt.com,ProxyGFW
 HOST-SUFFIX,project-syndicate.org,ProxyGFW
 HOST-SUFFIX,prometheus.io,ProxyGFW
 HOST-SUFFIX,prompthero.com,ProxyGFW
+HOST-SUFFIX,propertyguru.com,ProxyGFW
 HOST-SUFFIX,proporn.com,ProxyGFW
 HOST-SUFFIX,prosciana.com,ProxyGFW
 HOST-SUFFIX,prosiben.de,ProxyGFW
