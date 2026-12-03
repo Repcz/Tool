@@ -1,5 +1,5 @@
 # 规则名称: Proxy
-# 规则统计: 17452
+# 规则统计: 17453
 
 no_resolve: true
 domain_set:
@@ -12992,6 +12992,7 @@ domain_suffix_set:
   - simply-hentai.com
   - sina.com.tw
   - sinchew.com.my
+  - singaporeair.com
   - singaporepools.com.sg
   - singfortibet.com
   - singlelogin.app

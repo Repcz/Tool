@@ -1,5 +1,5 @@
 # 规则名称: Reject
-# 规则统计: 7638
+# 规则统计: 7637
 
 HOST,1500020991.vodplayer.wxamedia.com,Reject
 HOST,1500022744.vodplayer.wxamedia.com,Reject
@@ -816,7 +816,6 @@ HOST,p2pupdate.gamedl.qq.com,Reject
 HOST,p2pupgrade.gamedl.qq.com,Reject
 HOST,p3-be-pack-sign.pglstatp-toutiao.com,Reject
 HOST,p3-lm.adkwai.com,Reject
-HOST,p3-tt.byteimg.com,Reject
 HOST,p4-be-pack-sign.pglstatp-toutiao.com,Reject
 HOST,p5-be-pack-sign.pglstatp-toutiao.com,Reject
 HOST,p6-be-pack-sign.pglstatp-toutiao.com,Reject

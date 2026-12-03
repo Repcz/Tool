@@ -1,5 +1,5 @@
 # 规则名称: Proxy
-# 规则统计: 17452
+# 规则统计: 17453
 
 HOST,api.avax.network,Proxy
 HOST,api.sprig.com,Proxy
@@ -12975,6 +12975,7 @@ HOST-SUFFIX,simpletext.ws,Proxy
 HOST-SUFFIX,simply-hentai.com,Proxy
 HOST-SUFFIX,sina.com.tw,Proxy
 HOST-SUFFIX,sinchew.com.my,Proxy
+HOST-SUFFIX,singaporeair.com,Proxy
 HOST-SUFFIX,singaporepools.com.sg,Proxy
 HOST-SUFFIX,singfortibet.com,Proxy
 HOST-SUFFIX,singlelogin.app,Proxy

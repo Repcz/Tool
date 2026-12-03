@@ -1,5 +1,5 @@
 # 规则名称: ProxyGFW
-# 规则统计: 7957
+# 规则统计: 7958
 
 no_resolve: true
 domain_set:
@@ -5931,6 +5931,7 @@ domain_suffix_set:
   - simplex.chat
   - sina.com.hk
   - sinchew.com.my
+  - singaporeair.com
   - singaporepools.com.sg
   - singfortibet.com
   - singlelogin.se
