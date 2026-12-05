@@ -1,5 +1,5 @@
 # 规则名称: CDN
-# 规则统计: 4778
+# 规则统计: 4780
 
 domain_set:
   - 0x0.st
@@ -1316,6 +1316,7 @@ domain_set:
   - devicons.railway.com
   - devnull.perfops.net
   - dh-site.b-cdn.net
+  - digitalassets.tesla.com
   - digitalhub.fifa.com
   - dims.apnews.com
   - disco-static.productessentials.app
@@ -1715,6 +1716,7 @@ domain_set:
   - images.applegamingwiki.com
   - images.arigatotravel.com
   - images.axios.com
+  - images.barrons.com
   - images.bfmtv.com
   - images.blackmagicdesign.com
   - images.blockscan.com
