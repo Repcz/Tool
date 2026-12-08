@@ -1,5 +1,5 @@
 # 规则名称: AdGuardChinese
-# 规则统计: 6088
+# 规则统计: 6113
 
 HOST-SUFFIX,002777.xyz,AdGuardChinese
 HOST-SUFFIX,003store.com,AdGuardChinese
@@ -63,6 +63,7 @@ HOST-SUFFIX,0l34c7sqy.com,AdGuardChinese
 HOST-SUFFIX,0l7t5qhb4.com,AdGuardChinese
 HOST-SUFFIX,0lai5bvkg.com,AdGuardChinese
 HOST-SUFFIX,0mkeb9vth.com,AdGuardChinese
+HOST-SUFFIX,0nbwsbpng.com,AdGuardChinese
 HOST-SUFFIX,0nh9bt6v6a.com,AdGuardChinese
 HOST-SUFFIX,0nyzdw2maq.com,AdGuardChinese
 HOST-SUFFIX,0oi1ej7mo.com,AdGuardChinese
@@ -237,6 +238,7 @@ HOST-SUFFIX,1o23ptd0sv.com,AdGuardChinese
 HOST-SUFFIX,1okxxe67d.com,AdGuardChinese
 HOST-SUFFIX,1ovzgs15u.com,AdGuardChinese
 HOST-SUFFIX,1p5j4qb3zc.com,AdGuardChinese
+HOST-SUFFIX,1phnr4w78.com,AdGuardChinese
 HOST-SUFFIX,1phyxws373.com,AdGuardChinese
 HOST-SUFFIX,1pt7wq8di.com,AdGuardChinese
 HOST-SUFFIX,1qkssfop4l.com,AdGuardChinese
@@ -294,6 +296,7 @@ HOST-SUFFIX,26io4qnxz.com,AdGuardChinese
 HOST-SUFFIX,26yj3wme9q.com,AdGuardChinese
 HOST-SUFFIX,27ocdto914.com,AdGuardChinese
 HOST-SUFFIX,283.laobanfa.com,AdGuardChinese
+HOST-SUFFIX,28bwhny67o.com,AdGuardChinese
 HOST-SUFFIX,28fszdygm6.com,AdGuardChinese
 HOST-SUFFIX,29ruu0q5p.com,AdGuardChinese
 HOST-SUFFIX,29zle9rx4.com,AdGuardChinese
@@ -441,6 +444,7 @@ HOST-SUFFIX,40nao7anx6.com,AdGuardChinese
 HOST-SUFFIX,40vhwswtr6.com,AdGuardChinese
 HOST-SUFFIX,412dyo1ef.com,AdGuardChinese
 HOST-SUFFIX,41vtzzt0s.com,AdGuardChinese
+HOST-SUFFIX,41y6xq3e4i.com,AdGuardChinese
 HOST-SUFFIX,42mu2c4akt.com,AdGuardChinese
 HOST-SUFFIX,42vaywaovr.com,AdGuardChinese
 HOST-SUFFIX,431kls9qsf.com,AdGuardChinese
@@ -774,6 +778,7 @@ HOST-SUFFIX,7na721c64.com,AdGuardChinese
 HOST-SUFFIX,7nb71ub2xi.com,AdGuardChinese
 HOST-SUFFIX,7nwt5qq78.com,AdGuardChinese
 HOST-SUFFIX,7oavaac8i.com,AdGuardChinese
+HOST-SUFFIX,7p03iazo3n.com,AdGuardChinese
 HOST-SUFFIX,7pe17z68y.com,AdGuardChinese
 HOST-SUFFIX,7q2701vx8e.com,AdGuardChinese
 HOST-SUFFIX,7qkm33t55.com,AdGuardChinese
@@ -908,6 +913,7 @@ HOST-SUFFIX,999aa666bb.com,AdGuardChinese
 HOST-SUFFIX,999d.com,AdGuardChinese
 HOST-SUFFIX,999xx333kk.com,AdGuardChinese
 HOST-SUFFIX,99d8z9oqnu.com,AdGuardChinese
+HOST-SUFFIX,99mh2epeb.com,AdGuardChinese
 HOST-SUFFIX,9a4v0clpi.com,AdGuardChinese
 HOST-SUFFIX,9bialak0c.com,AdGuardChinese
 HOST-SUFFIX,9ck9umcyvt.com,AdGuardChinese
@@ -1269,6 +1275,7 @@ HOST-SUFFIX,anwexda.com,AdGuardChinese
 HOST-SUFFIX,ao2doihore.com,AdGuardChinese
 HOST-SUFFIX,aopytfhhfc.com,AdGuardChinese
 HOST-SUFFIX,aousjfw8z.com,AdGuardChinese
+HOST-SUFFIX,apbt38tex.com,AdGuardChinese
 HOST-SUFFIX,api.shanghailingye.cn,AdGuardChinese
 HOST-SUFFIX,apis301.com,AdGuardChinese
 HOST-SUFFIX,apmcx60sm5.com,AdGuardChinese
@@ -1349,6 +1356,7 @@ HOST-SUFFIX,b7f6867m0u.com,AdGuardChinese
 HOST-SUFFIX,b7ijghyla1.com,AdGuardChinese
 HOST-SUFFIX,b7pgs2ifvq.com,AdGuardChinese
 HOST-SUFFIX,b7sw62.pingshu8.xyz,AdGuardChinese
+HOST-SUFFIX,b80seixz08.com,AdGuardChinese
 HOST-SUFFIX,b80wsvgkfc.com,AdGuardChinese
 HOST-SUFFIX,b8mnb9ke9z.com,AdGuardChinese
 HOST-SUFFIX,b8o9c4s42l.com,AdGuardChinese
@@ -1804,6 +1812,7 @@ HOST-SUFFIX,cpro.baidustatic.com,AdGuardChinese
 HOST-SUFFIX,cpro.bdrmb.cn,AdGuardChinese
 HOST-SUFFIX,cpro.xixiliya.cn,AdGuardChinese
 HOST-SUFFIX,cpro.zol.com.cn,AdGuardChinese
+HOST-SUFFIX,cpsfouymcpbmur.com,AdGuardChinese
 HOST-SUFFIX,cpvx.cn,AdGuardChinese
 HOST-SUFFIX,cpxzyul.com,AdGuardChinese
 HOST-SUFFIX,cq2f5kn85c.top,AdGuardChinese
@@ -2083,6 +2092,7 @@ HOST-SUFFIX,duiwai.baidu.com,AdGuardChinese
 HOST-SUFFIX,dukwznn0x.com,AdGuardChinese
 HOST-SUFFIX,duomai.com,AdGuardChinese
 HOST-SUFFIX,dup.baidustatic.com,AdGuardChinese
+HOST-SUFFIX,durh8bqy5e.com,AdGuardChinese
 HOST-SUFFIX,duvm2tveip.com,AdGuardChinese
 HOST-SUFFIX,dv4ku.icu,AdGuardChinese
 HOST-SUFFIX,dv4o54c8p.com,AdGuardChinese
@@ -2169,6 +2179,7 @@ HOST-SUFFIX,ejiwvof.icu,AdGuardChinese
 HOST-SUFFIX,ejunshi.com,AdGuardChinese
 HOST-SUFFIX,ek946br7uy.com,AdGuardChinese
 HOST-SUFFIX,eklzt1bvv.com,AdGuardChinese
+HOST-SUFFIX,eknpl8bhz.com,AdGuardChinese
 HOST-SUFFIX,ekpafzj.com,AdGuardChinese
 HOST-SUFFIX,ekpsn3kja.com,AdGuardChinese
 HOST-SUFFIX,el2m3qr7v.com,AdGuardChinese
@@ -2474,6 +2485,7 @@ HOST-SUFFIX,g6x2uvza37.com,AdGuardChinese
 HOST-SUFFIX,g86a0qbf1h.com,AdGuardChinese
 HOST-SUFFIX,g89eyc8a1.com,AdGuardChinese
 HOST-SUFFIX,g8nwdolod.com,AdGuardChinese
+HOST-SUFFIX,g94qqcmsqw.com,AdGuardChinese
 HOST-SUFFIX,g9cvic3khh.com,AdGuardChinese
 HOST-SUFFIX,ga1.3dmgame.com,AdGuardChinese
 HOST-SUFFIX,gamecps.com,AdGuardChinese
@@ -3496,6 +3508,7 @@ HOST-SUFFIX,lohylfnkagnlzw.com,AdGuardChinese
 HOST-SUFFIX,loleteal.com,AdGuardChinese
 HOST-SUFFIX,lomvmz5ze3.com,AdGuardChinese
 HOST-SUFFIX,lonarzelq.com,AdGuardChinese
+HOST-SUFFIX,loqeuzassx.icu,AdGuardChinese
 HOST-SUFFIX,love.furenkeji.com,AdGuardChinese
 HOST-SUFFIX,lp340p7czf.com,AdGuardChinese
 HOST-SUFFIX,lp70zi3ou3.com,AdGuardChinese
@@ -3515,6 +3528,7 @@ HOST-SUFFIX,lruqanolg.com,AdGuardChinese
 HOST-SUFFIX,lsdkrd95t.com,AdGuardChinese
 HOST-SUFFIX,lsoclwa.icu,AdGuardChinese
 HOST-SUFFIX,lt3f9p5ox2.com,AdGuardChinese
+HOST-SUFFIX,lt51ysm6y7.com,AdGuardChinese
 HOST-SUFFIX,ltbbjzwmdavdny.com,AdGuardChinese
 HOST-SUFFIX,ltdzz.com,AdGuardChinese
 HOST-SUFFIX,ltiekurv.com,AdGuardChinese
@@ -4145,6 +4159,7 @@ HOST-SUFFIX,plzahxycoctjxq.com,AdGuardChinese
 HOST-SUFFIX,pmpantdgzvttbk.com,AdGuardChinese
 HOST-SUFFIX,pmqhelkean.com,AdGuardChinese
 HOST-SUFFIX,pmt0g2rugw.com,AdGuardChinese
+HOST-SUFFIX,pn42gxzur.com,AdGuardChinese
 HOST-SUFFIX,pn9f3utrxu.com,AdGuardChinese
 HOST-SUFFIX,pnlx1ofua.com,AdGuardChinese
 HOST-SUFFIX,pnpq9y4te.com,AdGuardChinese
@@ -4467,6 +4482,7 @@ HOST-SUFFIX,rgaagnida.com,AdGuardChinese
 HOST-SUFFIX,rgdnlzsth.icu,AdGuardChinese
 HOST-SUFFIX,rgoxcknehm.com,AdGuardChinese
 HOST-SUFFIX,rgt8qby8k.com,AdGuardChinese
+HOST-SUFFIX,rgwh5935ta.com,AdGuardChinese
 HOST-SUFFIX,rgzz3rs.icu,AdGuardChinese
 HOST-SUFFIX,rhaol5omof.com,AdGuardChinese
 HOST-SUFFIX,rhiolf.cn,AdGuardChinese
@@ -4542,6 +4558,7 @@ HOST-SUFFIX,ruziecoraz.com,AdGuardChinese
 HOST-SUFFIX,rvbavxtjy.icu,AdGuardChinese
 HOST-SUFFIX,rvdkjn.icu,AdGuardChinese
 HOST-SUFFIX,rw56y62bgg.com,AdGuardChinese
+HOST-SUFFIX,rwh65noknu.com,AdGuardChinese
 HOST-SUFFIX,rwhyrlb8r2.com,AdGuardChinese
 HOST-SUFFIX,rwilwcovop.icu,AdGuardChinese
 HOST-SUFFIX,rwjfbjhktsftpe.com,AdGuardChinese
@@ -4612,6 +4629,7 @@ HOST-SUFFIX,satinwood84.com,AdGuardChinese
 HOST-SUFFIX,sausage34.com,AdGuardChinese
 HOST-SUFFIX,saxophone90.top,AdGuardChinese
 HOST-SUFFIX,sbbd1.qulishi.com,AdGuardChinese
+HOST-SUFFIX,sbjwi560s.com,AdGuardChinese
 HOST-SUFFIX,sbpb1.chuiyue.com,AdGuardChinese
 HOST-SUFFIX,sbpb1.qulishi.com,AdGuardChinese
 HOST-SUFFIX,sbvpsl7wxa.com,AdGuardChinese
@@ -4742,6 +4760,7 @@ HOST-SUFFIX,ste000u5mk.com,AdGuardChinese
 HOST-SUFFIX,stepladder10.top,AdGuardChinese
 HOST-SUFFIX,stepladder46.top,AdGuardChinese
 HOST-SUFFIX,stgowan.com,AdGuardChinese
+HOST-SUFFIX,sticking09.com,AdGuardChinese
 HOST-SUFFIX,stitches08.com,AdGuardChinese
 HOST-SUFFIX,stringent19.com,AdGuardChinese
 HOST-SUFFIX,stubborn80.top,AdGuardChinese
@@ -4840,6 +4859,7 @@ HOST-SUFFIX,tenmax.io,AdGuardChinese
 HOST-SUFFIX,terndzbaritzpw.com,AdGuardChinese
 HOST-SUFFIX,tetiaetwg.com,AdGuardChinese
 HOST-SUFFIX,tetrahedron55.com,AdGuardChinese
+HOST-SUFFIX,textbook98.com,AdGuardChinese
 HOST-SUFFIX,tezeoddo.com,AdGuardChinese
 HOST-SUFFIX,tf.360.cn,AdGuardChinese
 HOST-SUFFIX,tfgfgtm.com,AdGuardChinese
@@ -4866,6 +4886,7 @@ HOST-SUFFIX,thuk8hg48.com,AdGuardChinese
 HOST-SUFFIX,thvptb.icu,AdGuardChinese
 HOST-SUFFIX,ti1nmd09a.com,AdGuardChinese
 HOST-SUFFIX,tianji520.cn,AdGuardChinese
+HOST-SUFFIX,tibjkdhsma.icu,AdGuardChinese
 HOST-SUFFIX,tibjwishrj.icu,AdGuardChinese
 HOST-SUFFIX,tiexing.com,AdGuardChinese
 HOST-SUFFIX,tigfvdr.com,AdGuardChinese
@@ -5186,7 +5207,9 @@ HOST-SUFFIX,v2bo21e4k.com,AdGuardChinese
 HOST-SUFFIX,v2e5kim4o.com,AdGuardChinese
 HOST-SUFFIX,v3ekghfm2l.com,AdGuardChinese
 HOST-SUFFIX,v3pnvck24.com,AdGuardChinese
+HOST-SUFFIX,v4hxv1tw0.com,AdGuardChinese
 HOST-SUFFIX,v4ox630nia.com,AdGuardChinese
+HOST-SUFFIX,v533u5akce.com,AdGuardChinese
 HOST-SUFFIX,v53groc9v.com,AdGuardChinese
 HOST-SUFFIX,v5rv8mnfk.com,AdGuardChinese
 HOST-SUFFIX,v62hjyw4o.com,AdGuardChinese
@@ -5369,6 +5392,7 @@ HOST-SUFFIX,w3.ting55.com,AdGuardChinese
 HOST-SUFFIX,w3fov7zal.com,AdGuardChinese
 HOST-SUFFIX,w4b52osbr5.com,AdGuardChinese
 HOST-SUFFIX,w4nw434j7n.com,AdGuardChinese
+HOST-SUFFIX,w4p6yyta9s.com,AdGuardChinese
 HOST-SUFFIX,w505cb.cc,AdGuardChinese
 HOST-SUFFIX,w505cb.com,AdGuardChinese
 HOST-SUFFIX,w510e2.com,AdGuardChinese
@@ -5537,6 +5561,7 @@ HOST-SUFFIX,wyzq.rehuwang.com,AdGuardChinese
 HOST-SUFFIX,wz2jy3t94.com,AdGuardChinese
 HOST-SUFFIX,wzehmoil.com,AdGuardChinese
 HOST-SUFFIX,wzjs1.oss-accelerate.aliyuncs.com,AdGuardChinese
+HOST-SUFFIX,wzwkckcqfmpmil.com,AdGuardChinese
 HOST-SUFFIX,x.yaohuo.me,AdGuardChinese
 HOST-SUFFIX,x01omk083.com,AdGuardChinese
 HOST-SUFFIX,x0b5edl6u.com,AdGuardChinese
