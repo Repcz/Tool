@@ -97,6 +97,9 @@
                 "server_name": "your_server_ip",
                 // 引用上方 ACME provider 自动管理证书
                 "certificate_provider": "ip_cert"
+                // 使用自签/已有证书时，需修改下方证书和密钥路径，并删除上方 certificate_provider
+                // "certificate_path": "/etc/sing-box/cdn.crt",
+                // "key_path": "/etc/sing-box/cdn.key"
             }
         },
         // ── Hysteria2（节点服务）───────────────────
