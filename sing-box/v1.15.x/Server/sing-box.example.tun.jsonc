@@ -7,6 +7,8 @@
 //   hy2-in     : 51443 UDP   Hysteria2 QUIC 传输 + Brutal 拥塞控制，弱网高吞吐
 //   snell-in   : 52443 TCP   Snell v6  Surge 生态私有协议
 //   tun        : --          TUN 透明代理（接管本机出站流量，需 root）
+// 端点一览（endpoint 兼具入站与出站行为）：
+//   masque-in  : 53443 UDP/TCP  MASQUE Server  RFC 9484 CONNECT-IP，L3 隧道跑在 HTTP/3 上
 // 部署前必填：ACME email / domain、各入站 password / psk
 // 注意：本文件为 JSONC（带注释），sing-box 解析配置时会过滤注释，可直接运行；
 //       如需标准 JSON（如供程序读取），删除全部 // 注释行即可。
@@ -172,13 +174,58 @@
         }
     ],
 
+    // ── MASQUE Server（RFC 9484 CONNECT-IP）──────────────
+    // L3 隧道（客户端获得虚拟网卡）；
+    "endpoints": [
+        {
+            "type": "masque-server",
+            "tag": "masque-in",
+            "listen": "::",
+            // 同一端口复用 TCP（HTTP/1.1、HTTP/2）与 UDP（HTTP/3/QUIC）
+            "listen_port": 53443,
+            "tcp_fast_open": true,
+            // 默认提供 HTTP 1/2/3；保留 2 供 UDP 被封时回落
+            // "version": 3,
+            // 空闲超时 / 保活周期（HTTP2 字段，HTTP/3 同样生效）
+            "idle_timeout": "5m",
+            "keep_alive_period": "30s",
+            // 隧道网段（必填）：首地址归服务端，其余分配给客户端；
+            // 前缀越大可接入客户端越多，多人共用可放宽到 /24；
+            // 与 tun 的 172.18.0.0/30、fdfe:dcba:9876::/126 错开
+            "address": [
+                "172.19.0.1/30",
+                "fdfe:dcba:9877::1/126"
+            ],
+            // 1280 为 QUIC 安全下限，链路允许可上调至 1400
+            "mtu": 1280,
+            // false = 内置用户态网络栈，无需特权、不占用系统网卡
+            "system": false,
+            // 隧道内 UDP NAT 老化时间
+            "udp_timeout": "5m",
+            // HTTP Basic 认证；为空 = 不鉴权，公网必须设置
+            "users": [
+                {
+                    "username": "singbox",
+                    "password": ""          // 部署时填写认证密码
+                }
+            ],
+            // 必须跑在 TLS/QUIC 之上，复用 AnyTLS 的 ACME 证书；
+            // 未写 alpn 时按启用的 HTTP 版本协商（HTTP/3 → h3）
+            "tls": {
+                "enabled": true,
+                "server_name": "your_server_ip",
+                "certificate_provider": "ip_cert"
+            }
+        }
+    ],
+
     "route": {
         "rules": [
-            // sniff：对连接执行协议嗅探，还原真实域名与协议，
-            // 供日志、DNS 解析与后续规则使用
+            // sniff：还原真实域名与协议，供日志、DNS 解析与规则匹配；
+            // masque-in 是 L3 隧道，不嗅探则只有目的 IP，域名规则失效
             {
                 "inbound": [
-                    "anytls-in","hy2-in","snell-in","tun"
+                    "anytls-in","hy2-in","snell-in","tun","masque-in"
                 ],
                 "action": "sniff"
             },
