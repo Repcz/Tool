@@ -1,8 +1,10 @@
 # 规则名称: Game
-# 规则统计: 547
+# 规则统计: 573
 
 DOMAIN,cloudsync-prod.s3.amazonaws.com
 DOMAIN,eaasserts-a.akamaihd.net
+DOMAIN,gog-cdn-lumen.secure2.footprint.net
+DOMAIN,lv.queniujq.cn
 DOMAIN,originasserts.akamaized.net
 DOMAIN-SUFFIX,100classicbooks.com
 DOMAIN-SUFFIX,ac-pocketcamp.com
@@ -68,6 +70,7 @@ DOMAIN-SUFFIX,cdngarenanow-a.akamaihd.net
 DOMAIN-SUFFIX,cdp.cloud.unity3d.com
 DOMAIN-SUFFIX,championshipseriesleague.com
 DOMAIN-SUFFIX,chillingo.com
+DOMAIN-SUFFIX,client-update.queniuqe.com
 DOMAIN-SUFFIX,cloudsync-prod.s3.amazonaws.com
 DOMAIN-SUFFIX,cncrivals.com
 DOMAIN-SUFFIX,commandandconquer.com
@@ -82,8 +85,10 @@ DOMAIN-SUFFIX,dawngate.com
 DOMAIN-SUFFIX,dawngatechronicles.com
 DOMAIN-SUFFIX,deadspacegame.com
 DOMAIN-SUFFIX,di.res.netease.com
+DOMAIN-SUFFIX,diablo.com
 DOMAIN-SUFFIX,diablo3.com
 DOMAIN-SUFFIX,diablo3.nosdn.127.net
+DOMAIN-SUFFIX,diablo4.com
 DOMAIN-SUFFIX,diabloimmortal.com
 DOMAIN-SUFFIX,dialga.com
 DOMAIN-SUFFIX,dice.se
@@ -95,6 +100,9 @@ DOMAIN-SUFFIX,dl.steam.clngaa.com
 DOMAIN-SUFFIX,dl.steam.ksyna.com
 DOMAIN-SUFFIX,dlmobilegarena-a.akamaihd.net
 DOMAIN-SUFFIX,donkeykongcountryreturns.com
+DOMAIN-SUFFIX,doom.com
+DOMAIN-SUFFIX,dota2.com
+DOMAIN-SUFFIX,dota2.com.cn
 DOMAIN-SUFFIX,dota2.wmsj.cn
 DOMAIN-SUFFIX,dragonage.com
 DOMAIN-SUFFIX,dragonagekeep.com
@@ -132,6 +140,7 @@ DOMAIN-SUFFIX,eastore.com
 DOMAIN-SUFFIX,easy.ac
 DOMAIN-SUFFIX,easyanticheat.net
 DOMAIN-SUFFIX,edge.steam-dns.top.comcast.net
+DOMAIN-SUFFIX,elderscrolls.com
 DOMAIN-SUFFIX,electronicarts.com
 DOMAIN-SUFFIX,electronicarts.fr
 DOMAIN-SUFFIX,epicgames.com
@@ -146,6 +155,7 @@ DOMAIN-SUFFIX,fireemblemawakening.com
 DOMAIN-SUFFIX,firesidegatherings.com
 DOMAIN-SUFFIX,flipnotestudio.com
 DOMAIN-SUFFIX,fortnite.com
+DOMAIN-SUFFIX,forza.net
 DOMAIN-SUFFIX,forzamotorsport.net
 DOMAIN-SUFFIX,forzaracingchampionship.com
 DOMAIN-SUFFIX,forzarc.com
@@ -169,10 +179,13 @@ DOMAIN-SUFFIX,genshinimpact.com
 DOMAIN-SUFFIX,ghostgames.com
 DOMAIN-SUFFIX,giratina.com
 DOMAIN-SUFFIX,gloryofheracles.com
+DOMAIN-SUFFIX,gog-services.com
 DOMAIN-SUFFIX,gog-statics.com
 DOMAIN-SUFFIX,gog.com
 DOMAIN-SUFFIX,gog.qtlglb.com
+DOMAIN-SUFFIX,gogalaxy.com
 DOMAIN-SUFFIX,gogalaxy.gog-statics.com
+DOMAIN-SUFFIX,gstore.val.manlaxy.com
 DOMAIN-SUFFIX,hackyourconsole.com
 DOMAIN-SUFFIX,hearthstone.nosdn.127.net
 DOMAIN-SUFFIX,helpshift.com
@@ -243,7 +256,9 @@ DOMAIN-SUFFIX,menu-static.gog-statics.com
 DOMAIN-SUFFIX,miitomo.com
 DOMAIN-SUFFIX,miitomo.com.cn
 DOMAIN-SUFFIX,miiverse.com
+DOMAIN-SUFFIX,minecraft-services.net
 DOMAIN-SUFFIX,minecraft.net
+DOMAIN-SUFFIX,minecraftservices.com
 DOMAIN-SUFFIX,minecraftshop.com
 DOMAIN-SUFFIX,mirrorsedge.com
 DOMAIN-SUFFIX,mirrorsedge.jp
@@ -273,6 +288,7 @@ DOMAIN-SUFFIX,needforspeedtakedown.com
 DOMAIN-SUFFIX,needforspeedtherun.com
 DOMAIN-SUFFIX,needforspeedtimeattack.com
 DOMAIN-SUFFIX,needforspeedundergroundeast.com
+DOMAIN-SUFFIX,nentindo.net
 DOMAIN-SUFFIX,newsupermariobrosu.com
 DOMAIN-SUFFIX,nfsworld.com
 DOMAIN-SUFFIX,nintendo-europe-sales.com
@@ -343,6 +359,7 @@ DOMAIN-SUFFIX,pokedex3d.com
 DOMAIN-SUFFIX,pokemon-moon.com
 DOMAIN-SUFFIX,pokemon-sun.com
 DOMAIN-SUFFIX,pokemon-sunmoon.com
+DOMAIN-SUFFIX,pokemon-unitepgame.com
 DOMAIN-SUFFIX,pokemon.com
 DOMAIN-SUFFIX,pokemonbank.com
 DOMAIN-SUFFIX,pokemonblackwhite.com
@@ -363,6 +380,7 @@ DOMAIN-SUFFIX,pokemonvgc.com
 DOMAIN-SUFFIX,pokemonwifi.net
 DOMAIN-SUFFIX,popcap.com
 DOMAIN-SUFFIX,prd-priconne-redive.akamaized.net
+DOMAIN-SUFFIX,priconne-redive.jp
 DOMAIN-SUFFIX,productcard.gog-statics.com
 DOMAIN-SUFFIX,projectapex.com
 DOMAIN-SUFFIX,pvp.net
@@ -386,6 +404,8 @@ DOMAIN-SUFFIX,riotpin.com
 DOMAIN-SUFFIX,riotpoints.com
 DOMAIN-SUFFIX,roborecall.com
 DOMAIN-SUFFIX,rockstargames.com
+DOMAIN-SUFFIX,rockstarnorth.com
+DOMAIN-SUFFIX,rsg.ms
 DOMAIN-SUFFIX,rsg.sc
 DOMAIN-SUFFIX,rstatic.net
 DOMAIN-SUFFIX,rtm.tnt-ea.com
@@ -432,13 +452,16 @@ DOMAIN-SUFFIX,steam.ru.qtlglb.com
 DOMAIN-SUFFIX,steam.tv
 DOMAIN-SUFFIX,steambroadcast.akamaized.net
 DOMAIN-SUFFIX,steamcdn-a.akamaihd.net
+DOMAIN-SUFFIX,steamchina.com
 DOMAIN-SUFFIX,steamcommunity-a.akamaihd.net
 DOMAIN-SUFFIX,steamcommunity.com
+DOMAIN-SUFFIX,steamconnecttest.com
 DOMAIN-SUFFIX,steamcontent.com
 DOMAIN-SUFFIX,steamcontent.tnkjmec.com
 DOMAIN-SUFFIX,steamdeck.com
 DOMAIN-SUFFIX,steamgames.com
 DOMAIN-SUFFIX,steammobile.akamaized.net
+DOMAIN-SUFFIX,steamos.cloud
 DOMAIN-SUFFIX,steampipe-kr.akamaized.net
 DOMAIN-SUFFIX,steampipe-partner.akamaized.net
 DOMAIN-SUFFIX,steampipe.akamaized.net
@@ -487,6 +510,7 @@ DOMAIN-SUFFIX,ubi.com
 DOMAIN-SUFFIX,ubisoft-orbit-savegames.s3.amazonaws.com
 DOMAIN-SUFFIX,ubisoft-uplay-savegames.s3.amazonaws.com
 DOMAIN-SUFFIX,ubisoft.com
+DOMAIN-SUFFIX,ubisoftconnect.com
 DOMAIN-SUFFIX,ulol.com
 DOMAIN-SUFFIX,ultimaforever.com
 DOMAIN-SUFFIX,ultimaonline.com
@@ -499,6 +523,7 @@ DOMAIN-SUFFIX,uo.com
 DOMAIN-SUFFIX,uoherald.com
 DOMAIN-SUFFIX,uplay.com
 DOMAIN-SUFFIX,uplaypc-s-ubisoft.cdn.ubi.com
+DOMAIN-SUFFIX,valve.net
 DOMAIN-SUFFIX,valvesoftware.com
 DOMAIN-SUFFIX,videos-rockstargames-com.akamaized.net
 DOMAIN-SUFFIX,visceralgames.com
@@ -517,6 +542,7 @@ DOMAIN-SUFFIX,worldofwarcraft.com
 DOMAIN-SUFFIX,wow.nosdn.127.net
 DOMAIN-SUFFIX,wowchina.com
 DOMAIN-SUFFIX,www4-static.gog-statics.com
+DOMAIN-SUFFIX,xbox
 DOMAIN-SUFFIX,xbox.co
 DOMAIN-SUFFIX,xbox.com
 DOMAIN-SUFFIX,xbox.eu

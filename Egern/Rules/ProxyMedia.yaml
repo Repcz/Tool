@@ -1,5 +1,5 @@
 # 规则名称: ProxyMedia
-# 规则统计: 321
+# 规则统计: 324
 
 domain_set:
   - 44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
@@ -143,6 +143,7 @@ domain_suffix_set:
   - foxdcg.com
   - foxplus.com
   - googlevideo.com
+  - happyon.jp
   - hayabusa.dev
   - hayabusa.io
   - hayabusa.media
@@ -159,7 +160,9 @@ domain_suffix_set:
   - hbomaxcdn.com
   - hbonow.com
   - himalaya.com
+  - hjholdings.jp
   - hulu.com
+  - hulu.jp
   - hulu.tv
   - hulu.us
   - huluim.com

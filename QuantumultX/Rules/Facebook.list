@@ -1,5 +1,5 @@
 # 规则名称: Facebook
-# 规则统计: 580
+# 规则统计: 584
 
 HOST-SUFFIX,aboutfacebook.com,Facebook
 HOST-SUFFIX,accessfacebookfromschool.com,Facebook
@@ -296,7 +296,9 @@ HOST-SUFFIX,favebook.com,Facebook
 HOST-SUFFIX,faycbok.com,Facebook
 HOST-SUFFIX,fb.careers,Facebook
 HOST-SUFFIX,fb.com,Facebook
+HOST-SUFFIX,fb.gg,Facebook
 HOST-SUFFIX,fb.me,Facebook
+HOST-SUFFIX,fb.watch,Facebook
 HOST-SUFFIX,fbacebook.com,Facebook
 HOST-SUFFIX,fbaddins.com,Facebook
 HOST-SUFFIX,fbbmarket.com,Facebook
@@ -325,6 +327,7 @@ HOST-SUFFIX,fbthirdpartypixel.com,Facebook
 HOST-SUFFIX,fbthirdpartypixel.net,Facebook
 HOST-SUFFIX,fbthirdpartypixel.org,Facebook
 HOST-SUFFIX,fburl.com,Facebook
+HOST-SUFFIX,fbwat.ch,Facebook
 HOST-SUFFIX,fbworkmail.com,Facebook
 HOST-SUFFIX,fcacebook.com,Facebook
 HOST-SUFFIX,fcaebook.com,Facebook
@@ -515,6 +518,7 @@ HOST-SUFFIX,sportsfacebook.com,Facebook
 HOST-SUFFIX,sportstream.com,Facebook
 HOST-SUFFIX,supportfacebook.com,Facebook
 HOST-SUFFIX,terragraph.com,Facebook
+HOST-SUFFIX,tfbnw.net,Facebook
 HOST-SUFFIX,thefacebook.com,Facebook
 HOST-SUFFIX,thefacebook.net,Facebook
 HOST-SUFFIX,thefind.com,Facebook

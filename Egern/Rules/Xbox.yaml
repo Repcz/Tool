@@ -1,5 +1,5 @@
 # 规则名称: Xbox
-# 规则统计: 36
+# 规则统计: 42
 
 domain_suffix_set:
   - beth.games
@@ -7,17 +7,23 @@ domain_suffix_set:
   - bethesdagamestudios.com
   - bethsoft.com
   - callersbane.com
+  - doom.com
+  - elderscrolls.com
+  - forza.net
   - forzamotorsport.net
   - forzaracingchampionship.com
   - forzarc.com
   - gamepass.com
+  - minecraft-services.net
   - minecraft.net
+  - minecraftservices.com
   - minecraftshop.com
   - mojang.com
   - msgamestudios.com
   - orithegame.com
   - renovacionxboxlive.com
   - tellmewhygame.com
+  - xbox
   - xbox.co
   - xbox.com
   - xbox.eu

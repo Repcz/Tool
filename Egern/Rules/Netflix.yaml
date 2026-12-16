@@ -1,5 +1,5 @@
 # 规则名称: Netflix
-# 规则统计: 498
+# 规则统计: 502
 
 no_resolve: true
 domain_keyword_set:
@@ -36,6 +36,11 @@ domain_suffix_set:
   - nflxso.net
   - nflxvideo.net
   - us-west-2.amazonaws.com
+domain_regex_set:
+  - '(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com$'
+  - '(^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com$'
+  - '(^|\.)dualstack\.apiproxy-.+\.amazonaws\.com$'
+  - '(^|\.)dualstack\.ichnaea-web-.+\.amazonaws\.com$'
 ip_cidr_set:
   - 103.87.204.0/22
   - 103.87.205.0/24

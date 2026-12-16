@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain_suffix": [
+        "20thcenturystudios.com",
         "20thcenturystudios.com.au",
         "20thcenturystudios.com.br",
         "20thcenturystudios.jp",
@@ -17,6 +18,7 @@
         "babyzone.com",
         "bam.nr-data.net",
         "bamgrid.com",
+        "bamtech.net",
         "beautyandthebeastmusical.co.uk",
         "braze.com",
         "cdn.optimizely.com",
@@ -24,6 +26,7 @@
         "cdn.unid.go.com",
         "conviva.com",
         "d9.flashtalking.com",
+        "detpress.com",
         "dilcdn.com",
         "disney-asia.com",
         "disney-discount.com",
@@ -71,7 +74,9 @@
         "disney.ru",
         "disney.se",
         "disney.sg",
+        "disneyaccount.com",
         "disneyadsales.com",
+        "disneyanimation.com",
         "disneyarena.com",
         "disneyaulani.com",
         "disneybaby.com",
@@ -136,13 +141,17 @@
         "espndotcom.tt.omtrdc.net",
         "espnqa.com",
         "execute-api.us-east-1.amazonaws.com",
+        "freeform.com",
         "go-disneyworldgo.com",
         "go.com",
+        "hongkongdisneyland.com",
         "hotstar-cdn.net",
+        "hotstar-labs.com",
         "hotstar.com",
         "hotstarext.com",
         "hsprepack.akamaized.net",
         "js-agent.newrelic.com",
+        "lucasfilm.com",
         "marvel.com",
         "marvel10thanniversary.com",
         "marveldimensionofheroes.com",
@@ -159,13 +168,18 @@
         "nationalgeographicpartners.com",
         "ngeo.com",
         "nomadlandmovie.ch",
+        "pixar.com",
         "playmation.com",
+        "searchlightpictures.com",
+        "shanghaidisneyresort.com",
         "shopdisney.com",
         "shops-disney.com",
         "sorcerersarena.com",
         "spaindisney.com",
         "star-brasil.com",
         "star-latam.com",
+        "starott.com",
+        "starplus.com",
         "starwars.com",
         "starwarsgalacticstarcruiser.com",
         "starwarskids.com",
@@ -174,8 +188,15 @@
         "thestationbymaker.com",
         "thewaltdisneycompany.com",
         "thisispolaris.com",
+        "tokyodisneyresort.jp",
+        "waltdisneystudios.com",
         "watchdisneyfe.com",
         "watchespn.com"
+      ]
+    },
+    {
+      "domain_regex": [
+        "^hses[1-7]?\\.akamaized\\.net$"
       ]
     },
     {

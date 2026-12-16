@@ -1,22 +1,28 @@
 # 规则名称: Xbox
-# 规则统计: 36
+# 规则统计: 42
 
 HOST-SUFFIX,beth.games,Xbox
 HOST-SUFFIX,bethesda.net,Xbox
 HOST-SUFFIX,bethesdagamestudios.com,Xbox
 HOST-SUFFIX,bethsoft.com,Xbox
 HOST-SUFFIX,callersbane.com,Xbox
+HOST-SUFFIX,doom.com,Xbox
+HOST-SUFFIX,elderscrolls.com,Xbox
+HOST-SUFFIX,forza.net,Xbox
 HOST-SUFFIX,forzamotorsport.net,Xbox
 HOST-SUFFIX,forzaracingchampionship.com,Xbox
 HOST-SUFFIX,forzarc.com,Xbox
 HOST-SUFFIX,gamepass.com,Xbox
+HOST-SUFFIX,minecraft-services.net,Xbox
 HOST-SUFFIX,minecraft.net,Xbox
+HOST-SUFFIX,minecraftservices.com,Xbox
 HOST-SUFFIX,minecraftshop.com,Xbox
 HOST-SUFFIX,mojang.com,Xbox
 HOST-SUFFIX,msgamestudios.com,Xbox
 HOST-SUFFIX,orithegame.com,Xbox
 HOST-SUFFIX,renovacionxboxlive.com,Xbox
 HOST-SUFFIX,tellmewhygame.com,Xbox
+HOST-SUFFIX,xbox,Xbox
 HOST-SUFFIX,xbox.co,Xbox
 HOST-SUFFIX,xbox.com,Xbox
 HOST-SUFFIX,xbox.eu,Xbox

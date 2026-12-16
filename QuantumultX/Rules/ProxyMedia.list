@@ -1,5 +1,5 @@
 # 规则名称: ProxyMedia
-# 规则统计: 321
+# 规则统计: 324
 
 HOST,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com,ProxyMedia
 HOST,4gtvfreepcvod-cds.cdn.hinet.net,ProxyMedia
@@ -126,6 +126,7 @@ HOST-SUFFIX,fox.com,ProxyMedia
 HOST-SUFFIX,foxdcg.com,ProxyMedia
 HOST-SUFFIX,foxplus.com,ProxyMedia
 HOST-SUFFIX,googlevideo.com,ProxyMedia
+HOST-SUFFIX,happyon.jp,ProxyMedia
 HOST-SUFFIX,hayabusa.dev,ProxyMedia
 HOST-SUFFIX,hayabusa.io,ProxyMedia
 HOST-SUFFIX,hayabusa.media,ProxyMedia
@@ -142,7 +143,9 @@ HOST-SUFFIX,hbomax.com,ProxyMedia
 HOST-SUFFIX,hbomaxcdn.com,ProxyMedia
 HOST-SUFFIX,hbonow.com,ProxyMedia
 HOST-SUFFIX,himalaya.com,ProxyMedia
+HOST-SUFFIX,hjholdings.jp,ProxyMedia
 HOST-SUFFIX,hulu.com,ProxyMedia
+HOST-SUFFIX,hulu.jp,ProxyMedia
 HOST-SUFFIX,hulu.tv,ProxyMedia
 HOST-SUFFIX,hulu.us,ProxyMedia
 HOST-SUFFIX,huluim.com,ProxyMedia

@@ -1,7 +1,8 @@
 # 规则名称: Disney
-# 规则统计: 173
+# 规则统计: 190
 
 domain_suffix_set:
+  - 20thcenturystudios.com
   - 20thcenturystudios.com.au
   - 20thcenturystudios.com.br
   - 20thcenturystudios.jp
@@ -16,6 +17,7 @@ domain_suffix_set:
   - babyzone.com
   - bam.nr-data.net
   - bamgrid.com
+  - bamtech.net
   - beautyandthebeastmusical.co.uk
   - braze.com
   - cdn.optimizely.com
@@ -23,6 +25,7 @@ domain_suffix_set:
   - cdn.unid.go.com
   - conviva.com
   - d9.flashtalking.com
+  - detpress.com
   - dilcdn.com
   - disney-asia.com
   - disney-discount.com
@@ -70,7 +73,9 @@ domain_suffix_set:
   - disney.ru
   - disney.se
   - disney.sg
+  - disneyaccount.com
   - disneyadsales.com
+  - disneyanimation.com
   - disneyarena.com
   - disneyaulani.com
   - disneybaby.com
@@ -135,13 +140,17 @@ domain_suffix_set:
   - espndotcom.tt.omtrdc.net
   - espnqa.com
   - execute-api.us-east-1.amazonaws.com
+  - freeform.com
   - go-disneyworldgo.com
   - go.com
+  - hongkongdisneyland.com
   - hotstar-cdn.net
+  - hotstar-labs.com
   - hotstar.com
   - hotstarext.com
   - hsprepack.akamaized.net
   - js-agent.newrelic.com
+  - lucasfilm.com
   - marvel.com
   - marvel10thanniversary.com
   - marveldimensionofheroes.com
@@ -158,13 +167,18 @@ domain_suffix_set:
   - nationalgeographicpartners.com
   - ngeo.com
   - nomadlandmovie.ch
+  - pixar.com
   - playmation.com
+  - searchlightpictures.com
+  - shanghaidisneyresort.com
   - shopdisney.com
   - shops-disney.com
   - sorcerersarena.com
   - spaindisney.com
   - star-brasil.com
   - star-latam.com
+  - starott.com
+  - starplus.com
   - starwars.com
   - starwarsgalacticstarcruiser.com
   - starwarskids.com
@@ -173,5 +187,9 @@ domain_suffix_set:
   - thestationbymaker.com
   - thewaltdisneycompany.com
   - thisispolaris.com
+  - tokyodisneyresort.jp
+  - waltdisneystudios.com
   - watchdisneyfe.com
   - watchespn.com
+domain_regex_set:
+  - '^hses[1-7]?\.akamaized\.net$'

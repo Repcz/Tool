@@ -1,12 +1,18 @@
 # 规则名称: Reddit
-# 规则统计: 8
+# 规则统计: 14
 
 domain_suffix_set:
   - redd.it
+  - reddit.app.link
   - reddit.com
+  - redditblog.com
+  - reddithelp.com
+  - redditinc.com
   - redditmail.com
   - redditmedia.com
+  - redditspace.com
   - redditstatic.com
+  - redditstatus.com
   - reddituploads.com
   - reddituploads.com.cdn-cf.behance.net
   - reddituploads.com.cdn-cf.dropbox.com

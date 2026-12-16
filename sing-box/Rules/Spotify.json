@@ -2,10 +2,17 @@
   "version": 5,
   "rules": [
     {
+      "domain": [
+        "cdn-spotify-experiments.conductrics.com",
+        "spotify.map.fastlylb.net"
+      ]
+    },
+    {
       "domain_suffix": [
         "audio-ak-spotify-com.akamaized.net",
         "byspotify.com",
         "heads4-ak-spotify-com.akamaized.net",
+        "lifeatspotify.com",
         "pscdn.co",
         "scdn.co",
         "spoti.fi",
@@ -14,12 +21,15 @@
         "spotify.app.link",
         "spotify.com",
         "spotify.design",
+        "spotify.link",
         "spotifycdn.com",
         "spotifycdn.net",
         "spotifycharts.com",
         "spotifycodes.com",
         "spotifyforbrands.com",
-        "spotifyjobs.com"
+        "spotifyforvendors.com",
+        "spotifyjobs.com",
+        "tospotify.com"
       ]
     },
     {

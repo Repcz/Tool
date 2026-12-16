@@ -1,9 +1,10 @@
 # 规则名称: UBI
-# 规则统计: 6
+# 规则统计: 7
 
 DOMAIN-SUFFIX,ubi.com
 DOMAIN-SUFFIX,ubisoft-orbit-savegames.s3.amazonaws.com
 DOMAIN-SUFFIX,ubisoft-uplay-savegames.s3.amazonaws.com
 DOMAIN-SUFFIX,ubisoft.com
+DOMAIN-SUFFIX,ubisoftconnect.com
 DOMAIN-SUFFIX,uplay.com
 DOMAIN-SUFFIX,uplaypc-s-ubisoft.cdn.ubi.com

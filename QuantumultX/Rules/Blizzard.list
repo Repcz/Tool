@@ -1,5 +1,5 @@
 # 规则名称: Blizzard
-# 规则统计: 39
+# 规则统计: 41
 
 HOST-SUFFIX,battle.net,Blizzard
 HOST-SUFFIX,battlenet.com,Blizzard
@@ -23,8 +23,10 @@ HOST-SUFFIX,bnetproduct-a.akamaihd.net,Blizzard
 HOST-SUFFIX,bnetshopus.akamaized.net,Blizzard
 HOST-SUFFIX,cdp.cloud.unity3d.com,Blizzard
 HOST-SUFFIX,di.res.netease.com,Blizzard
+HOST-SUFFIX,diablo.com,Blizzard
 HOST-SUFFIX,diablo3.com,Blizzard
 HOST-SUFFIX,diablo3.nosdn.127.net,Blizzard
+HOST-SUFFIX,diablo4.com,Blizzard
 HOST-SUFFIX,diabloimmortal.com,Blizzard
 HOST-SUFFIX,firesidegatherings.com,Blizzard
 HOST-SUFFIX,hearthstone.nosdn.127.net,Blizzard

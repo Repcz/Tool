@@ -1,5 +1,5 @@
 # 规则名称: Facebook
-# 规则统计: 580
+# 规则统计: 584
 
 no_resolve: true
 domain_suffix_set:
@@ -298,7 +298,9 @@ domain_suffix_set:
   - faycbok.com
   - fb.careers
   - fb.com
+  - fb.gg
   - fb.me
+  - fb.watch
   - fbacebook.com
   - fbaddins.com
   - fbbmarket.com
@@ -327,6 +329,7 @@ domain_suffix_set:
   - fbthirdpartypixel.net
   - fbthirdpartypixel.org
   - fburl.com
+  - fbwat.ch
   - fbworkmail.com
   - fcacebook.com
   - fcaebook.com
@@ -517,6 +520,7 @@ domain_suffix_set:
   - sportstream.com
   - supportfacebook.com
   - terragraph.com
+  - tfbnw.net
   - thefacebook.com
   - thefacebook.net
   - thefind.com

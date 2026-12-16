@@ -1,9 +1,11 @@
 # 规则名称: Game
-# 规则统计: 547
+# 规则统计: 573
 
 domain_set:
   - cloudsync-prod.s3.amazonaws.com
   - eaasserts-a.akamaihd.net
+  - gog-cdn-lumen.secure2.footprint.net
+  - lv.queniujq.cn
   - originasserts.akamaized.net
 domain_keyword_set:
   - steambroadcast
@@ -74,6 +76,7 @@ domain_suffix_set:
   - cdp.cloud.unity3d.com
   - championshipseriesleague.com
   - chillingo.com
+  - client-update.queniuqe.com
   - cloudsync-prod.s3.amazonaws.com
   - cncrivals.com
   - commandandconquer.com
@@ -88,8 +91,10 @@ domain_suffix_set:
   - dawngatechronicles.com
   - deadspacegame.com
   - di.res.netease.com
+  - diablo.com
   - diablo3.com
   - diablo3.nosdn.127.net
+  - diablo4.com
   - diabloimmortal.com
   - dialga.com
   - dice.se
@@ -101,6 +106,9 @@ domain_suffix_set:
   - dl.steam.ksyna.com
   - dlmobilegarena-a.akamaihd.net
   - donkeykongcountryreturns.com
+  - doom.com
+  - dota2.com
+  - dota2.com.cn
   - dota2.wmsj.cn
   - dragonage.com
   - dragonagekeep.com
@@ -138,6 +146,7 @@ domain_suffix_set:
   - easy.ac
   - easyanticheat.net
   - edge.steam-dns.top.comcast.net
+  - elderscrolls.com
   - electronicarts.com
   - electronicarts.fr
   - epicgames.com
@@ -152,6 +161,7 @@ domain_suffix_set:
   - firesidegatherings.com
   - flipnotestudio.com
   - fortnite.com
+  - forza.net
   - forzamotorsport.net
   - forzaracingchampionship.com
   - forzarc.com
@@ -175,10 +185,13 @@ domain_suffix_set:
   - ghostgames.com
   - giratina.com
   - gloryofheracles.com
+  - gog-services.com
   - gog-statics.com
   - gog.com
   - gog.qtlglb.com
+  - gogalaxy.com
   - gogalaxy.gog-statics.com
+  - gstore.val.manlaxy.com
   - hackyourconsole.com
   - hearthstone.nosdn.127.net
   - helpshift.com
@@ -249,7 +262,9 @@ domain_suffix_set:
   - miitomo.com
   - miitomo.com.cn
   - miiverse.com
+  - minecraft-services.net
   - minecraft.net
+  - minecraftservices.com
   - minecraftshop.com
   - mirrorsedge.com
   - mirrorsedge.jp
@@ -279,6 +294,7 @@ domain_suffix_set:
   - needforspeedtherun.com
   - needforspeedtimeattack.com
   - needforspeedundergroundeast.com
+  - nentindo.net
   - newsupermariobrosu.com
   - nfsworld.com
   - nintendo-europe-sales.com
@@ -349,6 +365,7 @@ domain_suffix_set:
   - pokemon-moon.com
   - pokemon-sun.com
   - pokemon-sunmoon.com
+  - pokemon-unitepgame.com
   - pokemon.com
   - pokemonbank.com
   - pokemonblackwhite.com
@@ -369,6 +386,7 @@ domain_suffix_set:
   - pokemonwifi.net
   - popcap.com
   - prd-priconne-redive.akamaized.net
+  - priconne-redive.jp
   - productcard.gog-statics.com
   - projectapex.com
   - pvp.net
@@ -392,6 +410,8 @@ domain_suffix_set:
   - riotpoints.com
   - roborecall.com
   - rockstargames.com
+  - rockstarnorth.com
+  - rsg.ms
   - rsg.sc
   - rstatic.net
   - rtm.tnt-ea.com
@@ -438,13 +458,16 @@ domain_suffix_set:
   - steam.tv
   - steambroadcast.akamaized.net
   - steamcdn-a.akamaihd.net
+  - steamchina.com
   - steamcommunity-a.akamaihd.net
   - steamcommunity.com
+  - steamconnecttest.com
   - steamcontent.com
   - steamcontent.tnkjmec.com
   - steamdeck.com
   - steamgames.com
   - steammobile.akamaized.net
+  - steamos.cloud
   - steampipe-kr.akamaized.net
   - steampipe-partner.akamaized.net
   - steampipe.akamaized.net
@@ -493,6 +516,7 @@ domain_suffix_set:
   - ubisoft-orbit-savegames.s3.amazonaws.com
   - ubisoft-uplay-savegames.s3.amazonaws.com
   - ubisoft.com
+  - ubisoftconnect.com
   - ulol.com
   - ultimaforever.com
   - ultimaonline.com
@@ -505,6 +529,7 @@ domain_suffix_set:
   - uoherald.com
   - uplay.com
   - uplaypc-s-ubisoft.cdn.ubi.com
+  - valve.net
   - valvesoftware.com
   - videos-rockstargames-com.akamaized.net
   - visceralgames.com
@@ -523,6 +548,7 @@ domain_suffix_set:
   - wow.nosdn.127.net
   - wowchina.com
   - www4-static.gog-statics.com
+  - xbox
   - xbox.co
   - xbox.com
   - xbox.eu

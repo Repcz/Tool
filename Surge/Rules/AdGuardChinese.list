@@ -1,5 +1,5 @@
 # 规则名称: AdGuardChinese
-# 规则统计: 6139
+# 规则统计: 6166
 
 DOMAIN-SUFFIX,002777.xyz
 DOMAIN-SUFFIX,003store.com
@@ -23,6 +23,7 @@ DOMAIN-SUFFIX,06cp8ypn8j.com
 DOMAIN-SUFFIX,06evyxnibl.com
 DOMAIN-SUFFIX,06f2egypr.com
 DOMAIN-SUFFIX,06hkgn0jl3.com
+DOMAIN-SUFFIX,06t61ogyqt.com
 DOMAIN-SUFFIX,0755rc.com
 DOMAIN-SUFFIX,078pwrxpbg.com
 DOMAIN-SUFFIX,08137tabw.com
@@ -442,7 +443,9 @@ DOMAIN-SUFFIX,3wzq2yxde.com
 DOMAIN-SUFFIX,3x1ry6we9.com
 DOMAIN-SUFFIX,3xeedcdci.com
 DOMAIN-SUFFIX,3xeo00tqz.com
+DOMAIN-SUFFIX,3yj762zel0.com
 DOMAIN-SUFFIX,3ylj411rdn.com
+DOMAIN-SUFFIX,40c0tbqi5f.com
 DOMAIN-SUFFIX,40nao7anx6.com
 DOMAIN-SUFFIX,40vhwswtr6.com
 DOMAIN-SUFFIX,412dyo1ef.com
@@ -663,6 +666,7 @@ DOMAIN-SUFFIX,68td4yete.com
 DOMAIN-SUFFIX,68tkaiaji.com
 DOMAIN-SUFFIX,6a4oabslx.com
 DOMAIN-SUFFIX,6acupxubky.com
+DOMAIN-SUFFIX,6aerim5udv.com
 DOMAIN-SUFFIX,6aontlsdf.com
 DOMAIN-SUFFIX,6aoodbdx94.com
 DOMAIN-SUFFIX,6aqqzbehy.com
@@ -695,6 +699,7 @@ DOMAIN-SUFFIX,6lcb0f6wt.com
 DOMAIN-SUFFIX,6lpm5zq6t3.com
 DOMAIN-SUFFIX,6mdf9teiz.com
 DOMAIN-SUFFIX,6mdgv1kmj.com
+DOMAIN-SUFFIX,6mfdtibxf1.com
 DOMAIN-SUFFIX,6mrhrbfqw9.com
 DOMAIN-SUFFIX,6mujth3wgx.com
 DOMAIN-SUFFIX,6n2443d64.com
@@ -820,6 +825,7 @@ DOMAIN-SUFFIX,84v3xysu80.com
 DOMAIN-SUFFIX,85270jylmzsym.top
 DOMAIN-SUFFIX,86k3uw8q98.com
 DOMAIN-SUFFIX,86o5bui4n.com
+DOMAIN-SUFFIX,86w26080j6.com
 DOMAIN-SUFFIX,876920.com
 DOMAIN-SUFFIX,877mcpiom.com
 DOMAIN-SUFFIX,87uq.com
@@ -1724,6 +1730,7 @@ DOMAIN-SUFFIX,cehb1d1lsm.com
 DOMAIN-SUFFIX,cengqinglin.cn
 DOMAIN-SUFFIX,ceremony79.com
 DOMAIN-SUFFIX,cf7xvu3z6z.com
+DOMAIN-SUFFIX,cfq892pkj.com
 DOMAIN-SUFFIX,cfssi03yg3.com
 DOMAIN-SUFFIX,cftiqxg3mp.com
 DOMAIN-SUFFIX,cg38hrusov.com
@@ -1917,6 +1924,7 @@ DOMAIN-SUFFIX,d6er6wrvw.com
 DOMAIN-SUFFIX,d6gsujd8v.com
 DOMAIN-SUFFIX,d6odox96rf.com
 DOMAIN-SUFFIX,d6y6etzkk.com
+DOMAIN-SUFFIX,d7hjyj6s02.com
 DOMAIN-SUFFIX,d7rn5gu7i2.com
 DOMAIN-SUFFIX,d7w6tvhhww.com
 DOMAIN-SUFFIX,d7ynwsj5l.com
@@ -2126,6 +2134,7 @@ DOMAIN-SUFFIX,dytuj6zs26.com
 DOMAIN-SUFFIX,dyv86qq19o.com
 DOMAIN-SUFFIX,dz6xqe19d2.com
 DOMAIN-SUFFIX,dzihsqn.icu
+DOMAIN-SUFFIX,dzpk40da28.com
 DOMAIN-SUFFIX,dzz8yyd41.com
 DOMAIN-SUFFIX,e1wluazgt.com
 DOMAIN-SUFFIX,e1yrns9aw.com
@@ -2137,6 +2146,7 @@ DOMAIN-SUFFIX,e3j60qqdk.com
 DOMAIN-SUFFIX,e4iwtfza99.com
 DOMAIN-SUFFIX,e4qn0um0b.com
 DOMAIN-SUFFIX,e59x4phq3a.com
+DOMAIN-SUFFIX,e5er9tfyh.com
 DOMAIN-SUFFIX,e68k5d1yw6.com
 DOMAIN-SUFFIX,e75liqii98.com
 DOMAIN-SUFFIX,e7x2ccuv9.com
@@ -2181,6 +2191,7 @@ DOMAIN-SUFFIX,egvhd2ggc1.com
 DOMAIN-SUFFIX,egvnfpnb31.com
 DOMAIN-SUFFIX,ehcecws.com
 DOMAIN-SUFFIX,ehh91kb6ic.com
+DOMAIN-SUFFIX,ehkyqsuth.com
 DOMAIN-SUFFIX,ehsf5afviv.com
 DOMAIN-SUFFIX,ehvkaakviw.com
 DOMAIN-SUFFIX,ei6udchhys.com
@@ -2432,6 +2443,7 @@ DOMAIN-SUFFIX,fsmnmorgb.com
 DOMAIN-SUFFIX,fsuooh.cc
 DOMAIN-SUFFIX,fsxpdfugtwrzde.com
 DOMAIN-SUFFIX,fsxqfjkg.com
+DOMAIN-SUFFIX,ft114i56v.com
 DOMAIN-SUFFIX,ftdpjbzkeprjhs.com
 DOMAIN-SUFFIX,ftqn9wedv.com
 DOMAIN-SUFFIX,ftrgpdecexhzto.com
@@ -2459,6 +2471,7 @@ DOMAIN-SUFFIX,fx8rurzhbf.com
 DOMAIN-SUFFIX,fxab9iuprt.com
 DOMAIN-SUFFIX,fxjs.2541.com
 DOMAIN-SUFFIX,fy1vifdn5.com
+DOMAIN-SUFFIX,fyaxqe5gn.com
 DOMAIN-SUFFIX,fyi1v4fcw3.com
 DOMAIN-SUFFIX,fyosies.icu
 DOMAIN-SUFFIX,fz1j7l8n2.com
@@ -2853,6 +2866,7 @@ DOMAIN-SUFFIX,hizechizr.com
 DOMAIN-SUFFIX,hjjwxb.icu
 DOMAIN-SUFFIX,hjkhxfh.360doc.cn
 DOMAIN-SUFFIX,hjlra23r7r.com
+DOMAIN-SUFFIX,hkai.io
 DOMAIN-SUFFIX,hkplzozwl.com
 DOMAIN-SUFFIX,hl.dyq.cn
 DOMAIN-SUFFIX,hlbitfukldzbrk.com
@@ -2989,11 +3003,13 @@ DOMAIN-SUFFIX,ifawj9hvvl.com
 DOMAIN-SUFFIX,ifb33zuqc.com
 DOMAIN-SUFFIX,ifnb6hfem.com
 DOMAIN-SUFFIX,ifvk56ft9o.com
+DOMAIN-SUFFIX,iggdf88.com
 DOMAIN-SUFFIX,igidx20u6.com
 DOMAIN-SUFFIX,ihbkqdj55.com
 DOMAIN-SUFFIX,ihhuyvugv.com
 DOMAIN-SUFFIX,ii1.chajiaotong.com
 DOMAIN-SUFFIX,ii4mju7bta.com
+DOMAIN-SUFFIX,ii632z81q4.com
 DOMAIN-SUFFIX,iia1.pikacn.com
 DOMAIN-SUFFIX,iiahutvaa.com
 DOMAIN-SUFFIX,iklparx8i.com
@@ -3407,6 +3423,7 @@ DOMAIN-SUFFIX,l4otxc.com
 DOMAIN-SUFFIX,l5pv793tm.com
 DOMAIN-SUFFIX,l6906qxga.com
 DOMAIN-SUFFIX,l6h17ybxe.com
+DOMAIN-SUFFIX,l7n5uc7at.com
 DOMAIN-SUFFIX,l8opsdgim.com
 DOMAIN-SUFFIX,l8rbwdji18.com
 DOMAIN-SUFFIX,l9moubljmc.com
@@ -3836,6 +3853,7 @@ DOMAIN-SUFFIX,ndbgngx6m.com
 DOMAIN-SUFFIX,ndd3wvq0cw.com
 DOMAIN-SUFFIX,ndhfz9zw2.com
 DOMAIN-SUFFIX,ndpfxnu.com
+DOMAIN-SUFFIX,nduvmxrh.com
 DOMAIN-SUFFIX,necessitate22.com
 DOMAIN-SUFFIX,nehpjdjqbafnvm.com
 DOMAIN-SUFFIX,nenlnl.icu
@@ -4080,6 +4098,7 @@ DOMAIN-SUFFIX,p6kw8oizo.com
 DOMAIN-SUFFIX,p6q6qpze3f.com
 DOMAIN-SUFFIX,p74ugyuur.com
 DOMAIN-SUFFIX,p78vz5tcho.com
+DOMAIN-SUFFIX,p7kgoxrho.com
 DOMAIN-SUFFIX,p7w3bmhmns.com
 DOMAIN-SUFFIX,p8u.hinet.net
 DOMAIN-SUFFIX,p8v8ww8rs.com
@@ -4205,6 +4224,7 @@ DOMAIN-SUFFIX,prankubg.com
 DOMAIN-SUFFIX,precipice55.com
 DOMAIN-SUFFIX,prelude69.com
 DOMAIN-SUFFIX,prescription55.top
+DOMAIN-SUFFIX,prescription64.com
 DOMAIN-SUFFIX,pretension48.top
 DOMAIN-SUFFIX,preuquqre.com
 DOMAIN-SUFFIX,prndgif.com
@@ -4459,6 +4479,7 @@ DOMAIN-SUFFIX,rdgck4jo4.com
 DOMAIN-SUFFIX,rdntpbeivqbjhi.com
 DOMAIN-SUFFIX,re.taotaosou.com
 DOMAIN-SUFFIX,re0rlupcz.com
+DOMAIN-SUFFIX,reception88.com
 DOMAIN-SUFFIX,recount57.com
 DOMAIN-SUFFIX,rectangle20.com
 DOMAIN-SUFFIX,rectangle99.com
@@ -4480,6 +4501,7 @@ DOMAIN-SUFFIX,remainder38.com
 DOMAIN-SUFFIX,remedyy46.com
 DOMAIN-SUFFIX,remehealth.net
 DOMAIN-SUFFIX,reo682syw4.com
+DOMAIN-SUFFIX,represent27.com
 DOMAIN-SUFFIX,requisite57.com
 DOMAIN-SUFFIX,rescission77.top
 DOMAIN-SUFFIX,reservation35.top
@@ -4537,6 +4559,7 @@ DOMAIN-SUFFIX,rn30y7u7h.com
 DOMAIN-SUFFIX,rnikvuneo.com
 DOMAIN-SUFFIX,rnrjpr8gc.com
 DOMAIN-SUFFIX,rnvwzd0t9.com
+DOMAIN-SUFFIX,rnzmwexic.com
 DOMAIN-SUFFIX,rofnjd.icu
 DOMAIN-SUFFIX,roj7ah16d.com
 DOMAIN-SUFFIX,romwdc1mv.com
@@ -4555,6 +4578,7 @@ DOMAIN-SUFFIX,rqilioakof.icu
 DOMAIN-SUFFIX,rrd14g5o8n.com
 DOMAIN-SUFFIX,rrpaafci9i.com
 DOMAIN-SUFFIX,rrsxes4oy.com
+DOMAIN-SUFFIX,rrunion.com
 DOMAIN-SUFFIX,rrxzhpheqaprva.com
 DOMAIN-SUFFIX,rsfzjtdmbmxdfq.com
 DOMAIN-SUFFIX,rsrldrnubehntu.com
@@ -5407,6 +5431,7 @@ DOMAIN-SUFFIX,w11.zhongkaohelp.com
 DOMAIN-SUFFIX,w18.9939.com
 DOMAIN-SUFFIX,w19lu17a2.com
 DOMAIN-SUFFIX,w1irjtvdt4.com
+DOMAIN-SUFFIX,w2byxi37n.com
 DOMAIN-SUFFIX,w2q5p09n8.com
 DOMAIN-SUFFIX,w2qyyljk71.com
 DOMAIN-SUFFIX,w3.ting55.com
@@ -5726,6 +5751,7 @@ DOMAIN-SUFFIX,xkum.cn
 DOMAIN-SUFFIX,xkverkik38.com
 DOMAIN-SUFFIX,xlekg58lub.com
 DOMAIN-SUFFIX,xlljnxnyhrprhw.com
+DOMAIN-SUFFIX,xlppzplwridpru.com
 DOMAIN-SUFFIX,xlx2ddw4f.com
 DOMAIN-SUFFIX,xmggucgmy.com
 DOMAIN-SUFFIX,xmgi1tqka.com
@@ -5790,6 +5816,7 @@ DOMAIN-SUFFIX,xwpmbxdwlkrfzo.com
 DOMAIN-SUFFIX,xxfjhbiuwyphdi.com
 DOMAIN-SUFFIX,xxhfuaek.icu
 DOMAIN-SUFFIX,xxp4802or.com
+DOMAIN-SUFFIX,xxrcueex1.com
 DOMAIN-SUFFIX,xxsmad7.com
 DOMAIN-SUFFIX,xxsmtz1.com
 DOMAIN-SUFFIX,xxsmtz2.com
