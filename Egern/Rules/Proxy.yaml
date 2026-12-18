@@ -1,5 +1,5 @@
 # 规则名称: Proxy
-# 规则统计: 19533
+# 规则统计: 19569
 
 no_resolve: true
 domain_set:
@@ -10,6 +10,7 @@ domain_set:
   - app-measurement-cn.com
   - apps5.oingo.com
   - avail.googleflights.net
+  - browser-intake-datadoghq.com
   - c33hcgiwev3.cloudfront.net
   - cc-ext-prod-pkgs.s3.amazonaws.com
   - ccmdl.adobe.com
@@ -53,6 +54,7 @@ domain_set:
   - qiao-cn.com
   - qpx.googleflights.net
   - recaptcha-cn.net
+  - report.ap.yandex-net.ru
   - rhr7kgmtrq1v.cloudfront.net
   - sessions.bugsnag.com
   - store.ui.com.cn
@@ -624,6 +626,7 @@ domain_suffix_set:
   - addtoany.com
   - addtodropbox.com
   - adelaidebbs.com
+  - adfox.ru
   - adgoogle.net
   - adguard-dns.io
   - adguard.com
@@ -701,6 +704,7 @@ domain_suffix_set:
   - adidastabletennis.com
   - adidasusnews.com
   - admeld.com
+  - admetrica.ru
   - admob.com
   - adobe-aemassets-value.com
   - adobe-audience-finder.com
@@ -749,7 +753,9 @@ domain_suffix_set:
   - adorama.com
   - adorevids.com
   - adpl.org.hk
+  - ads-pixiv.net
   - ads-twitter.com
+  - adsadvisor.io
   - adsense.com
   - adsensecustomsearchads.com
   - adsenseformobileapps.com
@@ -1447,7 +1453,11 @@ domain_suffix_set:
   - apornvideo.com
   - apowersoft.cn
   - apowersoft.com
+  - app-ads-services.com
+  - app-analytics-services-att.com
+  - app-analytics-services.com
   - app-dynamics.com
+  - app-measurement-cn.com
   - app-measurement.com
   - app-measurement.net
   - appannie.com
@@ -1473,6 +1483,7 @@ domain_suffix_set:
   - appsocks.net
   - appsonebay.net
   - appspot.com
+  - apptracer.ru
   - appyq.com
   - apress.com
   - aps.org
@@ -4072,6 +4083,7 @@ domain_suffix_set:
   - cw.com.tw
   - cwb.gov.tw
   - cx
+  - cxhub.ru
   - cy
   - cy22.tv
   - cyber-bay.cn
@@ -4736,7 +4748,9 @@ domain_suffix_set:
   - dotvpn.com
   - doub.io
   - doubibackup.com
+  - doubleclick.cn
   - doubleclick.com
+  - doubleclick.ne.jp
   - doubleclick.net
   - doubmirror.cf
   - doughellmann.com
@@ -6302,6 +6316,7 @@ domain_suffix_set:
   - founderpc.com
   - foursquare.com
   - fourthinternational.org
+  - fout.jp
   - foxbusiness.com
   - foxdie.us
   - foxgay.com
@@ -7027,6 +7042,7 @@ domain_suffix_set:
   - gmocloud.com
   - gmodules.com
   - gmoney.org
+  - gmossp-sp.jp
   - gmote.org
   - gnc.com
   - gnci.org.hk
@@ -7115,6 +7131,7 @@ domain_suffix_set:
   - googl.com
   - google
   - google-access.net
+  - google-analytics-cn.com
   - google-analytics.com
   - google-melange.com
   - google-syndication.com
@@ -7339,6 +7356,7 @@ domain_suffix_set:
   - googlefinland.com
   - googlemail.com
   - googlemaps.com
+  - googleoptimize-cn.com
   - googleoptimize.com
   - googlepagecreator.com
   - googlephotos.com
@@ -7349,7 +7367,9 @@ domain_suffix_set:
   - googlesource.com
   - googlestore.com
   - googlesverige.com
+  - googlesyndication-cn.com
   - googlesyndication.com
+  - googletagmanager-cn.com
   - googletagmanager.com
   - googletagservices.com
   - googletraveladservices.com
@@ -8297,6 +8317,7 @@ domain_suffix_set:
   - hyvor.com
   - hzmn.net
   - i-123-hp.com
+  - i-mobile.co.jp
   - i-o-u.info
   - i-part.com.tw
   - i-scmp.com
@@ -8665,6 +8686,7 @@ domain_suffix_set:
   - imo.im
   - imod.com
   - imore.com
+  - impact-ad.jp
   - impact.org.au
   - imperial.ac.uk
   - imperial.insendi.com
@@ -9858,6 +9880,7 @@ domain_suffix_set:
   - lacomics.org
   - ladbrokes.com
   - ladies.com
+  - ladsp.com
   - ladybaba.net
   - ladyboygold.com
   - ladyboygold.eu
@@ -10666,6 +10689,7 @@ domain_suffix_set:
   - mickybells.com
   - micoach.com
   - micro.blog
+  - microad.jp
   - microvpn.com
   - midatlanticbmwmotorcycles.com
   - middle-way.net
@@ -11247,6 +11271,7 @@ domain_suffix_set:
   - my3dhentai.com
   - my903.com
   - myactimes.com
+  - myadx.net
   - myamateurgirls.net
   - myanimelist.net
   - myanimeshelf.com
@@ -14072,6 +14097,7 @@ domain_suffix_set:
   - samsung
   - samsung.com
   - samsung.com.cn
+  - samsungadhub.com
   - samsungapps.com
   - samsungcloud.com
   - samsungcloudcn.com
@@ -14352,6 +14378,7 @@ domain_suffix_set:
   - serveusers.com
   - services-exchange.com
   - serviceshp.com
+  - serving-sys.com
   - serviporno.com
   - sesawe.net
   - sesawe.org
@@ -16146,6 +16173,7 @@ domain_suffix_set:
   - tps138.info
   - tr
   - tr.com
+  - trace-flow.ru
   - tracfone.com
   - tradingview.com
   - traffichaus.com
@@ -16277,6 +16305,7 @@ domain_suffix_set:
   - tubeislam.com
   - tubelombia.net
   - tubemature.tv
+  - tubemogul.com
   - tubeorigin.com
   - tubepatrol.org
   - tubepornclassic.com
@@ -17157,6 +17186,7 @@ domain_suffix_set:
   - vizvaz.com
   - vjav.com
   - vjmedia.com.hk
+  - vk-analytics.ru
   - vk-apps.com
   - vk-apps.ru
   - vk-cdn.me
@@ -17494,6 +17524,8 @@ domain_suffix_set:
   - webtoonscorp.com
   - webtype.com
   - webupd8.org
+  - webvisor.com
+  - webvisor.org
   - webwarper.net
   - webworkerdaily.com
   - weebly.com
@@ -18273,6 +18305,7 @@ domain_suffix_set:
   - yaddal.tv
   - yadi.sk
   - yadori.club
+  - yads.tech
   - yaeby.info
   - yahoo
   - yahoo-news.com.hk
@@ -18441,6 +18474,7 @@ domain_suffix_set:
   - yandex
   - yandex-ad.cn
   - yandex-bank.net
+  - yandex-metrica.ru
   - yandex-team.com
   - yandex-team.ru
   - yandex.aero
@@ -18490,9 +18524,11 @@ domain_suffix_set:
   - yandexdataschool.ru
   - yandexgo.com
   - yandexlyceum.ru
+  - yandexmetrica.com
   - yandexwebcache.net
   - yanghengjun.com
   - yangjianli.com
+  - yango-ads.com
   - yango-b2b.com
   - yango-team.com
   - yango-tech.com

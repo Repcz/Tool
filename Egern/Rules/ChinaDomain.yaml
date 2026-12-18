@@ -1,5 +1,5 @@
 # 规则名称: ChinaDomain
-# 规则统计: 14602
+# 规则统计: 14609
 
 no_resolve: true
 domain_set:
@@ -1186,6 +1186,7 @@ domain_suffix_set:
   - activitybyte.com
   - ad-diamond.cn
   - ad-diamond.com
+  - adbkwai.com
   - adbxb.cn
   - adbxb.com
   - addatachain.cn
@@ -2411,6 +2412,7 @@ domain_suffix_set:
   - byteactivity14.com
   - byteactivity15.com
   - byteactivity16.com
+  - byteadverts.com
   - byteapi.com
   - byteapk.cn
   - byteapk.com
@@ -3505,6 +3507,7 @@ domain_suffix_set:
   - ctmcdn.cn
   - ctmcdn.com
   - ctmcdn.net
+  - ctobsnssdk.com
   - ctoutiao.com
   - ctrdc.com.cn
   - ctrip.cn
@@ -8807,6 +8810,8 @@ domain_suffix_set:
   - pfif.net.cn
   - pftianshanno.com
   - pg0.cn
+  - pglstatp-sdk-toutiao.com
+  - pglstatp-snssdk-toutiao.com
   - pglstatp-toutiao-b.com
   - pglstatp-toutiao.com
   - pgosglobal.com
@@ -11339,6 +11344,7 @@ domain_suffix_set:
   - tj1-miui-bn-stage01.kscn
   - tjckjr.com
   - tjjt360.com
+  - tjqonline.cn
   - tjstats.com
   - tk-life.com
   - tk.cn
@@ -13563,6 +13569,7 @@ domain_suffix_set:
   - youboy.com
   - youcaishop.cn
   - youdao.com
+  - youdaoads.com
   - youdianyisi.com
   - youdict.com
   - youdubook.com
