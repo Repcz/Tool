@@ -1,5 +1,5 @@
 # 规则名称: ChinaDomain
-# 规则统计: 14609
+# 规则统计: 14648
 
 no_resolve: true
 domain_set:
@@ -1305,6 +1305,8 @@ domain_suffix_set:
   - aka700.com
   - aka700.net
   - aka815.net
+  - aki-game.com
+  - aki-game2.com
   - akxs6.com
   - alcatel-home.com
   - alcatelmobile.com
@@ -2079,6 +2081,7 @@ domain_suffix_set:
   - bh8cg18i96.com
   - bhgslb.com
   - bhgtm.com
+  - bhsr.com
   - bhuvgy.com
   - bhzw.cc
   - biancheng.net
@@ -2436,6 +2439,7 @@ domain_suffix_set:
   - bytedancehermestest.com
   - bytedanceoss.net
   - bytedancevod.com
+  - bytedapm.com
   - bytedcdn.com
   - bytedeliver.com
   - bytedgames.com
@@ -4925,6 +4929,7 @@ domain_suffix_set:
   - geilimei.cc
   - geindex.com
   - genelinkout.com
+  - genshinimpact.com
   - geometryauto.com
   - gepush.com
   - geseek.com
@@ -5783,6 +5788,8 @@ domain_suffix_set:
   - hongxiu.com
   - hongyeshuzhai.com
   - hongyibo.com.cn
+  - honkaiimpact3.com
+  - honkaistarrail.com
   - hoopchina.com
   - hoopchina.com.cn
   - hostacc.net
@@ -5803,6 +5810,9 @@ domain_suffix_set:
   - houseimg.com
   - houselight.cn
   - houyuantuan.com
+  - hoyo.link
+  - hoyolab.com
+  - hoyoverse.com
   - hpearx.com
   - hpplay.cn
   - hpplay.com.cn
@@ -6824,6 +6834,7 @@ domain_suffix_set:
   - juefeng.com
   - juejin.cn
   - juejin.im
+  - juequling.com
   - juhezw.com
   - juhuasuan.com
   - juhuiwan.com
@@ -7185,6 +7196,11 @@ domain_suffix_set:
   - kunlunvi.com
   - kunlunwe.com
   - kuqin.com
+  - kurobbs.com
+  - kurogame.com
+  - kurogame.xyz
+  - kurogames-ads.com
+  - kurogames.com
   - kuwo.cn
   - kuxiaomiao.cn
   - kuxiaomiao.com
@@ -7905,6 +7921,7 @@ domain_suffix_set:
   - mhacn.net
   - mht.tw
   - mhtla.com
+  - mhystatic.com
   - mhyurl.cn
   - mi-ae.cn
   - mi-ae.com
@@ -8098,6 +8115,7 @@ domain_suffix_set:
   - mnc007.mcc460.pub.3gppnetwork.org
   - mnc011.mcc460.pub.3gppnetwork.org
   - mndqlib.net
+  - moark.com
   - mob.com
   - mobhui.cn
   - mobhui.com
@@ -8317,6 +8335,7 @@ domain_suffix_set:
   - n.cn
   - n0808.com
   - n0q.cn
+  - n0vadesktop.com
   - n423.com
   - n802.com
   - nagcloudcs.com
@@ -11300,11 +11319,26 @@ domain_suffix_set:
   - tigertcp.cn
   - tigr.link
   - tik-tokapi.com
+  - tiktok-minis.com
+  - tiktok-row.net
   - tiktok.com
+  - tiktokcdn-eu.com
   - tiktokcdn-us.com
   - tiktokcdn.com
+  - tiktokd.net
+  - tiktokd.org
+  - tiktokeu-cdn.com
+  - tiktokglobalshopv.com
+  - tiktokminis.us
+  - tiktokrow-cdn.com
+  - tiktokshop.com
+  - tiktokstaticb.com
   - tiktokv.com
+  - tiktokv.eu
   - tiktokv.us
+  - tiktokvapp.com
+  - tiktokw.eu
+  - tiktokw.us
   - timatrix.com.cn
   - timedl.com
   - timedoo.com
@@ -11667,12 +11701,15 @@ domain_suffix_set:
   - ttbyte.cn
   - ttbyte.com
   - ttbyte.net
+  - ttcdn-us.com
   - ttgslb.com
   - ttgtm.com
   - ttjisu.com
   - ttkxs.org
+  - ttlivecdn.com
   - ttmeiju.com
   - ttnea.com
+  - ttoverseaus.net
   - ttplayer.com
   - ttpod.com
   - ttqiadar.com
@@ -11683,6 +11720,7 @@ domain_suffix_set:
   - ttsim.net
   - ttvmexmk.com
   - ttwebview.com
+  - ttwstatic.com
   - ttzw.com
   - tu54o7863tbf6.com
   - tudou.com
@@ -12814,6 +12852,7 @@ domain_suffix_set:
   - wusuobuneng.com
   - wusuobuneng.com.cn
   - wusuobuneng.org
+  - wutheringwaves.cn
   - wutuxs.com
   - wuxianhaibao.com
   - wuxiaworld.co

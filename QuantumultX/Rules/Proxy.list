@@ -1,5 +1,5 @@
 # 规则名称: Proxy
-# 规则统计: 19563
+# 规则统计: 19574
 
 HOST,api.avax.network,Proxy
 HOST,api.sprig.com,Proxy
@@ -939,6 +939,8 @@ HOST-SUFFIX,akastream.net,Proxy
 HOST-SUFFIX,akatns.net,Proxy
 HOST-SUFFIX,akatsukiworks.com,Proxy
 HOST-SUFFIX,akcdn.com.cn,Proxy
+HOST-SUFFIX,aki-game.net,Proxy
+HOST-SUFFIX,aki-game2.net,Proxy
 HOST-SUFFIX,akiba-online.com,Proxy
 HOST-SUFFIX,akiba-web.com,Proxy
 HOST-SUFFIX,akile.io,Proxy
@@ -7315,7 +7317,10 @@ HOST-SUFFIX,google.vu,Proxy
 HOST-SUFFIX,google.ws,Proxy
 HOST-SUFFIX,googleacquisitionmigration.com,Proxy
 HOST-SUFFIX,googleadapis.com,Proxy
+HOST-SUFFIX,googleads-cn.com,Proxy
+HOST-SUFFIX,googleadservices-cn.com,Proxy
 HOST-SUFFIX,googleadservices.com,Proxy
+HOST-SUFFIX,googleadsserving.cn,Proxy
 HOST-SUFFIX,googleanalytics.com,Proxy
 HOST-SUFFIX,googleapis.cn,Proxy
 HOST-SUFFIX,googleapis.com,Proxy
@@ -7354,9 +7359,11 @@ HOST-SUFFIX,googlesyndication-cn.com,Proxy
 HOST-SUFFIX,googlesyndication.com,Proxy
 HOST-SUFFIX,googletagmanager-cn.com,Proxy
 HOST-SUFFIX,googletagmanager.com,Proxy
+HOST-SUFFIX,googletagservices-cn.com,Proxy
 HOST-SUFFIX,googletagservices.com,Proxy
 HOST-SUFFIX,googletraveladservices.com,Proxy
 HOST-SUFFIX,googleusercontent.com,Proxy
+HOST-SUFFIX,googlevads-cn.com,Proxy
 HOST-SUFFIX,googleventures.com,Proxy
 HOST-SUFFIX,googlevideo.com,Proxy
 HOST-SUFFIX,googlezip.net,Proxy
@@ -9840,6 +9847,9 @@ HOST-SUFFIX,kum.com,Proxy
 HOST-SUFFIX,kun.im,Proxy
 HOST-SUFFIX,kundun1069.com,Proxy
 HOST-SUFFIX,kurashsultan.com,Proxy
+HOST-SUFFIX,kurogame-service.com,Proxy
+HOST-SUFFIX,kurogame.net,Proxy
+HOST-SUFFIX,kurogames.net,Proxy
 HOST-SUFFIX,kurtmunger.com,Proxy
 HOST-SUFFIX,kusocity.com,Proxy
 HOST-SUFFIX,kusugurizanmai.com,Proxy
@@ -18678,6 +18688,7 @@ HOST-SUFFIX,youtrack.cloud,Proxy
 HOST-SUFFIX,youtrannytube.com,Proxy
 HOST-SUFFIX,youtu.be,Proxy
 HOST-SUFFIX,youtube,Proxy
+HOST-SUFFIX,youtube-3rd-party.com,Proxy
 HOST-SUFFIX,youtube-nocookie.com,Proxy
 HOST-SUFFIX,youtube-ui.l.google.com,Proxy
 HOST-SUFFIX,youtube.ae,Proxy

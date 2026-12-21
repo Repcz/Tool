@@ -1,5 +1,5 @@
 # 规则名称: Nintendo
-# 规则统计: 124
+# 规则统计: 126
 
 domain_suffix_set:
   - 100classicbooks.com
@@ -34,6 +34,7 @@ domain_suffix_set:
   - miitomo.com
   - miitomo.com.cn
   - miiverse.com
+  - nentindo.net
   - newsupermariobrosu.com
   - nintendo-europe-sales.com
   - nintendo-europe.com
@@ -80,6 +81,7 @@ domain_suffix_set:
   - pokemon-moon.com
   - pokemon-sun.com
   - pokemon-sunmoon.com
+  - pokemon-unitepgame.com
   - pokemon.com
   - pokemonbank.com
   - pokemonblackwhite.com

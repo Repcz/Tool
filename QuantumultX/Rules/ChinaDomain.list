@@ -1,5 +1,5 @@
 # 规则名称: ChinaDomain
-# 规则统计: 14605
+# 规则统计: 14644
 
 HOST,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com,ChinaDomain
 HOST,0gr4uqmtt8y41hcjsgrzdrc3s.ourdvsss.com,ChinaDomain
@@ -1300,6 +1300,8 @@ HOST-SUFFIX,ajkinclude.com,ChinaDomain
 HOST-SUFFIX,aka700.com,ChinaDomain
 HOST-SUFFIX,aka700.net,ChinaDomain
 HOST-SUFFIX,aka815.net,ChinaDomain
+HOST-SUFFIX,aki-game.com,ChinaDomain
+HOST-SUFFIX,aki-game2.com,ChinaDomain
 HOST-SUFFIX,akxs6.com,ChinaDomain
 HOST-SUFFIX,alcatel-home.com,ChinaDomain
 HOST-SUFFIX,alcatelmobile.com,ChinaDomain
@@ -2074,6 +2076,7 @@ HOST-SUFFIX,bh3.com,ChinaDomain
 HOST-SUFFIX,bh8cg18i96.com,ChinaDomain
 HOST-SUFFIX,bhgslb.com,ChinaDomain
 HOST-SUFFIX,bhgtm.com,ChinaDomain
+HOST-SUFFIX,bhsr.com,ChinaDomain
 HOST-SUFFIX,bhuvgy.com,ChinaDomain
 HOST-SUFFIX,bhzw.cc,ChinaDomain
 HOST-SUFFIX,biancheng.net,ChinaDomain
@@ -2431,6 +2434,7 @@ HOST-SUFFIX,bytedanceapi.com,ChinaDomain
 HOST-SUFFIX,bytedancehermestest.com,ChinaDomain
 HOST-SUFFIX,bytedanceoss.net,ChinaDomain
 HOST-SUFFIX,bytedancevod.com,ChinaDomain
+HOST-SUFFIX,bytedapm.com,ChinaDomain
 HOST-SUFFIX,bytedcdn.com,ChinaDomain
 HOST-SUFFIX,bytedeliver.com,ChinaDomain
 HOST-SUFFIX,bytedgames.com,ChinaDomain
@@ -4920,6 +4924,7 @@ HOST-SUFFIX,geilijiasu.net,ChinaDomain
 HOST-SUFFIX,geilimei.cc,ChinaDomain
 HOST-SUFFIX,geindex.com,ChinaDomain
 HOST-SUFFIX,genelinkout.com,ChinaDomain
+HOST-SUFFIX,genshinimpact.com,ChinaDomain
 HOST-SUFFIX,geometryauto.com,ChinaDomain
 HOST-SUFFIX,gepush.com,ChinaDomain
 HOST-SUFFIX,geseek.com,ChinaDomain
@@ -5778,6 +5783,8 @@ HOST-SUFFIX,hongshu.com,ChinaDomain
 HOST-SUFFIX,hongxiu.com,ChinaDomain
 HOST-SUFFIX,hongyeshuzhai.com,ChinaDomain
 HOST-SUFFIX,hongyibo.com.cn,ChinaDomain
+HOST-SUFFIX,honkaiimpact3.com,ChinaDomain
+HOST-SUFFIX,honkaistarrail.com,ChinaDomain
 HOST-SUFFIX,hoopchina.com,ChinaDomain
 HOST-SUFFIX,hoopchina.com.cn,ChinaDomain
 HOST-SUFFIX,hostacc.net,ChinaDomain
@@ -5798,6 +5805,9 @@ HOST-SUFFIX,houdao.com,ChinaDomain
 HOST-SUFFIX,houseimg.com,ChinaDomain
 HOST-SUFFIX,houselight.cn,ChinaDomain
 HOST-SUFFIX,houyuantuan.com,ChinaDomain
+HOST-SUFFIX,hoyo.link,ChinaDomain
+HOST-SUFFIX,hoyolab.com,ChinaDomain
+HOST-SUFFIX,hoyoverse.com,ChinaDomain
 HOST-SUFFIX,hpearx.com,ChinaDomain
 HOST-SUFFIX,hpplay.cn,ChinaDomain
 HOST-SUFFIX,hpplay.com.cn,ChinaDomain
@@ -6819,6 +6829,7 @@ HOST-SUFFIX,juchang.com.cn,ChinaDomain
 HOST-SUFFIX,juefeng.com,ChinaDomain
 HOST-SUFFIX,juejin.cn,ChinaDomain
 HOST-SUFFIX,juejin.im,ChinaDomain
+HOST-SUFFIX,juequling.com,ChinaDomain
 HOST-SUFFIX,juhezw.com,ChinaDomain
 HOST-SUFFIX,juhuasuan.com,ChinaDomain
 HOST-SUFFIX,juhuiwan.com,ChinaDomain
@@ -7180,6 +7191,11 @@ HOST-SUFFIX,kunlunta.com,ChinaDomain
 HOST-SUFFIX,kunlunvi.com,ChinaDomain
 HOST-SUFFIX,kunlunwe.com,ChinaDomain
 HOST-SUFFIX,kuqin.com,ChinaDomain
+HOST-SUFFIX,kurobbs.com,ChinaDomain
+HOST-SUFFIX,kurogame.com,ChinaDomain
+HOST-SUFFIX,kurogame.xyz,ChinaDomain
+HOST-SUFFIX,kurogames-ads.com,ChinaDomain
+HOST-SUFFIX,kurogames.com,ChinaDomain
 HOST-SUFFIX,kuwo.cn,ChinaDomain
 HOST-SUFFIX,kuxiaomiao.cn,ChinaDomain
 HOST-SUFFIX,kuxiaomiao.com,ChinaDomain
@@ -7900,6 +7916,7 @@ HOST-SUFFIX,mhacn.com.cn,ChinaDomain
 HOST-SUFFIX,mhacn.net,ChinaDomain
 HOST-SUFFIX,mht.tw,ChinaDomain
 HOST-SUFFIX,mhtla.com,ChinaDomain
+HOST-SUFFIX,mhystatic.com,ChinaDomain
 HOST-SUFFIX,mhyurl.cn,ChinaDomain
 HOST-SUFFIX,mi-ae.cn,ChinaDomain
 HOST-SUFFIX,mi-ae.com,ChinaDomain
@@ -8093,6 +8110,7 @@ HOST-SUFFIX,mnc004.mcc460.pub.3gppnetwork.org,ChinaDomain
 HOST-SUFFIX,mnc007.mcc460.pub.3gppnetwork.org,ChinaDomain
 HOST-SUFFIX,mnc011.mcc460.pub.3gppnetwork.org,ChinaDomain
 HOST-SUFFIX,mndqlib.net,ChinaDomain
+HOST-SUFFIX,moark.com,ChinaDomain
 HOST-SUFFIX,mob.com,ChinaDomain
 HOST-SUFFIX,mobhui.cn,ChinaDomain
 HOST-SUFFIX,mobhui.com,ChinaDomain
@@ -8312,6 +8330,7 @@ HOST-SUFFIX,mzyispmc.com,ChinaDomain
 HOST-SUFFIX,n.cn,ChinaDomain
 HOST-SUFFIX,n0808.com,ChinaDomain
 HOST-SUFFIX,n0q.cn,ChinaDomain
+HOST-SUFFIX,n0vadesktop.com,ChinaDomain
 HOST-SUFFIX,n423.com,ChinaDomain
 HOST-SUFFIX,n802.com,ChinaDomain
 HOST-SUFFIX,nagcloudcs.com,ChinaDomain
@@ -11295,11 +11314,26 @@ HOST-SUFFIX,tigerfintech.com,ChinaDomain
 HOST-SUFFIX,tigertcp.cn,ChinaDomain
 HOST-SUFFIX,tigr.link,ChinaDomain
 HOST-SUFFIX,tik-tokapi.com,ChinaDomain
+HOST-SUFFIX,tiktok-minis.com,ChinaDomain
+HOST-SUFFIX,tiktok-row.net,ChinaDomain
 HOST-SUFFIX,tiktok.com,ChinaDomain
+HOST-SUFFIX,tiktokcdn-eu.com,ChinaDomain
 HOST-SUFFIX,tiktokcdn-us.com,ChinaDomain
 HOST-SUFFIX,tiktokcdn.com,ChinaDomain
+HOST-SUFFIX,tiktokd.net,ChinaDomain
+HOST-SUFFIX,tiktokd.org,ChinaDomain
+HOST-SUFFIX,tiktokeu-cdn.com,ChinaDomain
+HOST-SUFFIX,tiktokglobalshopv.com,ChinaDomain
+HOST-SUFFIX,tiktokminis.us,ChinaDomain
+HOST-SUFFIX,tiktokrow-cdn.com,ChinaDomain
+HOST-SUFFIX,tiktokshop.com,ChinaDomain
+HOST-SUFFIX,tiktokstaticb.com,ChinaDomain
 HOST-SUFFIX,tiktokv.com,ChinaDomain
+HOST-SUFFIX,tiktokv.eu,ChinaDomain
 HOST-SUFFIX,tiktokv.us,ChinaDomain
+HOST-SUFFIX,tiktokvapp.com,ChinaDomain
+HOST-SUFFIX,tiktokw.eu,ChinaDomain
+HOST-SUFFIX,tiktokw.us,ChinaDomain
 HOST-SUFFIX,timatrix.com.cn,ChinaDomain
 HOST-SUFFIX,timedl.com,ChinaDomain
 HOST-SUFFIX,timedoo.com,ChinaDomain
@@ -11662,12 +11696,15 @@ HOST-SUFFIX,tsxgedz.com,ChinaDomain
 HOST-SUFFIX,ttbyte.cn,ChinaDomain
 HOST-SUFFIX,ttbyte.com,ChinaDomain
 HOST-SUFFIX,ttbyte.net,ChinaDomain
+HOST-SUFFIX,ttcdn-us.com,ChinaDomain
 HOST-SUFFIX,ttgslb.com,ChinaDomain
 HOST-SUFFIX,ttgtm.com,ChinaDomain
 HOST-SUFFIX,ttjisu.com,ChinaDomain
 HOST-SUFFIX,ttkxs.org,ChinaDomain
+HOST-SUFFIX,ttlivecdn.com,ChinaDomain
 HOST-SUFFIX,ttmeiju.com,ChinaDomain
 HOST-SUFFIX,ttnea.com,ChinaDomain
+HOST-SUFFIX,ttoverseaus.net,ChinaDomain
 HOST-SUFFIX,ttplayer.com,ChinaDomain
 HOST-SUFFIX,ttpod.com,ChinaDomain
 HOST-SUFFIX,ttqiadar.com,ChinaDomain
@@ -11678,6 +11715,7 @@ HOST-SUFFIX,ttsim.com,ChinaDomain
 HOST-SUFFIX,ttsim.net,ChinaDomain
 HOST-SUFFIX,ttvmexmk.com,ChinaDomain
 HOST-SUFFIX,ttwebview.com,ChinaDomain
+HOST-SUFFIX,ttwstatic.com,ChinaDomain
 HOST-SUFFIX,ttzw.com,ChinaDomain
 HOST-SUFFIX,tu54o7863tbf6.com,ChinaDomain
 HOST-SUFFIX,tudou.com,ChinaDomain
@@ -12809,6 +12847,7 @@ HOST-SUFFIX,wusuobuneng.cn,ChinaDomain
 HOST-SUFFIX,wusuobuneng.com,ChinaDomain
 HOST-SUFFIX,wusuobuneng.com.cn,ChinaDomain
 HOST-SUFFIX,wusuobuneng.org,ChinaDomain
+HOST-SUFFIX,wutheringwaves.cn,ChinaDomain
 HOST-SUFFIX,wutuxs.com,ChinaDomain
 HOST-SUFFIX,wuxianhaibao.com,ChinaDomain
 HOST-SUFFIX,wuxiaworld.co,ChinaDomain
