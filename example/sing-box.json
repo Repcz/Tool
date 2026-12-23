@@ -73,7 +73,7 @@
             {"rule_set": ["AI"], "action": "route", "outbound": "𝗔𝗜"},
             {"rule_set": ["Telegram"], "action": "route", "outbound": "𝗧𝗲𝗹𝗲𝗴𝗿𝗮𝗺"},
             {"rule_set": ["Twitter", "Google", "Microsoft", "Github", "Proxy"], "action": "route", "outbound": "𝗣𝗿𝗼𝘅𝘆"},
-            {"action": "resolve"},
+            { "action": "resolve", "route_only": true },
             {"rule_set": ["ChinaDomain", "ChinaIP"], "action": "route", "outbound": "𝗗𝗶𝗿𝗲𝗰𝘁"}
         ],
         "auto_detect_interface": true,

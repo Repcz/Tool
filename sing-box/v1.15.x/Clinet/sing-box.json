@@ -113,7 +113,7 @@
             { "rule_set": ["Bahamut", "Netflix", "Disney", "PrimeVideo", "HBO"], "action": "route", "outbound": "Streaming" },
             { "rule_set": ["Proxy"], "action": "route", "outbound": "Manual" },
             { "rule_set": ["AppleProxy"], "action": "route", "outbound": "HongKong" },
-            { "action": "resolve" },
+            { "action": "resolve", "route_only": true },
             { "rule_set": ["ChinaDomain", "ChinaIP"], "action": "route", "outbound": "Direct" }
         ],
         "auto_detect_interface": true,
