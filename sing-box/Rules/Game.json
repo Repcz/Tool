@@ -45,10 +45,13 @@
         "battlenet.com.cn",
         "bejeweledstars.com",
         "bejewled-stars.com",
+        "benghuai.com",
         "beth.games",
         "bethesda.net",
         "bethesdagamestudios.com",
         "bethsoft.com",
+        "bh3.com",
+        "bhsr.com",
         "bioware.com",
         "biowarestore.com",
         "blackboxgames.com",
@@ -217,6 +220,7 @@
         "hoyoverse.com",
         "humblebundle.com",
         "hutpromos.com",
+        "hygxbgd.com",
         "industrialtoys.com",
         "instituteofwar.org",
         "juequling.com",
@@ -247,6 +251,8 @@
         "learnwithleague.com",
         "legendofzelda.cn",
         "legendofzelda.com.cn",
+        "log-upload-os.hoyoverse.com",
+        "log-upload.mihoyo.com",
         "lol-europe.com",
         "lolclub.org",
         "lolespor.com",
@@ -276,6 +282,15 @@
         "maxis.com",
         "media-rockstargames-com.akamaized.net",
         "menu-static.gog-statics.com",
+        "mhystatic.com",
+        "mhyurl.cn",
+        "mihayo.com",
+        "mihayou.com",
+        "mihoyo.com",
+        "mihoyocg.com",
+        "mihoyocloud.com",
+        "mihoyogift.com",
+        "mihoyomall.com",
         "miitomo.com",
         "miitomo.com.cn",
         "miiverse.com",
@@ -288,6 +303,7 @@
         "mirrorsedge.net",
         "mirrorsedge2.com",
         "mirrorsedge2d.com",
+        "miyoushe.com",
         "mojang.com",
         "molesports.com",
         "msgamestudios.com",
@@ -363,6 +379,7 @@
         "overwatch.nosdn.127.net",
         "paragon.com",
         "personaltrainermath.com",
+        "pjsekai.sega.jp",
         "plantsvszombies2.com",
         "play4free.com",
         "playapex.com",
@@ -447,6 +464,7 @@
         "sc2.nosdn.127.net",
         "seagroup.com",
         "seaofsolitude.com",
+        "sekai.colorfulpalette.org",
         "shadowcomplex.com",
         "simcity-buildit.com",
         "simcity.com",
@@ -609,6 +627,8 @@
         "xn--mts47c3w9b1qr.net",
         "yogify.com",
         "yoshisnewisland.com",
+        "yuanshen.com",
+        "zenlesszonezero.com",
         "神奇宝贝.cn",
         "神奇宝贝.net"
       ]
@@ -618,6 +638,11 @@
         "steambroadcast",
         "steamstore",
         "steamuserimages"
+      ]
+    },
+    {
+      "domain_regex": [
+        "^.+-mihayo\\.akamaized\\.net$"
       ]
     }
   ]

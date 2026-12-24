@@ -1,5 +1,5 @@
 # 规则名称: ChinaDomain
-# 规则统计: 14648
+# 规则统计: 14663
 
 no_resolve: true
 domain_set:
@@ -525,6 +525,7 @@ domain_suffix_set:
   - 360huzhubao.com.cn
   - 360imgcdn.com
   - 360in.com
+  - 360jie.com
   - 360jie.com.cn
   - 360jiekuan.com.cn
   - 360jinrong.net
@@ -558,6 +559,7 @@ domain_suffix_set:
   - 360sou.net
   - 360src.cn
   - 360src.com
+  - 360taojin.com
   - 360top.com
   - 360totalsecurity.com
   - 360tpcdn.cn
@@ -1022,6 +1024,7 @@ domain_suffix_set:
   - 91leju.com.cn
   - 91leju.net
   - 91meitu.com
+  - 91q.com
   - 91qycl.cn
   - 91qycl.com
   - 91ruyu.com
@@ -1779,6 +1782,7 @@ domain_suffix_set:
   - azkr2.cn
   - azmtszpk.com
   - azycjd.com
+  - b-gold-cdn.xitu.io
   - b0xot.cn
   - b1cjcgy8s2.com
   - b1pnz.cn
@@ -5996,6 +6000,7 @@ domain_suffix_set:
   - hxcdn.net
   - hxfy888.com
   - hxspp.com
+  - hygxbgd.com
   - hypercachenet.com
   - hypercachenode.com
   - hyprsense.com
@@ -7569,6 +7574,8 @@ domain_suffix_set:
   - localizecdn.com
   - localxcafe.com
   - lofter.com
+  - log-upload-os.hoyoverse.com
+  - log-upload.mihoyo.com
   - logiseasy.com
   - loli.net
   - longhoo.net
@@ -7990,6 +7997,7 @@ domain_suffix_set:
   - mihayou.com
   - mihoyo.com
   - mihoyocg.com
+  - mihoyocloud.com
   - mihoyogift.com
   - mihoyomall.com
   - miiiw.cn
@@ -8048,6 +8056,7 @@ domain_suffix_set:
   - miraclevision.com
   - miredian.com
   - miren.cn
+  - mirror-gold-cdn.xitu.io
   - mirrorcast.cn
   - mirrorcast.com.cn
   - mirrorcast.tv
@@ -8516,6 +8525,7 @@ domain_suffix_set:
   - nxtianshangb.com
   - nzbdw.com
   - nzsiteres.com
+  - nzwgs.com
   - o014148q7p.com
   - o2cam.cn
   - o2ting.com
@@ -9124,6 +9134,8 @@ domain_suffix_set:
   - qhimgs2.com
   - qhimgs3.com
   - qhimgs4.com
+  - qhimgs5.com
+  - qhimgs6.com
   - qhmsg.cn
   - qhmsg.com
   - qhres.com
@@ -10333,6 +10345,7 @@ domain_suffix_set:
   - starbaby.com
   - stargame.com
   - starlakelab.com
+  - starrails.com
   - starschina.cn
   - starschina.com
   - starschina.com.cn
@@ -12016,6 +12029,7 @@ domain_suffix_set:
   - use-tencentclb.com
   - use-tencentclb.net
   - use-tencentclb.work
+  - useso.com
   - uslk.net
   - ustalk.cn
   - ustalk.com
@@ -13048,6 +13062,7 @@ domain_suffix_set:
   - xiaoluerhuo.com
   - xiaoluhaohuo.com
   - xiaoluyouxuan.com
+  - xiaoluzhidian.com
   - xiaoma.io
   - xiaomengquan.cn
   - xiaomi.cn

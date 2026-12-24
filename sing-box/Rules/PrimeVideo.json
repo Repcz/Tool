@@ -7,7 +7,13 @@
         "d22qjgkvxw22r6.cloudfront.net",
         "d25xi40x97liuc.cloudfront.net",
         "d27xxe7juh1us6.cloudfront.net",
-        "dmqdd6hw24ucf.cloudfront.net"
+        "dmqdd6hw24ucf.cloudfront.net",
+        "images-eu.ssl-images-amazon.com",
+        "images-fe.ssl-images-amazon.com",
+        "images-na.ssl-images-amazon.com",
+        "msh.amazon.co.uk",
+        "prod.service.minerva.devices.a2z.com",
+        "static.siege-amazon.com"
       ]
     },
     {
@@ -22,7 +28,6 @@
         "atv-ps.amazon.com",
         "avodmp4s3ww-a.akamaihd.net",
         "fls-na.amazon.com",
-        "llnwd.net",
         "media-amazon.com",
         "prime-video.com",
         "primevideo.cc",
@@ -31,11 +36,6 @@
         "primevideo.org",
         "primevideo.tv",
         "pv-cdn.net"
-      ]
-    },
-    {
-      "domain_keyword": [
-        "avoddashs"
       ]
     },
     {

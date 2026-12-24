@@ -1,5 +1,5 @@
 # 规则名称: Game
-# 规则统计: 607
+# 规则统计: 627
 
 HOST,cloudsync-prod.s3.amazonaws.com,Game
 HOST,eaasserts-a.akamaihd.net,Game
@@ -39,10 +39,13 @@ HOST-SUFFIX,battlenet.com,Game
 HOST-SUFFIX,battlenet.com.cn,Game
 HOST-SUFFIX,bejeweledstars.com,Game
 HOST-SUFFIX,bejewled-stars.com,Game
+HOST-SUFFIX,benghuai.com,Game
 HOST-SUFFIX,beth.games,Game
 HOST-SUFFIX,bethesda.net,Game
 HOST-SUFFIX,bethesdagamestudios.com,Game
 HOST-SUFFIX,bethsoft.com,Game
+HOST-SUFFIX,bh3.com,Game
+HOST-SUFFIX,bhsr.com,Game
 HOST-SUFFIX,bioware.com,Game
 HOST-SUFFIX,biowarestore.com,Game
 HOST-SUFFIX,blackboxgames.com,Game
@@ -211,6 +214,7 @@ HOST-SUFFIX,hoyolab.com,Game
 HOST-SUFFIX,hoyoverse.com,Game
 HOST-SUFFIX,humblebundle.com,Game
 HOST-SUFFIX,hutpromos.com,Game
+HOST-SUFFIX,hygxbgd.com,Game
 HOST-SUFFIX,industrialtoys.com,Game
 HOST-SUFFIX,instituteofwar.org,Game
 HOST-SUFFIX,juequling.com,Game
@@ -241,6 +245,8 @@ HOST-SUFFIX,leaguoflegends.com,Game
 HOST-SUFFIX,learnwithleague.com,Game
 HOST-SUFFIX,legendofzelda.cn,Game
 HOST-SUFFIX,legendofzelda.com.cn,Game
+HOST-SUFFIX,log-upload-os.hoyoverse.com,Game
+HOST-SUFFIX,log-upload.mihoyo.com,Game
 HOST-SUFFIX,lol-europe.com,Game
 HOST-SUFFIX,lolclub.org,Game
 HOST-SUFFIX,lolespor.com,Game
@@ -270,6 +276,15 @@ HOST-SUFFIX,masseffectarchives.com,Game
 HOST-SUFFIX,maxis.com,Game
 HOST-SUFFIX,media-rockstargames-com.akamaized.net,Game
 HOST-SUFFIX,menu-static.gog-statics.com,Game
+HOST-SUFFIX,mhystatic.com,Game
+HOST-SUFFIX,mhyurl.cn,Game
+HOST-SUFFIX,mihayo.com,Game
+HOST-SUFFIX,mihayou.com,Game
+HOST-SUFFIX,mihoyo.com,Game
+HOST-SUFFIX,mihoyocg.com,Game
+HOST-SUFFIX,mihoyocloud.com,Game
+HOST-SUFFIX,mihoyogift.com,Game
+HOST-SUFFIX,mihoyomall.com,Game
 HOST-SUFFIX,miitomo.com,Game
 HOST-SUFFIX,miitomo.com.cn,Game
 HOST-SUFFIX,miiverse.com,Game
@@ -282,6 +297,7 @@ HOST-SUFFIX,mirrorsedge.jp,Game
 HOST-SUFFIX,mirrorsedge.net,Game
 HOST-SUFFIX,mirrorsedge2.com,Game
 HOST-SUFFIX,mirrorsedge2d.com,Game
+HOST-SUFFIX,miyoushe.com,Game
 HOST-SUFFIX,mojang.com,Game
 HOST-SUFFIX,molesports.com,Game
 HOST-SUFFIX,msgamestudios.com,Game
@@ -357,6 +373,7 @@ HOST-SUFFIX,orithegame.com,Game
 HOST-SUFFIX,overwatch.nosdn.127.net,Game
 HOST-SUFFIX,paragon.com,Game
 HOST-SUFFIX,personaltrainermath.com,Game
+HOST-SUFFIX,pjsekai.sega.jp,Game
 HOST-SUFFIX,plantsvszombies2.com,Game
 HOST-SUFFIX,play4free.com,Game
 HOST-SUFFIX,playapex.com,Game
@@ -441,6 +458,7 @@ HOST-SUFFIX,s.team,Game
 HOST-SUFFIX,sc2.nosdn.127.net,Game
 HOST-SUFFIX,seagroup.com,Game
 HOST-SUFFIX,seaofsolitude.com,Game
+HOST-SUFFIX,sekai.colorfulpalette.org,Game
 HOST-SUFFIX,shadowcomplex.com,Game
 HOST-SUFFIX,simcity-buildit.com,Game
 HOST-SUFFIX,simcity.com,Game
@@ -603,6 +621,8 @@ HOST-SUFFIX,xn--mts47c3w9b1qr.cn,Game
 HOST-SUFFIX,xn--mts47c3w9b1qr.net,Game
 HOST-SUFFIX,yogify.com,Game
 HOST-SUFFIX,yoshisnewisland.com,Game
+HOST-SUFFIX,yuanshen.com,Game
+HOST-SUFFIX,zenlesszonezero.com,Game
 HOST-SUFFIX,神奇宝贝.cn,Game
 HOST-SUFFIX,神奇宝贝.net,Game
 HOST-KEYWORD,steambroadcast,Game

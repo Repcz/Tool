@@ -1,5 +1,5 @@
 # 规则名称: ChinaDomain
-# 规则统计: 14644
+# 规则统计: 14659
 
 HOST,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com,ChinaDomain
 HOST,0gr4uqmtt8y41hcjsgrzdrc3s.ourdvsss.com,ChinaDomain
@@ -520,6 +520,7 @@ HOST-SUFFIX,360huzhubao.com,ChinaDomain
 HOST-SUFFIX,360huzhubao.com.cn,ChinaDomain
 HOST-SUFFIX,360imgcdn.com,ChinaDomain
 HOST-SUFFIX,360in.com,ChinaDomain
+HOST-SUFFIX,360jie.com,ChinaDomain
 HOST-SUFFIX,360jie.com.cn,ChinaDomain
 HOST-SUFFIX,360jiekuan.com.cn,ChinaDomain
 HOST-SUFFIX,360jinrong.net,ChinaDomain
@@ -553,6 +554,7 @@ HOST-SUFFIX,360sou.com.cn,ChinaDomain
 HOST-SUFFIX,360sou.net,ChinaDomain
 HOST-SUFFIX,360src.cn,ChinaDomain
 HOST-SUFFIX,360src.com,ChinaDomain
+HOST-SUFFIX,360taojin.com,ChinaDomain
 HOST-SUFFIX,360top.com,ChinaDomain
 HOST-SUFFIX,360totalsecurity.com,ChinaDomain
 HOST-SUFFIX,360tpcdn.cn,ChinaDomain
@@ -1017,6 +1019,7 @@ HOST-SUFFIX,91leju.cn,ChinaDomain
 HOST-SUFFIX,91leju.com.cn,ChinaDomain
 HOST-SUFFIX,91leju.net,ChinaDomain
 HOST-SUFFIX,91meitu.com,ChinaDomain
+HOST-SUFFIX,91q.com,ChinaDomain
 HOST-SUFFIX,91qycl.cn,ChinaDomain
 HOST-SUFFIX,91qycl.com,ChinaDomain
 HOST-SUFFIX,91ruyu.com,ChinaDomain
@@ -1774,6 +1777,7 @@ HOST-SUFFIX,azhimalayanvh.com,ChinaDomain
 HOST-SUFFIX,azkr2.cn,ChinaDomain
 HOST-SUFFIX,azmtszpk.com,ChinaDomain
 HOST-SUFFIX,azycjd.com,ChinaDomain
+HOST-SUFFIX,b-gold-cdn.xitu.io,ChinaDomain
 HOST-SUFFIX,b0xot.cn,ChinaDomain
 HOST-SUFFIX,b1cjcgy8s2.com,ChinaDomain
 HOST-SUFFIX,b1pnz.cn,ChinaDomain
@@ -5991,6 +5995,7 @@ HOST-SUFFIX,hwtrip.com,ChinaDomain
 HOST-SUFFIX,hxcdn.net,ChinaDomain
 HOST-SUFFIX,hxfy888.com,ChinaDomain
 HOST-SUFFIX,hxspp.com,ChinaDomain
+HOST-SUFFIX,hygxbgd.com,ChinaDomain
 HOST-SUFFIX,hypercachenet.com,ChinaDomain
 HOST-SUFFIX,hypercachenode.com,ChinaDomain
 HOST-SUFFIX,hyprsense.com,ChinaDomain
@@ -7564,6 +7569,8 @@ HOST-SUFFIX,local-ip.online,ChinaDomain
 HOST-SUFFIX,localizecdn.com,ChinaDomain
 HOST-SUFFIX,localxcafe.com,ChinaDomain
 HOST-SUFFIX,lofter.com,ChinaDomain
+HOST-SUFFIX,log-upload-os.hoyoverse.com,ChinaDomain
+HOST-SUFFIX,log-upload.mihoyo.com,ChinaDomain
 HOST-SUFFIX,logiseasy.com,ChinaDomain
 HOST-SUFFIX,loli.net,ChinaDomain
 HOST-SUFFIX,longhoo.net,ChinaDomain
@@ -7985,6 +7992,7 @@ HOST-SUFFIX,mihayo.com,ChinaDomain
 HOST-SUFFIX,mihayou.com,ChinaDomain
 HOST-SUFFIX,mihoyo.com,ChinaDomain
 HOST-SUFFIX,mihoyocg.com,ChinaDomain
+HOST-SUFFIX,mihoyocloud.com,ChinaDomain
 HOST-SUFFIX,mihoyogift.com,ChinaDomain
 HOST-SUFFIX,mihoyomall.com,ChinaDomain
 HOST-SUFFIX,miiiw.cn,ChinaDomain
@@ -8043,6 +8051,7 @@ HOST-SUFFIX,mipush.com,ChinaDomain
 HOST-SUFFIX,miraclevision.com,ChinaDomain
 HOST-SUFFIX,miredian.com,ChinaDomain
 HOST-SUFFIX,miren.cn,ChinaDomain
+HOST-SUFFIX,mirror-gold-cdn.xitu.io,ChinaDomain
 HOST-SUFFIX,mirrorcast.cn,ChinaDomain
 HOST-SUFFIX,mirrorcast.com.cn,ChinaDomain
 HOST-SUFFIX,mirrorcast.tv,ChinaDomain
@@ -8511,6 +8520,7 @@ HOST-SUFFIX,nvsip.com,ChinaDomain
 HOST-SUFFIX,nxtianshangb.com,ChinaDomain
 HOST-SUFFIX,nzbdw.com,ChinaDomain
 HOST-SUFFIX,nzsiteres.com,ChinaDomain
+HOST-SUFFIX,nzwgs.com,ChinaDomain
 HOST-SUFFIX,o014148q7p.com,ChinaDomain
 HOST-SUFFIX,o2cam.cn,ChinaDomain
 HOST-SUFFIX,o2ting.com,ChinaDomain
@@ -9119,6 +9129,8 @@ HOST-SUFFIX,qhimgs1.com,ChinaDomain
 HOST-SUFFIX,qhimgs2.com,ChinaDomain
 HOST-SUFFIX,qhimgs3.com,ChinaDomain
 HOST-SUFFIX,qhimgs4.com,ChinaDomain
+HOST-SUFFIX,qhimgs5.com,ChinaDomain
+HOST-SUFFIX,qhimgs6.com,ChinaDomain
 HOST-SUFFIX,qhmsg.cn,ChinaDomain
 HOST-SUFFIX,qhmsg.com,ChinaDomain
 HOST-SUFFIX,qhres.com,ChinaDomain
@@ -10328,6 +10340,7 @@ HOST-SUFFIX,starbaby.cc,ChinaDomain
 HOST-SUFFIX,starbaby.com,ChinaDomain
 HOST-SUFFIX,stargame.com,ChinaDomain
 HOST-SUFFIX,starlakelab.com,ChinaDomain
+HOST-SUFFIX,starrails.com,ChinaDomain
 HOST-SUFFIX,starschina.cn,ChinaDomain
 HOST-SUFFIX,starschina.com,ChinaDomain
 HOST-SUFFIX,starschina.com.cn,ChinaDomain
@@ -12011,6 +12024,7 @@ HOST-SUFFIX,use-tencentclb.cloud,ChinaDomain
 HOST-SUFFIX,use-tencentclb.com,ChinaDomain
 HOST-SUFFIX,use-tencentclb.net,ChinaDomain
 HOST-SUFFIX,use-tencentclb.work,ChinaDomain
+HOST-SUFFIX,useso.com,ChinaDomain
 HOST-SUFFIX,uslk.net,ChinaDomain
 HOST-SUFFIX,ustalk.cn,ChinaDomain
 HOST-SUFFIX,ustalk.com,ChinaDomain
@@ -13043,6 +13057,7 @@ HOST-SUFFIX,xiaokaxiu.com,ChinaDomain
 HOST-SUFFIX,xiaoluerhuo.com,ChinaDomain
 HOST-SUFFIX,xiaoluhaohuo.com,ChinaDomain
 HOST-SUFFIX,xiaoluyouxuan.com,ChinaDomain
+HOST-SUFFIX,xiaoluzhidian.com,ChinaDomain
 HOST-SUFFIX,xiaoma.io,ChinaDomain
 HOST-SUFFIX,xiaomengquan.cn,ChinaDomain
 HOST-SUFFIX,xiaomi.cn,ChinaDomain

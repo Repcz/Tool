@@ -1,5 +1,5 @@
 # 规则名称: CDN
-# 规则统计: 4783
+# 规则统计: 4784
 
 domain_set:
   - 0x0.st
@@ -635,6 +635,7 @@ domain_set:
   - cdn.cmcmarkets.com
   - cdn.cms-twdigitalassets.com
   - cdn.cnn.com
+  - cdn.cnstrc.com
   - cdn.cnx-software.com
   - cdn.codeblackbelt.com
   - cdn.comparitech.com
