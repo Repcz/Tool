@@ -1,0 +1,169 @@
+{
+    "log": {
+        "level": "info",
+        "output": "/var/log/sing-box.log",
+        "timestamp": true
+    },
+
+    "certificate_providers": [
+        {
+            "type": "acme",
+            "tag": "ip_cert",
+            "domain": [
+                "your_server_ip"
+            ],
+            "email": "admin@example.com",
+            "data_directory": "/var/lib/sing-box/acme",
+            "key_type": "ed25519"
+        }
+    ],
+
+    "dns": {
+        "servers": [
+            {"tag": "cloudflare","type": "udp","server": "1.1.1.1"},
+            {"tag": "google","type": "udp","server": "8.8.8.8"}
+        ],
+        "rules": [
+            {"action": "evaluate","server": "cloudflare","tag": "cf"},
+            {"action": "evaluate","server": "google","tag": "gg"},
+            {"match_response": "cf","response_rcode": "NOERROR","action": "respond","race": true},
+            {"match_response": "gg","response_rcode": "NOERROR","action": "respond","race": true}
+        ],
+        "strategy": "prefer_ipv4",
+        "optimistic": true,
+        "final": "cloudflare"
+    },
+
+    "experimental": {
+        "cache_file": {
+            "enabled": true,
+            "path": "/var/lib/sing-box/cache.db",
+            "store_dns": true
+        }
+    },
+
+    "inbounds": [
+        {
+            "type": "anytls",
+            "tag": "anytls-in",
+            "listen": "::",
+            "listen_port": 50443,
+            "tcp_fast_open": true,
+            "tcp_multi_path": true,
+            "users": [
+                {
+                    "name": "singbox",
+                    "password": ""
+                }
+            ],
+            "tls": {
+                "enabled": true,
+                "server_name": "your_server_ip",
+                "certificate_provider": "ip_cert"
+            }
+        },
+        {
+            "type": "hysteria2",
+            "tag": "hy2-in",
+            "listen": "::",
+            "listen_port": 51443,
+            "users": [
+                {
+                    "name": "singbox",
+                    "password": ""
+                }
+            ],
+            "up_mbps": 200,
+            "down_mbps": 200,
+            "ignore_client_bandwidth": false,
+            "tls": {
+                "enabled": true,
+                "server_name": "your_server_ip",
+                "certificate_provider": "ip_cert"
+            },
+            "masquerade": {
+                "type": "string",
+                "status_code": 200,
+                "headers": { "Content-Type": ["text/html"] },
+                "content": "<!DOCTYPE html><html><head><title>Welcome</title></head><body><h1>It works!</h1></body></html>"
+            }
+        },
+        {
+            "type": "snell",
+            "tag": "snell-in",
+            "listen": "::",
+            "listen_port": 52443,
+            "tcp_fast_open": true,
+            "tcp_multi_path": true,
+            "version": 6,
+            "psk": "",
+            "mode": "default"
+        }
+    ],
+
+    "endpoints": [
+        {
+            "type": "masque-server",
+            "tag": "masque-in",
+            "listen": "::",
+            "listen_port": 53443,
+            "tcp_fast_open": true,
+            "idle_timeout": "5m",
+            "keep_alive_period": "30s",
+            "address": [
+                "172.19.0.1/30",
+                "fdfe:dcba:9877::1/126"
+            ],
+            "mtu": 1280,
+            "system": false,
+            "udp_timeout": "5m",
+            "users": [
+                {
+                    "username": "singbox",
+                    "password": ""
+                }
+            ],
+            "tls": {
+                "enabled": true,
+                "server_name": "your_server_ip",
+                "certificate_provider": "ip_cert"
+            }
+        }
+    ],
+
+    "route": {
+        "rules": [
+            {
+                "inbound": [
+                    "anytls-in","hy2-in","snell-in","masque-in"
+                ],
+                "action": "sniff"
+            },
+            {
+                "inbound": [
+                    "anytls-in","hy2-in","snell-in"
+                ],
+                "action": "route-options",
+                "udp_disable_domain_unmapping": true
+            }
+        ],
+        "final": "direct",
+        "default_domain_resolver": {
+            "server": "cloudflare"
+        }
+    },
+
+    "outbounds": [
+        {
+            "type": "direct",
+            "tag": "direct"
+        }
+    ],
+
+    "ntp": {
+        "enabled": true,
+        "server": "time.apple.com",
+        "server_port": 123,
+        "interval": "30m"
+    }
+}
