@@ -1,7 +1,7 @@
 name: HTTPDNS拦截器
 description: 此插件是所有去广告插件的依赖，拦截常见的HTTPDNS服务，以确保这些请求都能够在Loon的DNS框架下工作。
 open_url: ''
-author: 可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md], VirgilClyne[https://github.com/VirgilClyne]
+author: 可莉🅥[http://10.0.0.5:3100/isous/ProxyResource/src/branch/main/README.md], VirgilClyne[https://github.com/VirgilClyne]
 homepage: https://hub.kelee.one
 icon: https://raw.githubusercontent.com/luestr/IconResource/main/Other_icon/120px/HTTPDNS.png
 rules:

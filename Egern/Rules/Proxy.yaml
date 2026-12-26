@@ -1,10 +1,24 @@
 # 规则名称: Proxy
-# 规则统计: 20125
+# 规则统计: 20182
 
 no_resolve: true
 domain_set:
+  - aicode.clients.google.com
+  - aicode.clients6.google.com
+  - aicode.googleapis.com
+  - aida.googleapis.com
+  - aisandbox-pa.googleapis.com
+  - alkalicore-pa.clients.google.com
+  - alkalicore-pa.clients6.google.com
+  - alkalimakersuite-pa.clients.google.com
+  - alkalimakersuite-pa.clients6.google.com
+  - alkalimakersuiteapplets.pa.clients.google.com
+  - alkalimakersuiteapplets.pa.clients6.google.com
   - amp.akamaized.net
   - android.googlesource.com
+  - antigravity-pa.googleapis.com
+  - antigravity.googleapis.com
+  - antigravity.static.usercontent.goog
   - api.avax.network
   - api.sprig.com
   - api2.amplitude.com
@@ -13,6 +27,9 @@ domain_set:
   - appleworldwidedeveloper.hb-api.omtrdc.net
   - appleworldwidedeveloper.sc.omtrdc.net
   - apps5.oingo.com
+  - appsgenaiserver-pa.clients.google.com
+  - appsgenaiserver-pa.clients6.google.com
+  - appsgenaiserver-pa.googleapis.com
   - avail.googleflights.net
   - az764295.vo.msecnd.net
   - bingsettingssearch.trafficmanager.net
@@ -32,6 +49,8 @@ domain_set:
   - cdn2.apple-mapkit.com
   - cdn3.apple-mapkit.com
   - cdn4.apple-mapkit.com
+  - cloudaicompanion.googleapis.com
+  - cloudcode-pa.googleapis.com
   - community.oneplus.com
   - copilotprodattachments.blob.core.windows.net
   - crashlyticsreports-pa.googleapis.com
@@ -47,6 +66,7 @@ domain_set:
   - d2wy8f7a9ursnm.cloudfront.net
   - d36jcksde1wxzq.cloudfront.net
   - d3c7rimkq79yfu.cloudfront.net
+  - daily-cloudcode-pa.googleapis.com
   - dartsearch-cn.net
   - dc.services.visualstudio.com
   - default.exp-tas.com
@@ -75,6 +95,10 @@ domain_set:
   - firebaselogging.googleapis.com
   - firebaseperusertopics-pa.googleapis.com
   - firebaseremoteconfig.googleapis.com
+  - geller-pa.googleapis.com
+  - geminiweb-pa.clients.google.com
+  - geminiweb-pa.clients6.google.com
+  - generativelanguage.googleapis.com
   - github-api.arkoselabs.com
   - github-production-release-asset-2e65be.s3.amazonaws.com
   - github-production-repository-file-5c1aeb.s3.amazonaws.com
@@ -100,6 +124,7 @@ domain_set:
   - ip-scan.adspower.net
   - l-0005.dc-msedge.net
   - l-0005.l-msedge.net
+  - labstailwind.pa.googleapis.com
   - last.us11.list-manage.com
   - lastfm-img2.akamaized.net
   - licdn.cn.cdn20.com
@@ -110,9 +135,12 @@ domain_set:
   - nix-community.github.io
   - notary-submissions-prod.s3-accelerate.amazonaws.com
   - notary-submissions-prod.s3.us-west-2.amazonaws.com
+  - notebooklm-pa.googleapis.com
+  - notebooklm.googleapis.com
   - p-events-delivery.akamaized.net
   - packages.microsoft.com
   - poshtestgallery.cloudapp.net
+  - proactivebackend-pa.googleapis.com
   - prod.service.minerva.devices.a2z.com
   - production-copilot-host-westus.webpubsub.azure.com
   - productionresultssa0.blob.core.windows.net
@@ -143,6 +171,7 @@ domain_set:
   - report.ap.yandex-net.ru
   - rhr7kgmtrq1v.cloudfront.net
   - rink.hockeyapp.net
+  - robinfrontend-pa.googleapis.com
   - rt.services.visualstudio.com
   - sessions.bugsnag.com
   - static.siege-amazon.com
@@ -156,6 +185,8 @@ domain_set:
   - vscode.download.prss.microsoft.com
   - vscode.search.windows.net
   - vsmarketplacebadge.apphb.com
+  - webchannel-alkalimakersuite-pa.clients.google.com
+  - webchannel-alkalimakersuite-pa.clients6.google.com
   - wego.here.com
   - widgets.stripst.com
   - www.destinationurl.com
@@ -964,6 +995,8 @@ domain_suffix_set:
   - ai-sdk.dev
   - ai-wen.net
   - ai.com
+  - ai.dev
+  - ai.google.dev
   - ai.studio
   - aiaa.org
   - aibaobei.me
@@ -993,6 +1026,7 @@ domain_suffix_set:
   - aisex.com
   - aishegw.com
   - aiss.anws.gov.tw
+  - aistudio.google.com
   - ait.org.tw
   - aiv-cdn.net
   - aiv-delivery.net
@@ -1516,6 +1550,9 @@ domain_suffix_set:
   - anthonycalzadilla.com
   - anti1984.com
   - antichristendom.com
+  - antigravity-unleash.goog
+  - antigravity.google
+  - antigravity.google.com
   - antiwave.net
   - antixforum.com
   - antixlinux.com
@@ -2020,6 +2057,7 @@ domain_suffix_set:
   - banorte.com
   - baraero.com
   - baramangaonline.com
+  - bard.google.com
   - barefootnetworks.com
   - barelist.com
   - barenakedislam.com
@@ -4496,6 +4534,7 @@ domain_suffix_set:
   - deepfreeze.tech
   - deepl.com
   - deepmind.com
+  - deepmind.google
   - deezer.com
   - definebabe.com
   - definefetish.com
@@ -6474,6 +6513,8 @@ domain_suffix_set:
   - flnet.org
   - flog.tw
   - flow.dev
+  - flow.google
+  - flow.google.com
   - flow.org
   - flowtype.org
   - fls-na.amazon.com
@@ -7030,8 +7071,12 @@ domain_suffix_set:
   - gemfire.net
   - gemfury.com
   - gemini.com
+  - gemini.google
+  - gemini.google.com
+  - gemini.gstatic.com
   - gemma.ai
   - generated.photos
+  - generativeai.google
   - geni.us
   - genitourinaryexam.com
   - genius.com
@@ -9845,6 +9890,8 @@ domain_suffix_set:
   - juhuaren.com
   - juicytwink.com
   - jukujo-club.com
+  - jules.google
+  - jules.google.com
   - julesjordan.com
   - juliamiles.com
   - juliamovies.com
@@ -10196,6 +10243,8 @@ domain_suffix_set:
   - la-forum.org
   - la-mama.ru
   - labiennale.org
+  - labs.google
+  - labs.google.com
   - laby.net
   - labyrinth2.com
   - lacomics.org
@@ -10723,6 +10772,7 @@ domain_suffix_set:
   - makebettercode.com
   - makeitopen.com
   - makemymood.com
+  - makersuite.google.com
   - makerworld.com
   - makesenseofdata.com
   - makkahnewspaper.com
@@ -12277,6 +12327,10 @@ domain_suffix_set:
   - norsk.mobi
   - notdot.net
   - note.com
+  - notebook.google
+  - notebook.google.com
+  - notebooklm.google
+  - notebooklm.google.com
   - notepad-plus-plus.org
   - notify.io
   - notion-static.com
@@ -12672,6 +12726,8 @@ domain_suffix_set:
   - ootbstudio.co.kr
   - ooyala.com
   - op7979.com
+  - opal.google
+  - opal.google.com
   - open-suse.ru
   - openai.com
   - openai.com.cdn.cloudflare.net
@@ -15788,6 +15844,7 @@ domain_suffix_set:
   - stileproject.com
   - stimorolsex.com
   - stin31.ru
+  - stitch.withgoogle.com
   - stlouisbmw.net
   - sto.cc
   - stockagainstphotography.com

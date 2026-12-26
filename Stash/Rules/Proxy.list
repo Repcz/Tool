@@ -1,8 +1,22 @@
 # 规则名称: Proxy
-# 规则统计: 20138
+# 规则统计: 20195
 
+DOMAIN,aicode.clients.google.com
+DOMAIN,aicode.clients6.google.com
+DOMAIN,aicode.googleapis.com
+DOMAIN,aida.googleapis.com
+DOMAIN,aisandbox-pa.googleapis.com
+DOMAIN,alkalicore-pa.clients.google.com
+DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN,alkalimakersuite-pa.clients.google.com
+DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
 DOMAIN,amp.akamaized.net
 DOMAIN,android.googlesource.com
+DOMAIN,antigravity-pa.googleapis.com
+DOMAIN,antigravity.googleapis.com
+DOMAIN,antigravity.static.usercontent.goog
 DOMAIN,api.avax.network
 DOMAIN,api.sprig.com
 DOMAIN,api2.amplitude.com
@@ -11,6 +25,9 @@ DOMAIN,app-measurement-cn.com
 DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net
 DOMAIN,appleworldwidedeveloper.sc.omtrdc.net
 DOMAIN,apps5.oingo.com
+DOMAIN,appsgenaiserver-pa.clients.google.com
+DOMAIN,appsgenaiserver-pa.clients6.google.com
+DOMAIN,appsgenaiserver-pa.googleapis.com
 DOMAIN,avail.googleflights.net
 DOMAIN,az764295.vo.msecnd.net
 DOMAIN,bingsettingssearch.trafficmanager.net
@@ -30,6 +47,8 @@ DOMAIN,cdn1.apple-mapkit.com
 DOMAIN,cdn2.apple-mapkit.com
 DOMAIN,cdn3.apple-mapkit.com
 DOMAIN,cdn4.apple-mapkit.com
+DOMAIN,cloudaicompanion.googleapis.com
+DOMAIN,cloudcode-pa.googleapis.com
 DOMAIN,community.oneplus.com
 DOMAIN,copilotprodattachments.blob.core.windows.net
 DOMAIN,crashlyticsreports-pa.googleapis.com
@@ -45,6 +64,7 @@ DOMAIN,d29vzk4ow07wi7.cloudfront.net
 DOMAIN,d2wy8f7a9ursnm.cloudfront.net
 DOMAIN,d36jcksde1wxzq.cloudfront.net
 DOMAIN,d3c7rimkq79yfu.cloudfront.net
+DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN,dartsearch-cn.net
 DOMAIN,dc.services.visualstudio.com
 DOMAIN,default.exp-tas.com
@@ -73,6 +93,10 @@ DOMAIN,firebaselogging-pa.googleapis.com
 DOMAIN,firebaselogging.googleapis.com
 DOMAIN,firebaseperusertopics-pa.googleapis.com
 DOMAIN,firebaseremoteconfig.googleapis.com
+DOMAIN,geller-pa.googleapis.com
+DOMAIN,geminiweb-pa.clients.google.com
+DOMAIN,geminiweb-pa.clients6.google.com
+DOMAIN,generativelanguage.googleapis.com
 DOMAIN,github-api.arkoselabs.com
 DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com
 DOMAIN,github-production-repository-file-5c1aeb.s3.amazonaws.com
@@ -98,6 +122,7 @@ DOMAIN,images-na.ssl-images-amazon.com
 DOMAIN,ip-scan.adspower.net
 DOMAIN,l-0005.dc-msedge.net
 DOMAIN,l-0005.l-msedge.net
+DOMAIN,labstailwind.pa.googleapis.com
 DOMAIN,last.us11.list-manage.com
 DOMAIN,lastfm-img2.akamaized.net
 DOMAIN,licdn.cn.cdn20.com
@@ -108,9 +133,12 @@ DOMAIN,news.ycombinator.com
 DOMAIN,nix-community.github.io
 DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com
 DOMAIN,notary-submissions-prod.s3.us-west-2.amazonaws.com
+DOMAIN,notebooklm-pa.googleapis.com
+DOMAIN,notebooklm.googleapis.com
 DOMAIN,p-events-delivery.akamaized.net
 DOMAIN,packages.microsoft.com
 DOMAIN,poshtestgallery.cloudapp.net
+DOMAIN,proactivebackend-pa.googleapis.com
 DOMAIN,prod.service.minerva.devices.a2z.com
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com
 DOMAIN,productionresultssa0.blob.core.windows.net
@@ -141,6 +169,7 @@ DOMAIN,recaptcha-cn.net
 DOMAIN,report.ap.yandex-net.ru
 DOMAIN,rhr7kgmtrq1v.cloudfront.net
 DOMAIN,rink.hockeyapp.net
+DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN,rt.services.visualstudio.com
 DOMAIN,sessions.bugsnag.com
 DOMAIN,static.siege-amazon.com
@@ -154,6 +183,8 @@ DOMAIN,vscode.blob.core.windows.net
 DOMAIN,vscode.download.prss.microsoft.com
 DOMAIN,vscode.search.windows.net
 DOMAIN,vsmarketplacebadge.apphb.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN,wego.here.com
 DOMAIN,widgets.stripst.com
 DOMAIN,www.destinationurl.com
@@ -946,6 +977,8 @@ DOMAIN-SUFFIX,ai-kan.net
 DOMAIN-SUFFIX,ai-sdk.dev
 DOMAIN-SUFFIX,ai-wen.net
 DOMAIN-SUFFIX,ai.com
+DOMAIN-SUFFIX,ai.dev
+DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,aiaa.org
 DOMAIN-SUFFIX,aibaobei.me
@@ -975,6 +1008,7 @@ DOMAIN-SUFFIX,airwatchqa.com
 DOMAIN-SUFFIX,aisex.com
 DOMAIN-SUFFIX,aishegw.com
 DOMAIN-SUFFIX,aiss.anws.gov.tw
+DOMAIN-SUFFIX,aistudio.google.com
 DOMAIN-SUFFIX,ait.org.tw
 DOMAIN-SUFFIX,aiv-cdn.net
 DOMAIN-SUFFIX,aiv-delivery.net
@@ -1498,6 +1532,9 @@ DOMAIN-SUFFIX,antenna.co.kr
 DOMAIN-SUFFIX,anthonycalzadilla.com
 DOMAIN-SUFFIX,anti1984.com
 DOMAIN-SUFFIX,antichristendom.com
+DOMAIN-SUFFIX,antigravity-unleash.goog
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.google.com
 DOMAIN-SUFFIX,antiwave.net
 DOMAIN-SUFFIX,antixforum.com
 DOMAIN-SUFFIX,antixlinux.com
@@ -2002,6 +2039,7 @@ DOMAIN-SUFFIX,bannednews.org
 DOMAIN-SUFFIX,banorte.com
 DOMAIN-SUFFIX,baraero.com
 DOMAIN-SUFFIX,baramangaonline.com
+DOMAIN-SUFFIX,bard.google.com
 DOMAIN-SUFFIX,barefootnetworks.com
 DOMAIN-SUFFIX,barelist.com
 DOMAIN-SUFFIX,barenakedislam.com
@@ -4478,6 +4516,7 @@ DOMAIN-SUFFIX,deepfreeze.net
 DOMAIN-SUFFIX,deepfreeze.tech
 DOMAIN-SUFFIX,deepl.com
 DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,deezer.com
 DOMAIN-SUFFIX,definebabe.com
 DOMAIN-SUFFIX,definefetish.com
@@ -6456,6 +6495,8 @@ DOMAIN-SUFFIX,fljmh1.com
 DOMAIN-SUFFIX,flnet.org
 DOMAIN-SUFFIX,flog.tw
 DOMAIN-SUFFIX,flow.dev
+DOMAIN-SUFFIX,flow.google
+DOMAIN-SUFFIX,flow.google.com
 DOMAIN-SUFFIX,flow.org
 DOMAIN-SUFFIX,flowtype.org
 DOMAIN-SUFFIX,fls-na.amazon.com
@@ -7012,8 +7053,12 @@ DOMAIN-SUFFIX,gelbooru.wjcodes.com
 DOMAIN-SUFFIX,gemfire.net
 DOMAIN-SUFFIX,gemfury.com
 DOMAIN-SUFFIX,gemini.com
+DOMAIN-SUFFIX,gemini.google
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,gemini.gstatic.com
 DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,generated.photos
+DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,geni.us
 DOMAIN-SUFFIX,genitourinaryexam.com
 DOMAIN-SUFFIX,genius.com
@@ -9827,6 +9872,8 @@ DOMAIN-SUFFIX,juggsjoy.com
 DOMAIN-SUFFIX,juhuaren.com
 DOMAIN-SUFFIX,juicytwink.com
 DOMAIN-SUFFIX,jukujo-club.com
+DOMAIN-SUFFIX,jules.google
+DOMAIN-SUFFIX,jules.google.com
 DOMAIN-SUFFIX,julesjordan.com
 DOMAIN-SUFFIX,juliamiles.com
 DOMAIN-SUFFIX,juliamovies.com
@@ -10178,6 +10225,8 @@ DOMAIN-SUFFIX,l-0005.l-msedge.net
 DOMAIN-SUFFIX,la-forum.org
 DOMAIN-SUFFIX,la-mama.ru
 DOMAIN-SUFFIX,labiennale.org
+DOMAIN-SUFFIX,labs.google
+DOMAIN-SUFFIX,labs.google.com
 DOMAIN-SUFFIX,laby.net
 DOMAIN-SUFFIX,labyrinth2.com
 DOMAIN-SUFFIX,lacomics.org
@@ -10705,6 +10754,7 @@ DOMAIN-SUFFIX,majsoul.union-game.com
 DOMAIN-SUFFIX,makebettercode.com
 DOMAIN-SUFFIX,makeitopen.com
 DOMAIN-SUFFIX,makemymood.com
+DOMAIN-SUFFIX,makersuite.google.com
 DOMAIN-SUFFIX,makerworld.com
 DOMAIN-SUFFIX,makesenseofdata.com
 DOMAIN-SUFFIX,makkahnewspaper.com
@@ -12259,6 +12309,10 @@ DOMAIN-SUFFIX,nordvpn.com
 DOMAIN-SUFFIX,norsk.mobi
 DOMAIN-SUFFIX,notdot.net
 DOMAIN-SUFFIX,note.com
+DOMAIN-SUFFIX,notebook.google
+DOMAIN-SUFFIX,notebook.google.com
+DOMAIN-SUFFIX,notebooklm.google
+DOMAIN-SUFFIX,notebooklm.google.com
 DOMAIN-SUFFIX,notepad-plus-plus.org
 DOMAIN-SUFFIX,notify.io
 DOMAIN-SUFFIX,notion-static.com
@@ -12654,6 +12708,8 @@ DOMAIN-SUFFIX,oopsforum.com
 DOMAIN-SUFFIX,ootbstudio.co.kr
 DOMAIN-SUFFIX,ooyala.com
 DOMAIN-SUFFIX,op7979.com
+DOMAIN-SUFFIX,opal.google
+DOMAIN-SUFFIX,opal.google.com
 DOMAIN-SUFFIX,open-suse.ru
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
@@ -15770,6 +15826,7 @@ DOMAIN-SUFFIX,stickeraction.com
 DOMAIN-SUFFIX,stileproject.com
 DOMAIN-SUFFIX,stimorolsex.com
 DOMAIN-SUFFIX,stin31.ru
+DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,stlouisbmw.net
 DOMAIN-SUFFIX,sto.cc
 DOMAIN-SUFFIX,stockagainstphotography.com
