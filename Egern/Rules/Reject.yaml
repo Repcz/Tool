@@ -1,5 +1,5 @@
 # 规则名称: Reject
-# 规则统计: 7637
+# 规则统计: 7653
 
 no_resolve: true
 domain_set:
@@ -52,6 +52,7 @@ domain_set:
   - ad.life.360.cn
   - ad.maoyan.com
   - ad.mobile.youku.com
+  - ad.nbxskeji.com
   - ad.partner.gifshow.com
   - ad.period-calendar.com
   - ad.player.baidu.com
@@ -395,11 +396,13 @@ domain_set:
   - c.clarity.ms
   - c.etoolads.cn
   - c.evidon.com
+  - c.gdt.qq.com
   - c.gj.qq.com
   - c.kuaiduizuoye.com
   - c.sayhi.360.cn
   - c1wx.lianwangtech.com
   - c2.gdt.qq.com
+  - c3.gdt.qq.com
   - canvas-cdn.gdt.qq.com
   - catalog.fjwhcbsh.com
   - cbjs.baidu.com
@@ -864,6 +867,7 @@ domain_set:
   - recommend-drcn.hms.dbankcloud.cn
   - regist.fotoable.com
   - report.dxunion.cn
+  - report.shunchangzhixing.com
   - report.tencentmusic.com
   - report.tv.kohesport.qq.com
   - res.hubcloud.com.cn
@@ -909,6 +913,7 @@ domain_set:
   - scs.openspeech.cn
   - sdapprecv.app.cntvwb.cn
   - sdk-ab-config.qquanquan.com
+  - sdk-adx.shanghailingye.cn
   - sdk-cache.video.ptqy.gitv.tv
   - sdk-track.66mobi.com
   - sdk.1rtb.net
@@ -933,6 +938,7 @@ domain_set:
   - sdkconfig.ad.xiaomi.com
   - sdkconfig.play.aiseet.atianqi.com
   - sdkconfig.video.qq.com
+  - sdkg.fancyapi.com
   - sdklog.zhangyuyidong.cn
   - sdkoptedge.chinanetcenter.com
   - sdkreport.e.qq.com
@@ -950,6 +956,7 @@ domain_set:
   - service.vmos.cn
   - sf16-static.i18n-pglstatp.com
   - sf3-fe-tos.pglstatp-toutiao.com
+  - sf6-fe-tos.pglstatp-toutiao.com
   - shihuo-new.log.shihuocdn.cn
   - shihuo.log.shihuocdn.cn
   - shouji.sogou.com
@@ -973,6 +980,7 @@ domain_set:
   - stat.y.qq.com
   - static-s.iqiyi.com
   - static.ads-twitter.com
+  - static.fancyapi.com
   - statichf.shihuocdn.cn
   - statics.woozooo.com
   - stats.wp.com
@@ -1015,6 +1023,7 @@ domain_set:
   - tj.video.qq.com
   - tk.anythinktech.com
   - tk.statisticslinks.com
+  - tm.sigmob.cn
   - tmead.y.qq.com
   - tmeadcomm.y.qq.com
   - tmfmazu-wangka.m.qq.com
@@ -1060,6 +1069,7 @@ domain_set:
   - tracking.miui.com
   - tracking.rus.miui.com
   - tracklog.58.com
+  - tstatic.66mobi.com
   - tuiguang.meitu.com
   - tunion-api.m.taobao.com
   - tvapp.hpplay.cn
@@ -1077,6 +1087,7 @@ domain_set:
   - uedas.qidian.com
   - uhabo.com
   - ulog-sdk.gifshow.com
+  - ulog-sdk.ksapisrv.com
   - ulogjs.gifshow.com
   - ulogs.umeng.com
   - ulogs.umengcloud.com
@@ -1085,6 +1096,7 @@ domain_set:
   - umini.shujupie.com
   - union-mlog.bigda.com
   - union-record.oss-cn-zhangjiakou.aliyuncs.com
+  - union.eff.qq.com
   - union.macoms.la
   - unityads.unity3d.com
   - upc.zztfly.com
@@ -1100,6 +1112,7 @@ domain_set:
   - v.110route.cn
   - v.adintl.cn
   - v.adx.hubcloud.com.cn
+  - v.gdt.qq.com
   - v1-ad.video.yximgs.com
   - v1.log.moji.com
   - v2-ad.video.yximgs.com
@@ -1109,6 +1122,7 @@ domain_set:
   - v2mi.gdt.qq.com
   - v3-ad.video.yximgs.com
   - v3.gdt.qq.com
+  - v3mi.gdt.qq.com
   - vcardsdkservice.vivo.com.cn
   - vd6.l.qq.com
   - vdapprecv.app.cntvwb.cn
@@ -3560,6 +3574,7 @@ domain_suffix_set:
   - fagmiethe.com
   - falsehood67.top
   - fan-yong.com
+  - fancyapi.com
   - fanyi100.com.cn
   - faoda4xd2.com
   - farm-cn.plista.com
@@ -5442,6 +5457,7 @@ domain_suffix_set:
   - pfk94y5ke.com
   - pg-ad-b1.nosdn.127.net
   - pgiguiqult.com
+  - pglstatp-toutiao.com
   - phampheane.com
   - phbyrmvjn.icu
   - phikondzio.com

@@ -1,5 +1,5 @@
 # 规则名称: CDN
-# 规则统计: 4784
+# 规则统计: 4791
 
 domain_set:
   - 0x0.st
@@ -166,6 +166,7 @@ domain_set:
   - assets.cmcmarkets.com
   - assets.codeguru.com
   - assets.codepen.io
+  - assets.coderabbit.ai
   - assets.coinbase.com
   - assets.coingecko.com
   - assets.context.ly
@@ -770,6 +771,7 @@ domain_set:
   - cdn.jetboost.io
   - cdn.jetphotos.com
   - cdn.jitbit.com
+  - cdn.jjdsn.site
   - cdn.joincommunity.xyz
   - cdn.joinhoney.com
   - cdn.jolipage.co
@@ -1863,6 +1865,7 @@ domain_set:
   - img.freepik.com
   - img.fzf404.art
   - img.gs
+  - img.gurenla.com
   - img.hellofresh.com
   - img.helpnetsecurity.com
   - img.hentaihaven.xxx
@@ -2173,6 +2176,7 @@ domain_set:
   - media.inhumanity.com
   - media.invisioncic.com
   - media.istockphoto.com
+  - media.jewelfeed.com
   - media.karousell.com
   - media.kit.com
   - media.lantern.io
@@ -3464,6 +3468,7 @@ domain_set:
   - www.pngmart.com
   - www.tbstat.com
   - www.typescriptlang.org
+  - wwwfile.realtek.com
   - wwwimages2.adobe.com
   - ximage.c-spanvideo.org
   - xpaywalletcdn.azureedge.net
@@ -3598,6 +3603,7 @@ domain_suffix_set:
   - betterstackcdn.com
   - bftuvip.com
   - bfzypic.com
+  - bgbstatic.com
   - bgstatic.com
   - biccam.com
   - bigcdn.cc
@@ -3826,6 +3832,7 @@ domain_suffix_set:
   - edgestorewebcdn.azureedge.net
   - eggjs.org
   - ehgt.org
+  - elfsightcdn.com
   - els-cdn.com
   - embedgram.com
   - emotivecdn.io

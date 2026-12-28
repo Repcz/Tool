@@ -5,7 +5,7 @@ https://t.me/ibilibili
 let body = $response.body || "";
 
 const oldChunk = "https://pfile.pddpic.com/mdkd/mdkd/_next/static/chunks/9410-b8806e870a26db7d.js";
-const newChunk = "https://kelee.one/Resource/JavaScript/PinDuoDuo/9410-b8806e870a26db7d.js";
+const newChunk = "http://10.0.0.5:3100/isous/ProxyResource/raw/branch/main/Resource/JavaScript/PinDuoDuo/9410-b8806e870a26db7d.js";
 
 function replaceAllText(text, from, to) {
   let pos = text.indexOf(from);

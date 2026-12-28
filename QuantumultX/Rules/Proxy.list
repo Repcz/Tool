@@ -1,8 +1,22 @@
 # 规则名称: Proxy
-# 规则统计: 20118
+# 规则统计: 20175
 
+HOST,aicode.clients.google.com,Proxy
+HOST,aicode.clients6.google.com,Proxy
+HOST,aicode.googleapis.com,Proxy
+HOST,aida.googleapis.com,Proxy
+HOST,aisandbox-pa.googleapis.com,Proxy
+HOST,alkalicore-pa.clients.google.com,Proxy
+HOST,alkalicore-pa.clients6.google.com,Proxy
+HOST,alkalimakersuite-pa.clients.google.com,Proxy
+HOST,alkalimakersuite-pa.clients6.google.com,Proxy
+HOST,alkalimakersuiteapplets.pa.clients.google.com,Proxy
+HOST,alkalimakersuiteapplets.pa.clients6.google.com,Proxy
 HOST,amp.akamaized.net,Proxy
 HOST,android.googlesource.com,Proxy
+HOST,antigravity-pa.googleapis.com,Proxy
+HOST,antigravity.googleapis.com,Proxy
+HOST,antigravity.static.usercontent.goog,Proxy
 HOST,api.avax.network,Proxy
 HOST,api.sprig.com,Proxy
 HOST,api2.amplitude.com,Proxy
@@ -11,6 +25,9 @@ HOST,app-measurement-cn.com,Proxy
 HOST,appleworldwidedeveloper.hb-api.omtrdc.net,Proxy
 HOST,appleworldwidedeveloper.sc.omtrdc.net,Proxy
 HOST,apps5.oingo.com,Proxy
+HOST,appsgenaiserver-pa.clients.google.com,Proxy
+HOST,appsgenaiserver-pa.clients6.google.com,Proxy
+HOST,appsgenaiserver-pa.googleapis.com,Proxy
 HOST,avail.googleflights.net,Proxy
 HOST,az764295.vo.msecnd.net,Proxy
 HOST,bingsettingssearch.trafficmanager.net,Proxy
@@ -30,6 +47,8 @@ HOST,cdn1.apple-mapkit.com,Proxy
 HOST,cdn2.apple-mapkit.com,Proxy
 HOST,cdn3.apple-mapkit.com,Proxy
 HOST,cdn4.apple-mapkit.com,Proxy
+HOST,cloudaicompanion.googleapis.com,Proxy
+HOST,cloudcode-pa.googleapis.com,Proxy
 HOST,community.oneplus.com,Proxy
 HOST,copilotprodattachments.blob.core.windows.net,Proxy
 HOST,crashlyticsreports-pa.googleapis.com,Proxy
@@ -45,6 +64,7 @@ HOST,d29vzk4ow07wi7.cloudfront.net,Proxy
 HOST,d2wy8f7a9ursnm.cloudfront.net,Proxy
 HOST,d36jcksde1wxzq.cloudfront.net,Proxy
 HOST,d3c7rimkq79yfu.cloudfront.net,Proxy
+HOST,daily-cloudcode-pa.googleapis.com,Proxy
 HOST,dartsearch-cn.net,Proxy
 HOST,dc.services.visualstudio.com,Proxy
 HOST,default.exp-tas.com,Proxy
@@ -73,6 +93,10 @@ HOST,firebaselogging-pa.googleapis.com,Proxy
 HOST,firebaselogging.googleapis.com,Proxy
 HOST,firebaseperusertopics-pa.googleapis.com,Proxy
 HOST,firebaseremoteconfig.googleapis.com,Proxy
+HOST,geller-pa.googleapis.com,Proxy
+HOST,geminiweb-pa.clients.google.com,Proxy
+HOST,geminiweb-pa.clients6.google.com,Proxy
+HOST,generativelanguage.googleapis.com,Proxy
 HOST,github-api.arkoselabs.com,Proxy
 HOST,github-production-release-asset-2e65be.s3.amazonaws.com,Proxy
 HOST,github-production-repository-file-5c1aeb.s3.amazonaws.com,Proxy
@@ -98,6 +122,7 @@ HOST,images-na.ssl-images-amazon.com,Proxy
 HOST,ip-scan.adspower.net,Proxy
 HOST,l-0005.dc-msedge.net,Proxy
 HOST,l-0005.l-msedge.net,Proxy
+HOST,labstailwind.pa.googleapis.com,Proxy
 HOST,last.us11.list-manage.com,Proxy
 HOST,lastfm-img2.akamaized.net,Proxy
 HOST,licdn.cn.cdn20.com,Proxy
@@ -108,9 +133,12 @@ HOST,news.ycombinator.com,Proxy
 HOST,nix-community.github.io,Proxy
 HOST,notary-submissions-prod.s3-accelerate.amazonaws.com,Proxy
 HOST,notary-submissions-prod.s3.us-west-2.amazonaws.com,Proxy
+HOST,notebooklm-pa.googleapis.com,Proxy
+HOST,notebooklm.googleapis.com,Proxy
 HOST,p-events-delivery.akamaized.net,Proxy
 HOST,packages.microsoft.com,Proxy
 HOST,poshtestgallery.cloudapp.net,Proxy
+HOST,proactivebackend-pa.googleapis.com,Proxy
 HOST,prod.service.minerva.devices.a2z.com,Proxy
 HOST,production-copilot-host-westus.webpubsub.azure.com,Proxy
 HOST,productionresultssa0.blob.core.windows.net,Proxy
@@ -141,6 +169,7 @@ HOST,recaptcha-cn.net,Proxy
 HOST,report.ap.yandex-net.ru,Proxy
 HOST,rhr7kgmtrq1v.cloudfront.net,Proxy
 HOST,rink.hockeyapp.net,Proxy
+HOST,robinfrontend-pa.googleapis.com,Proxy
 HOST,rt.services.visualstudio.com,Proxy
 HOST,sessions.bugsnag.com,Proxy
 HOST,static.siege-amazon.com,Proxy
@@ -154,6 +183,8 @@ HOST,vscode.blob.core.windows.net,Proxy
 HOST,vscode.download.prss.microsoft.com,Proxy
 HOST,vscode.search.windows.net,Proxy
 HOST,vsmarketplacebadge.apphb.com,Proxy
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,Proxy
+HOST,webchannel-alkalimakersuite-pa.clients6.google.com,Proxy
 HOST,wego.here.com,Proxy
 HOST,widgets.stripst.com,Proxy
 HOST,www.destinationurl.com,Proxy
@@ -946,6 +977,8 @@ HOST-SUFFIX,ai-kan.net,Proxy
 HOST-SUFFIX,ai-sdk.dev,Proxy
 HOST-SUFFIX,ai-wen.net,Proxy
 HOST-SUFFIX,ai.com,Proxy
+HOST-SUFFIX,ai.dev,Proxy
+HOST-SUFFIX,ai.google.dev,Proxy
 HOST-SUFFIX,ai.studio,Proxy
 HOST-SUFFIX,aiaa.org,Proxy
 HOST-SUFFIX,aibaobei.me,Proxy
@@ -975,6 +1008,7 @@ HOST-SUFFIX,airwatchqa.com,Proxy
 HOST-SUFFIX,aisex.com,Proxy
 HOST-SUFFIX,aishegw.com,Proxy
 HOST-SUFFIX,aiss.anws.gov.tw,Proxy
+HOST-SUFFIX,aistudio.google.com,Proxy
 HOST-SUFFIX,ait.org.tw,Proxy
 HOST-SUFFIX,aiv-cdn.net,Proxy
 HOST-SUFFIX,aiv-delivery.net,Proxy
@@ -1498,6 +1532,9 @@ HOST-SUFFIX,antenna.co.kr,Proxy
 HOST-SUFFIX,anthonycalzadilla.com,Proxy
 HOST-SUFFIX,anti1984.com,Proxy
 HOST-SUFFIX,antichristendom.com,Proxy
+HOST-SUFFIX,antigravity-unleash.goog,Proxy
+HOST-SUFFIX,antigravity.google,Proxy
+HOST-SUFFIX,antigravity.google.com,Proxy
 HOST-SUFFIX,antiwave.net,Proxy
 HOST-SUFFIX,antixforum.com,Proxy
 HOST-SUFFIX,antixlinux.com,Proxy
@@ -2002,6 +2039,7 @@ HOST-SUFFIX,bannednews.org,Proxy
 HOST-SUFFIX,banorte.com,Proxy
 HOST-SUFFIX,baraero.com,Proxy
 HOST-SUFFIX,baramangaonline.com,Proxy
+HOST-SUFFIX,bard.google.com,Proxy
 HOST-SUFFIX,barefootnetworks.com,Proxy
 HOST-SUFFIX,barelist.com,Proxy
 HOST-SUFFIX,barenakedislam.com,Proxy
@@ -4478,6 +4516,7 @@ HOST-SUFFIX,deepfreeze.net,Proxy
 HOST-SUFFIX,deepfreeze.tech,Proxy
 HOST-SUFFIX,deepl.com,Proxy
 HOST-SUFFIX,deepmind.com,Proxy
+HOST-SUFFIX,deepmind.google,Proxy
 HOST-SUFFIX,deezer.com,Proxy
 HOST-SUFFIX,definebabe.com,Proxy
 HOST-SUFFIX,definefetish.com,Proxy
@@ -6456,6 +6495,8 @@ HOST-SUFFIX,fljmh1.com,Proxy
 HOST-SUFFIX,flnet.org,Proxy
 HOST-SUFFIX,flog.tw,Proxy
 HOST-SUFFIX,flow.dev,Proxy
+HOST-SUFFIX,flow.google,Proxy
+HOST-SUFFIX,flow.google.com,Proxy
 HOST-SUFFIX,flow.org,Proxy
 HOST-SUFFIX,flowtype.org,Proxy
 HOST-SUFFIX,fls-na.amazon.com,Proxy
@@ -7012,8 +7053,12 @@ HOST-SUFFIX,gelbooru.wjcodes.com,Proxy
 HOST-SUFFIX,gemfire.net,Proxy
 HOST-SUFFIX,gemfury.com,Proxy
 HOST-SUFFIX,gemini.com,Proxy
+HOST-SUFFIX,gemini.google,Proxy
+HOST-SUFFIX,gemini.google.com,Proxy
+HOST-SUFFIX,gemini.gstatic.com,Proxy
 HOST-SUFFIX,gemma.ai,Proxy
 HOST-SUFFIX,generated.photos,Proxy
+HOST-SUFFIX,generativeai.google,Proxy
 HOST-SUFFIX,geni.us,Proxy
 HOST-SUFFIX,genitourinaryexam.com,Proxy
 HOST-SUFFIX,genius.com,Proxy
@@ -9827,6 +9872,8 @@ HOST-SUFFIX,juggsjoy.com,Proxy
 HOST-SUFFIX,juhuaren.com,Proxy
 HOST-SUFFIX,juicytwink.com,Proxy
 HOST-SUFFIX,jukujo-club.com,Proxy
+HOST-SUFFIX,jules.google,Proxy
+HOST-SUFFIX,jules.google.com,Proxy
 HOST-SUFFIX,julesjordan.com,Proxy
 HOST-SUFFIX,juliamiles.com,Proxy
 HOST-SUFFIX,juliamovies.com,Proxy
@@ -10178,6 +10225,8 @@ HOST-SUFFIX,l-0005.l-msedge.net,Proxy
 HOST-SUFFIX,la-forum.org,Proxy
 HOST-SUFFIX,la-mama.ru,Proxy
 HOST-SUFFIX,labiennale.org,Proxy
+HOST-SUFFIX,labs.google,Proxy
+HOST-SUFFIX,labs.google.com,Proxy
 HOST-SUFFIX,laby.net,Proxy
 HOST-SUFFIX,labyrinth2.com,Proxy
 HOST-SUFFIX,lacomics.org,Proxy
@@ -10705,6 +10754,7 @@ HOST-SUFFIX,majsoul.union-game.com,Proxy
 HOST-SUFFIX,makebettercode.com,Proxy
 HOST-SUFFIX,makeitopen.com,Proxy
 HOST-SUFFIX,makemymood.com,Proxy
+HOST-SUFFIX,makersuite.google.com,Proxy
 HOST-SUFFIX,makerworld.com,Proxy
 HOST-SUFFIX,makesenseofdata.com,Proxy
 HOST-SUFFIX,makkahnewspaper.com,Proxy
@@ -12259,6 +12309,10 @@ HOST-SUFFIX,nordvpn.com,Proxy
 HOST-SUFFIX,norsk.mobi,Proxy
 HOST-SUFFIX,notdot.net,Proxy
 HOST-SUFFIX,note.com,Proxy
+HOST-SUFFIX,notebook.google,Proxy
+HOST-SUFFIX,notebook.google.com,Proxy
+HOST-SUFFIX,notebooklm.google,Proxy
+HOST-SUFFIX,notebooklm.google.com,Proxy
 HOST-SUFFIX,notepad-plus-plus.org,Proxy
 HOST-SUFFIX,notify.io,Proxy
 HOST-SUFFIX,notion-static.com,Proxy
@@ -12654,6 +12708,8 @@ HOST-SUFFIX,oopsforum.com,Proxy
 HOST-SUFFIX,ootbstudio.co.kr,Proxy
 HOST-SUFFIX,ooyala.com,Proxy
 HOST-SUFFIX,op7979.com,Proxy
+HOST-SUFFIX,opal.google,Proxy
+HOST-SUFFIX,opal.google.com,Proxy
 HOST-SUFFIX,open-suse.ru,Proxy
 HOST-SUFFIX,openai.com,Proxy
 HOST-SUFFIX,openai.com.cdn.cloudflare.net,Proxy
@@ -15770,6 +15826,7 @@ HOST-SUFFIX,stickeraction.com,Proxy
 HOST-SUFFIX,stileproject.com,Proxy
 HOST-SUFFIX,stimorolsex.com,Proxy
 HOST-SUFFIX,stin31.ru,Proxy
+HOST-SUFFIX,stitch.withgoogle.com,Proxy
 HOST-SUFFIX,stlouisbmw.net,Proxy
 HOST-SUFFIX,sto.cc,Proxy
 HOST-SUFFIX,stockagainstphotography.com,Proxy
