@@ -1,5 +1,5 @@
 # 规则名称: CDN
-# 规则统计: 4791
+# 规则统计: 4792
 
 domain_set:
   - 0x0.st
@@ -3384,6 +3384,7 @@ domain_set:
   - waitlisted.co
   - wall-ui-cdn.p.aws.economist.com
   - wandi-6402.kxcdn.com
+  - watch.tableplus.com
   - wcpstatic.microsoft.com
   - wctour-images.worldchess.com
   - weather.istatmenus.app

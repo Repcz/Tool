@@ -1,5 +1,5 @@
 # 规则名称: Reject
-# 规则统计: 7671
+# 规则统计: 7682
 
 HOST,1500020991.vodplayer.wxamedia.com,Reject
 HOST,1500022744.vodplayer.wxamedia.com,Reject
@@ -379,6 +379,7 @@ HOST,bianxian.com,Reject
 HOST,bid.shanghailingye.cn,Reject
 HOST,bj-td-menta-01-callback.advlion.com,Reject
 HOST,bj.ad.track.66mobi.com,Reject
+HOST,bjuser.jpush.cn,Reject
 HOST,books-analytics-events.apple.com,Reject
 HOST,boost-cmp.hismarttv.com,Reject
 HOST,bootpreload.uve.weibo.com,Reject
@@ -419,6 +420,8 @@ HOST,cdn.hpplay.com.cn,Reject
 HOST,cdn.iads.unitychina.cn,Reject
 HOST,cdn.liftoff-creatives.io,Reject
 HOST,cdn.ynuf.aliapp.org,Reject
+HOST,ce3e75d5-ipv6.jpush.cn,Reject
+HOST,ce3e75d5.jpush.cn,Reject
 HOST,cf-ads.pinger.com,Reject
 HOST,cfg.imtt.qq.com,Reject
 HOST,chat1.jd.com,Reject
@@ -446,6 +449,7 @@ HOST,commercial.shouji.360.cn,Reject
 HOST,conf.hpplay.cn,Reject
 HOST,config.chsmarttv.com,Reject
 HOST,config.inmobi.com,Reject
+HOST,config.jpush.cn,Reject
 HOST,config.unityads.unity3d.com,Reject
 HOST,counter.kingsoft.com,Reject
 HOST,counter.ksosoft.com,Reject
@@ -603,6 +607,7 @@ HOST,ifengad.3g.ifeng.com,Reject
 HOST,ifs.tanx.com,Reject
 HOST,ii.gdt.qq.com,Reject
 HOST,im-x.jd.com,Reject
+HOST,im64.jpush.cn,Reject
 HOST,image-ad.sm.cn,Reject
 HOST,image.hpplay.cn,Reject
 HOST,images.outbrainimg.com,Reject
@@ -635,9 +640,7 @@ HOST,ixav-cse.avlyun.com,Reject
 HOST,iyes.youku.com,Reject
 HOST,iyfbodn.com,Reject
 HOST,janapi.jd.com,Reject
-HOST,jiguang.cn,Reject
 HOST,jp.ad.gameley.com,Reject
-HOST,jpush.cn,Reject
 HOST,jpush.html5.qq.com,Reject
 HOST,jpush.io,Reject
 HOST,js-ad.a.yximgs.com,Reject
@@ -902,6 +905,7 @@ HOST,rt.applvn.com,Reject
 HOST,rtb.adxsenmeng.com,Reject
 HOST,rtb.voiceads.cn,Reject
 HOST,s.amazon-adsystem.com,Reject
+HOST,s.jpush.cn,Reject
 HOST,s1.cdn-sg.advlion.com,Reject
 HOST,s8t.teads.tv,Reject
 HOST,saad.ms.zhangyue.net,Reject
@@ -972,6 +976,7 @@ HOST,shihuo-new.log.shihuocdn.cn,Reject
 HOST,shihuo.log.shihuocdn.cn,Reject
 HOST,shouji.sogou.com,Reject
 HOST,sigmob.com,Reject
+HOST,sis-ipv6.jpush.cn,Reject
 HOST,skdisplay.jd.com,Reject
 HOST,sl.hpplay.cn,Reject
 HOST,slb-p2p.vcloud.ks-live.com,Reject
@@ -984,6 +989,8 @@ HOST,snowflake.qq.com,Reject
 HOST,splashimgbssdl.yun.kugou.com,Reject
 HOST,splashqqlive.gtimg.com,Reject
 HOST,ssapi.anythinktech.com,Reject
+HOST,ssp-sdk-api.jiguang.cn,Reject
+HOST,ssp-sdk-status.jiguang.cn,Reject
 HOST,ssp.cloooud.com,Reject
 HOST,staging-notify.sec.miui.com,Reject
 HOST,stat.10jqka.com.cn,Reject
@@ -994,6 +1001,8 @@ HOST,static.ads-twitter.com,Reject
 HOST,static.fancyapi.com,Reject
 HOST,statichf.shihuocdn.cn,Reject
 HOST,statics.woozooo.com,Reject
+HOST,stats-ipv6.jpush.cn,Reject
+HOST,stats.jpush.cn,Reject
 HOST,stats.wp.com,Reject
 HOST,statsigapi.net,Reject
 HOST,stg-data.ads.heytapmobi.com,Reject
@@ -1082,6 +1091,7 @@ HOST,tracking.intl.miui.com,Reject
 HOST,tracking.miui.com,Reject
 HOST,tracking.rus.miui.com,Reject
 HOST,tracklog.58.com,Reject
+HOST,tsis.jpush.cn,Reject
 HOST,tstatic.66mobi.com,Reject
 HOST,tuiguang.meitu.com,Reject
 HOST,tunion-api.m.taobao.com,Reject
@@ -1120,6 +1130,7 @@ HOST,upgrade-update.hismarttv.com,Reject
 HOST,ups.ksmobile.net,Reject
 HOST,uranus.jd.com,Reject
 HOST,us.l.qq.com,Reject
+HOST,user.jpush.cn,Reject
 HOST,usr-api.aiclk.com,Reject
 HOST,utoken.umeng.com,Reject
 HOST,v.110route.cn,Reject

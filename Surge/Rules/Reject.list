@@ -1,5 +1,5 @@
 # 规则名称: Reject
-# 规则统计: 7672
+# 规则统计: 7683
 
 DOMAIN,1500020991.vodplayer.wxamedia.com
 DOMAIN,1500022744.vodplayer.wxamedia.com
@@ -379,6 +379,7 @@ DOMAIN,bianxian.com
 DOMAIN,bid.shanghailingye.cn
 DOMAIN,bj-td-menta-01-callback.advlion.com
 DOMAIN,bj.ad.track.66mobi.com
+DOMAIN,bjuser.jpush.cn
 DOMAIN,books-analytics-events.apple.com
 DOMAIN,boost-cmp.hismarttv.com
 DOMAIN,bootpreload.uve.weibo.com
@@ -419,6 +420,8 @@ DOMAIN,cdn.hpplay.com.cn
 DOMAIN,cdn.iads.unitychina.cn
 DOMAIN,cdn.liftoff-creatives.io
 DOMAIN,cdn.ynuf.aliapp.org
+DOMAIN,ce3e75d5-ipv6.jpush.cn
+DOMAIN,ce3e75d5.jpush.cn
 DOMAIN,cf-ads.pinger.com
 DOMAIN,cfg.imtt.qq.com
 DOMAIN,chat1.jd.com
@@ -446,6 +449,7 @@ DOMAIN,commercial.shouji.360.cn
 DOMAIN,conf.hpplay.cn
 DOMAIN,config.chsmarttv.com
 DOMAIN,config.inmobi.com
+DOMAIN,config.jpush.cn
 DOMAIN,config.unityads.unity3d.com
 DOMAIN,counter.kingsoft.com
 DOMAIN,counter.ksosoft.com
@@ -603,6 +607,7 @@ DOMAIN,ifengad.3g.ifeng.com
 DOMAIN,ifs.tanx.com
 DOMAIN,ii.gdt.qq.com
 DOMAIN,im-x.jd.com
+DOMAIN,im64.jpush.cn
 DOMAIN,image-ad.sm.cn
 DOMAIN,image.hpplay.cn
 DOMAIN,images.outbrainimg.com
@@ -635,9 +640,7 @@ DOMAIN,ixav-cse.avlyun.com
 DOMAIN,iyes.youku.com
 DOMAIN,iyfbodn.com
 DOMAIN,janapi.jd.com
-DOMAIN,jiguang.cn
 DOMAIN,jp.ad.gameley.com
-DOMAIN,jpush.cn
 DOMAIN,jpush.html5.qq.com
 DOMAIN,jpush.io
 DOMAIN,js-ad.a.yximgs.com
@@ -902,6 +905,7 @@ DOMAIN,rt.applvn.com
 DOMAIN,rtb.adxsenmeng.com
 DOMAIN,rtb.voiceads.cn
 DOMAIN,s.amazon-adsystem.com
+DOMAIN,s.jpush.cn
 DOMAIN,s1.cdn-sg.advlion.com
 DOMAIN,s8t.teads.tv
 DOMAIN,saad.ms.zhangyue.net
@@ -972,6 +976,7 @@ DOMAIN,shihuo-new.log.shihuocdn.cn
 DOMAIN,shihuo.log.shihuocdn.cn
 DOMAIN,shouji.sogou.com
 DOMAIN,sigmob.com
+DOMAIN,sis-ipv6.jpush.cn
 DOMAIN,skdisplay.jd.com
 DOMAIN,sl.hpplay.cn
 DOMAIN,slb-p2p.vcloud.ks-live.com
@@ -984,6 +989,8 @@ DOMAIN,snowflake.qq.com
 DOMAIN,splashimgbssdl.yun.kugou.com
 DOMAIN,splashqqlive.gtimg.com
 DOMAIN,ssapi.anythinktech.com
+DOMAIN,ssp-sdk-api.jiguang.cn
+DOMAIN,ssp-sdk-status.jiguang.cn
 DOMAIN,ssp.cloooud.com
 DOMAIN,staging-notify.sec.miui.com
 DOMAIN,stat.10jqka.com.cn
@@ -994,6 +1001,8 @@ DOMAIN,static.ads-twitter.com
 DOMAIN,static.fancyapi.com
 DOMAIN,statichf.shihuocdn.cn
 DOMAIN,statics.woozooo.com
+DOMAIN,stats-ipv6.jpush.cn
+DOMAIN,stats.jpush.cn
 DOMAIN,stats.wp.com
 DOMAIN,statsigapi.net
 DOMAIN,stg-data.ads.heytapmobi.com
@@ -1082,6 +1091,7 @@ DOMAIN,tracking.intl.miui.com
 DOMAIN,tracking.miui.com
 DOMAIN,tracking.rus.miui.com
 DOMAIN,tracklog.58.com
+DOMAIN,tsis.jpush.cn
 DOMAIN,tstatic.66mobi.com
 DOMAIN,tuiguang.meitu.com
 DOMAIN,tunion-api.m.taobao.com
@@ -1120,6 +1130,7 @@ DOMAIN,upgrade-update.hismarttv.com
 DOMAIN,ups.ksmobile.net
 DOMAIN,uranus.jd.com
 DOMAIN,us.l.qq.com
+DOMAIN,user.jpush.cn
 DOMAIN,usr-api.aiclk.com
 DOMAIN,utoken.umeng.com
 DOMAIN,v.110route.cn
