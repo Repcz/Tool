@@ -1,5 +1,5 @@
 # 规则名称: AppleServers
-# 规则统计: 17
+# 规则统计: 21
 
 HOST-SUFFIX,aaplimg.com,AppleServers
 HOST-SUFFIX,apple-cloudkit.com,AppleServers
@@ -18,3 +18,7 @@ HOST-SUFFIX,me.com,AppleServers
 HOST-SUFFIX,organicfruitapps.com,AppleServers
 HOST-SUFFIX,push-apple.com.akadns.net,AppleServers
 IP-CIDR,17.0.0.0/8,AppleServers
+IP6-CIDR,2403:300:a42::/48,AppleServers
+IP6-CIDR,2403:300:a51::/48,AppleServers
+IP6-CIDR,2620:149:a44::/48,AppleServers
+IP6-CIDR,2a01:b740:a42::/48,AppleServers
